@@ -27,6 +27,124 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-outbound-multiple-buyer-personas-segmented-messaging",
+    category: "Sales Development",
+    title: "Running Outbound to Multiple Buyer Personas Without Diluting Your Messaging",
+    excerpt:
+      "Most B2B SaaS companies sell to more than one buyer type — but most outbound programmes run a single set of messaging that serves neither persona well. Here is how to build segmented outreach that actually works.",
+    readTime: "6 min read",
+    date: "29 Nov 2026",
+    color: "#10B981",
+    content: [
+      {
+        type: "paragraph",
+        text: "Many B2B SaaS companies sell to more than one type of buyer. A workforce management platform might target both HR directors and operations managers. A finance automation tool might address CFOs and finance directors at different company sizes. When this is true, the outbound programme faces a problem the standard sequence advice tends to gloss over: a single set of messaging cannot do justice to two fundamentally different buyer motivations, and yet running entirely separate SDR programmes for each persona is not always practical.",
+      },
+      {
+        type: "paragraph",
+        text: "The result, in many cases, is a compromise that serves neither persona well. Sequences are written to be generic enough to apply to everyone, which means they are specific enough to resonate with no one. Personalisation is surface-level — name and company swapped in, but nothing else. SDRs default to leading with features rather than problems because features apply regardless of who you are speaking to.",
+      },
+      {
+        type: "heading",
+        text: "Why the standard advice breaks down",
+      },
+      {
+        type: "paragraph",
+        text: "The conventional outbound advice is to write messaging around a single ICP persona with a tightly defined problem statement. That advice is correct as far as it goes, but it assumes a business that can narrow its market to one buyer type. Many cannot — either because the product genuinely solves different problems for different functions, or because the sales strategy requires coverage across multiple entry points into an account.",
+      },
+      {
+        type: "paragraph",
+        text: "The challenge is not just messaging. It is operational: how do you divide a small SDR team between multiple personas, how do you set up sequences without creating confusion, and how do you measure effectiveness when the personas have different response rates and pipeline conversion patterns?",
+      },
+      {
+        type: "heading",
+        text: "Deciding when segmentation is worth the operational cost",
+      },
+      {
+        type: "paragraph",
+        text: "Not every multi-persona situation requires a full segmentation architecture. Before investing in persona-specific sequences, it is worth asking whether the two personas actually require materially different messaging — or whether the problem you solve is similar enough that a single well-written sequence can serve both.",
+      },
+      {
+        type: "paragraph",
+        text: "A useful test: if you were in a room with both buyers and had to explain why your product matters to each of them, would the first two minutes of that conversation be substantially different? If yes — different problem framing, different metrics they care about, different objections they typically raise — then separate sequences are justified. If the pitch is essentially the same with surface-level adjustments, segmentation will cost time without producing better results.",
+      },
+      {
+        type: "paragraph",
+        text: "The clearest case for segmented sequences is when the two personas have different job functions and therefore fundamentally different views of the problem your product solves. HR directors and operations managers in the same company are not interchangeable buyers; what matters to each of them is different, and cold outreach that ignores this will underperform against both.",
+      },
+      {
+        type: "heading",
+        text: "Building the persona-to-message matrix",
+      },
+      {
+        type: "paragraph",
+        text: "The practical starting point is to map the core message for each persona before writing a single sequence. This does not need to be elaborate — a table with the persona, their primary responsibility, the problem your product addresses from their perspective, and the metrics they typically use to evaluate success is usually enough.",
+      },
+      {
+        type: "paragraph",
+        text: "What typically emerges from this exercise is that the problem statement is the most variable element. The same product often addresses a productivity problem for one persona and a risk or compliance problem for another. Those are genuinely different conversations, and an opening line that leads with productivity will bounce off a buyer whose primary concern is regulatory risk.",
+      },
+      {
+        type: "paragraph",
+        text: "The metrics section of the matrix is worth working through carefully. Outreach that references KPIs the buyer does not actually own — attributing revenue impact to a buyer who does not have a revenue number — tends to feel generic even when it is otherwise well-personalised. Matching your proof points to the metrics each persona is measured against is a simple change that meaningfully improves relevance.",
+      },
+      {
+        type: "heading",
+        text: "Operationalising segmentation in a small SDR team",
+      },
+      {
+        type: "paragraph",
+        text: "For a team of two or three SDRs, the practical question is whether to split personas by SDR or run both in parallel. Each approach has tradeoffs.",
+      },
+      {
+        type: "list",
+        heading: "Splitting by persona:",
+        items: [
+          "Each SDR develops genuine expertise in one buyer type — the objections they face, the language they use, the triggers that make them receptive.",
+          "Over time, this produces better conversations and better-qualified meetings.",
+          "The cost is that one SDR's workload fluctuates with the addressable market size of their assigned persona, which can create imbalances across the team.",
+        ],
+      },
+      {
+        type: "list",
+        heading: "Running both personas in parallel within each SDR's workload:",
+        items: [
+          "Operationally simpler and avoids workload imbalances.",
+          "Requires SDRs to context-switch frequently between different problem framings.",
+          "Works less well when the personas are very different and the SDR team is relatively inexperienced.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Keeping sequences distinct in practice",
+      },
+      {
+        type: "paragraph",
+        text: "The mechanical risk of running multiple sequences in a single tool is that SDRs default to whichever template is most familiar. This tends to collapse back to the generic approach faster than managers expect.",
+      },
+      {
+        type: "paragraph",
+        text: "The most effective mitigation is to make persona selection a mandatory step in the enrolment process — requiring SDRs to designate the persona before the sequence populates — and to make the opening lines of each sequence substantively different rather than a minor variation on the same opening. If an SDR could switch the persona tag without meaningfully changing the message, the sequences are not differentiated enough to be worth maintaining separately.",
+      },
+      {
+        type: "heading",
+        text: "Measuring effectiveness by persona",
+      },
+      {
+        type: "paragraph",
+        text: "One of the underappreciated benefits of persona segmentation is the diagnostic data it generates. When sequences are tagged by persona in your CRM, you can see whether one persona is opening at a higher rate, responding more often, or converting to pipeline at a better rate. These patterns are rarely obvious without the segmentation in place, and they frequently point to either a messaging issue on one side or a targeting problem.",
+      },
+      {
+        type: "paragraph",
+        text: "A common finding is that one persona responds at a much lower rate despite receiving well-crafted outreach — which often signals an ICP mismatch rather than a message quality issue. Catching this early avoids weeks of continued effort against a buyer type that is not in-market, and allows the team to shift capacity toward the persona where outreach is gaining traction.",
+      },
+      {
+        type: "callout",
+        text: "Persona segmentation does not require a large team or expensive tooling to implement. The minimum viable version is two clearly differentiated sequence templates, a mandatory persona field in the CRM enrolment workflow, and a weekly review of response rates by persona. Teams that run this consistently tend to find out within four to six weeks whether their messaging architecture is working for each buyer type — or whether it needs adjustment.",
+      },
+    ],
+  },
+  {
     slug: "b2b-sdr-ae-alignment-lead-rejection-pipeline-quality",
     category: "Sales Development",
     title: "Why Your AEs Keep Rejecting SDR Pipeline — and What It Usually Means",
