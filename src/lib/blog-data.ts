@@ -27,6 +27,131 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "cold-outreach-construction-project-managers-pre-tender",
+    category: "Construction Marketing",
+    title: "Cold Outreach to Construction Project Managers: Winning the Relationship Before Tender",
+    excerpt:
+      "Procurement teams decide who gets invited to tender — but project managers often decide who gets shortlisted. Here is how to build the right relationships before the ITT lands.",
+    readTime: "7 min read",
+    date: "29 Nov 2026",
+    color: "#F59E0B",
+    content: [
+      {
+        type: "paragraph",
+        text: "In most construction BD conversations, the focus is on procurement and commercial teams — the people who formally manage the tender process, issue ITTs, and evaluate bids. That focus is understandable but incomplete. The project managers, project directors, and senior site teams running day-to-day delivery are often the people whose recommendation carries most weight when a shortlist is assembled. If your business is not on their radar before the formal process starts, you are already at a disadvantage.",
+      },
+      {
+        type: "paragraph",
+        text: "This matters most for specialist subcontractors and professional services firms where there is a meaningful difference in capability between suppliers. Groundworks and enabling works, structural steelwork, mechanical and electrical contractors, specialist cladding systems, civils consultancies — in these markets, a project manager who has worked with you before, or who has heard credible recommendations about you, will push to include you on a shortlist in ways that procurement alone will not. Cold outreach to project managers, done correctly, is about building that pre-tender credibility.",
+      },
+      {
+        type: "heading",
+        text: "Why project managers matter more than procurement for specialist work",
+      },
+      {
+        type: "paragraph",
+        text: "Procurement's job is process compliance: managing the tender timeline, ensuring evaluation criteria are applied consistently, protecting the client from risk and challenge. They are essential, but they are rarely the people with the strongest view on which specialist subcontractors should be invited. That view tends to come from the technical delivery team — the project manager, project director, or lead designer depending on the procurement route.",
+      },
+      {
+        type: "paragraph",
+        text: "In a design-and-build or early contractor involvement context, the influence of the delivery team is especially pronounced. Specialist subcontractors are often identified and informally vetted long before formal tender, during RIBA Stage 2 or 3. By the time the ITT is issued, the shortlist is effectively set — and the people who shaped it were project managers and engineers, not procurement.",
+      },
+      {
+        type: "paragraph",
+        text: "Even in traditional procurement routes, project managers with strong client relationships will often suggest suppliers to procurement, and procurement will typically give weight to those suggestions. The formal process is real, but it rarely operates in a vacuum of technical input.",
+      },
+      {
+        type: "heading",
+        text: "What construction project managers actually care about",
+      },
+      {
+        type: "paragraph",
+        text: "Project managers are not motivated by cost alone. Their primary concerns are programme certainty, technical competence, the ability to manage interfaces with other packages, and the ease of working with a subcontractor day to day. Getting this wrong is a career risk for them in a way that a small cost saving is not.",
+      },
+      {
+        type: "list",
+        heading: "When a construction PM evaluates a specialist supplier, they are asking:",
+        items: [
+          "Can this company genuinely deliver to programme, or will they be a cause of delay?",
+          "Do they understand the technical requirements of this type of work, including the edge cases?",
+          "Are they easy to coordinate with — responsive, well-resourced, good at managing their own supply chain?",
+          "If something goes wrong, how will they handle it?",
+          "Have I or anyone I trust worked with them before?",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Cold outreach that leads with price, or with generic claims about capability, fails against all of these criteria. Outreach that demonstrates sector-specific technical knowledge, references relevant project experience, and communicates how you manage programme and coordination is a fundamentally different kind of message — and one that project managers actually find credible.",
+      },
+      {
+        type: "heading",
+        text: "The timing advantage of pre-tender contact",
+      },
+      {
+        type: "paragraph",
+        text: "The construction BD calendar works against reactive companies. By the time an ITT is in the market, the meaningful BD window has largely passed. Shortlists are assembled based on existing knowledge and relationships. If you are not known to the project team, you are relying on procurement to include you — which requires a strong track record of unsolicited expressions of interest, framework approval, or a referral from elsewhere in the client's network.",
+      },
+      {
+        type: "paragraph",
+        text: "Pre-tender contact — reaching project managers and project directors six to eighteen months before a likely ITT — changes this. At that stage, they are open to learning about specialist capabilities they may need. They are not under procurement process restrictions. They can have a genuine technical conversation. And they are building the mental map of suppliers they trust that will shape shortlist decisions when the time comes.",
+      },
+      {
+        type: "paragraph",
+        text: "The practical implication is that effective construction BD requires maintaining contact with PMs who are running projects now, not just projects you are hoping to bid. The relationship you build on a project where you are not tendering is the one that opens the door on the next one.",
+      },
+      {
+        type: "heading",
+        text: "How to structure initial outreach to a construction project manager",
+      },
+      {
+        type: "paragraph",
+        text: "Cold outreach to PMs works differently from cold outreach to procurement or commercial directors. The opening message should demonstrate that you have done basic research into the projects they are running or have recently delivered, and that you understand the technical context of their current workload.",
+      },
+      {
+        type: "paragraph",
+        text: "A useful opening positions your capability in the context of a challenge they are likely facing. For a groundworks specialist reaching a PM on a mixed-use development: acknowledging the programme constraints of an urban site and referencing experience managing utilities diversions and temporary works coordination in similar environments is more effective than a generic introduction to your company. It signals that you understand their world, not just your own service offering.",
+      },
+      {
+        type: "paragraph",
+        text: "The ask in the first message should be modest: a brief conversation to introduce your business and understand what, if anything, they have coming up. Not a formal tender briefing, not a full presentation — a ten-minute call. Project managers are typically willing to take these when the approach is relevant and the message is concise. They are frequently building their own supplier knowledge base and are not averse to meeting capable specialists they have not worked with.",
+      },
+      {
+        type: "list",
+        heading: "What to include in an initial outreach message to a construction PM:",
+        items: [
+          "A specific reference to a project type or challenge relevant to their current work — not a generic capability statement.",
+          "Brief, factual evidence of relevant experience: project type, scale, complexity, or a named sector reference if you have permission to use it.",
+          "A direct but low-commitment ask — typically a short call to introduce your business and understand their forward workload.",
+          "A clear reason why you are reaching out now rather than a generalised approach.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Moving from initial contact to invited tender",
+      },
+      {
+        type: "paragraph",
+        text: "A single cold outreach message will rarely convert directly to a tendering relationship. The goal of the initial contact is to open a conversation and get onto the PM's radar as a credible specialist in your area. What happens next depends on how you manage the relationship after that first conversation.",
+      },
+      {
+        type: "paragraph",
+        text: "PMs who have had a good introductory call but have no live opportunity for you at that point will often say something like 'we don't have anything coming up right now, but keep in touch.' Taking that seriously — staying in contact every two to three months with something genuinely relevant, not a newsletter or a generic check-in — is what separates companies that capitalise on this relationship from those that let it go cold.",
+      },
+      {
+        type: "paragraph",
+        text: "Useful follow-up contact for a construction PM might include a brief note when you complete a project of a type similar to what they run, sharing a relevant technical insight specific to their sector, or flagging a planning approval or tender notice for a project type they typically work on. Each of these maintains presence and reinforces the technical credibility established in the first conversation.",
+      },
+      {
+        type: "paragraph",
+        text: "When an opportunity does emerge — either because they reach out or because your research identifies a relevant live project — the transition to a formal expression of interest is straightforward if the relationship foundation is in place. You are not introducing yourself; you are following up on an ongoing conversation. That is a significantly more favourable position than a cold expression of interest from a company the PM has never spoken to.",
+      },
+      {
+        type: "callout",
+        text: "The core principle of construction BD to project managers: get on their radar as a credible specialist before they need you, not while they are under procurement process pressure. A PM who knows your work, trusts your technical ability, and has spoken to you personally is a fundamentally different relationship from a name in a framework database. Build the former, and the latter follows.",
+      },
+    ],
+  },
+  {
     slug: "b2b-outbound-multiple-buyer-personas-segmented-messaging",
     category: "Sales Development",
     title: "Running Outbound to Multiple Buyer Personas Without Diluting Your Messaging",
