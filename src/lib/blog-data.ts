@@ -27,6 +27,133 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-sdr-daily-work-structure-high-output",
+    category: "Sales Development",
+    title: "How High-Output SDRs Structure Their Working Day",
+    excerpt:
+      "Most SDR coaching focuses on what to say. Far less attention goes to when to do what — yet how a rep organises their day has an outsized effect on how much output they actually generate.",
+    readTime: "7 min read",
+    date: "30 Nov 2026",
+    color: "#10B981",
+    content: [
+      {
+        type: "paragraph",
+        text: "SDR managers spend most of their coaching time on messaging: subject lines, opening lines, call scripts, objection handling. This is reasonable — what a rep says matters. But there is a less-discussed variable that often explains more of the gap between average and top-performing SDRs: how they organise their day.",
+      },
+      {
+        type: "paragraph",
+        text: "The structure of an SDR's working day determines how much undivided attention goes toward prospecting, how often they switch between activities, and how much time is lost to task setup and mental context-switching. An SDR with strong messaging but a fragmented day will typically underperform against a rep with average messaging and a well-organised one. The habits are largely invisible to managers — they show up only in output variance over time.",
+      },
+      {
+        type: "heading",
+        text: "Why unstructured days underperform",
+      },
+      {
+        type: "paragraph",
+        text: "The natural drift in an SDR role, absent deliberate structure, is toward low-intensity activity: checking email, logging CRM notes, responding to Slack, bouncing between accounts without depth. These tasks feel productive and are genuinely necessary, but they crowd out the high-intensity work — concentrated calling blocks, carefully constructed outreach, genuine account research — that actually generates pipeline.",
+      },
+      {
+        type: "paragraph",
+        text: "The other structural risk is inconsistency. An SDR who does their heaviest prospecting on Mondays and Tuesdays and drifts into administrative work by Thursday has an inherently lumpy pipeline. Qualified meetings booked on a consistent daily schedule create a smoother, more forecastable pipeline than output that clusters around certain days or moments of motivation.",
+      },
+      {
+        type: "heading",
+        text: "The core principle: batching similar activities",
+      },
+      {
+        type: "paragraph",
+        text: "The most reliable structural improvement available to any SDR is batching: grouping similar tasks into dedicated blocks rather than mixing activity types throughout the day. Research goes in a research block. Calls go in a call block. Email and LinkedIn touches go in a separate block. CRM hygiene and admin have their own time, usually at the start or end of the day.",
+      },
+      {
+        type: "paragraph",
+        text: "The rationale is simple. Each type of outbound activity requires a different mental mode. Research requires analytical focus — reading about companies, synthesising signals, formulating hypotheses about why a prospect might be relevant right now. Calling requires a different mode: high energy, rapid reading of a live conversation, real-time objection handling. Email and LinkedIn require writing focus. Switching rapidly between these modes burns time and energy on context re-entry that adds nothing to output.",
+      },
+      {
+        type: "paragraph",
+        text: "Batching also creates rhythm. An SDR who makes calls at the same time every day builds a mental habit around call preparation and settles into the right state more quickly than one for whom calls are scattered unpredictably through the week.",
+      },
+      {
+        type: "heading",
+        text: "Morning: research and preparation",
+      },
+      {
+        type: "paragraph",
+        text: "For most SDRs, the first 60 to 90 minutes of the working day should be reserved for account research and outreach preparation — not for calls. The temptation to open with calls is understandable (it feels active), but prospects are often unavailable early, and calling without adequate preparation on specific accounts typically produces lower-quality conversations.",
+      },
+      {
+        type: "paragraph",
+        text: "During this block: review the accounts scheduled for outreach today, check for any new triggers (news, job postings, LinkedIn updates), prepare call notes for the specific prospects to be called in the first call block, and queue any new email or LinkedIn sequences for new prospects. This work should be completed before the first call, so the calling block is entirely focused on making contact — not on researching mid-session.",
+      },
+      {
+        type: "heading",
+        text: "Call blocks: concentrated and protected",
+      },
+      {
+        type: "paragraph",
+        text: "Call blocks should be treated as protected time — no internal meetings, no Slack monitoring, no CRM logging mid-session unless essential. The block typically runs 60 to 90 minutes, with brief notes taken on each call and full CRM logging reserved for the end of the block.",
+      },
+      {
+        type: "paragraph",
+        text: "The typical B2B SDR day contains two call blocks: a mid-morning block and an early afternoon block. The mid-morning timing (typically between 09:30 and 11:30) often reaches decision-makers before their days become dominated by internal meetings. The early afternoon block (13:00 to 15:00) catches a second window before end-of-day distractions set in. Both windows vary by sector — construction site-based contacts tend to be more reachable at different times than office-based SaaS buyers — and teams should track their own connect data to find their actual best times rather than assuming standard patterns apply.",
+      },
+      {
+        type: "list",
+        heading: "What protects a call block's effectiveness:",
+        items: [
+          "All research on today's call targets completed before the block starts — no switching to research mid-session.",
+          "A clear quota for the block: a specific number of dials or connection attempts, not a time target alone.",
+          "CRM logging deferred to end of block — a brief note on each call is enough to log accurately after the fact.",
+          "No internal communication during the block — Slack, email, and Teams notifications closed or silenced.",
+          "A defined end time, so the block remains bounded and does not drift into an unstructured afternoon.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Email and LinkedIn blocks",
+      },
+      {
+        type: "paragraph",
+        text: "Written outreach — email and LinkedIn — requires a different kind of focus from calling. The best written outreach in cold B2B contexts tends to be personalised in a way that takes time to construct well: an observation about a specific company signal, a thoughtful first line that is not templated. This work does not benefit from the high-energy state that makes for good calling.",
+      },
+      {
+        type: "paragraph",
+        text: "For most SDRs, written outreach works best in a dedicated block — often late morning or early afternoon — when accounts earmarked for email or LinkedIn touches are worked through without context-switching. Templated sequences can be managed quickly; personalised first touches take longer and should be batched separately from mechanical sequence sends.",
+      },
+      {
+        type: "paragraph",
+        text: "One common mistake is treating LinkedIn engagement as an add-on that happens whenever — a few minutes between calls, a quick message while waiting for a callback. LinkedIn touches are more effective when they are considered outreach, crafted in the same focused block as email rather than squeezed into idle moments.",
+      },
+      {
+        type: "heading",
+        text: "CRM and admin: front-load or back-fill, never mid-session",
+      },
+      {
+        type: "paragraph",
+        text: "CRM hygiene — logging calls, updating contact records, advancing sequences, flagging accounts for follow-up — is necessary work that too often bleeds into outbound time. The discipline is to confine it: ideally a block at the start of the day (reviewing yesterday's outstanding items, checking sequences for today) and a block at the end of the day (logging everything from today's sessions, updating deal stages, noting any follow-up commitments).",
+      },
+      {
+        type: "paragraph",
+        text: "SDRs who leave CRM updates until end-of-day risk forgetting the detail that makes notes useful, but those who log each call immediately lose the momentum of a call block. Brief mid-block notes — a word or two on the outcome and any commitment — work well as a bridge, with fuller logging saved for the admin block.",
+      },
+      {
+        type: "heading",
+        text: "The weekly shape",
+      },
+      {
+        type: "paragraph",
+        text: "Daily structure should not be identical every day. A productive SDR week has shape: Mondays often work well for sequence launches and account prioritisation for the week ahead. Mid-week days tend to carry the heaviest prospecting load. Fridays are often better for follow-up with warm prospects, review and CRM clean-up, and next week's prep — decision-makers are harder to reach for cold calls late on Fridays, and the week's prospecting data is freshest for analysis.",
+      },
+      {
+        type: "paragraph",
+        text: "SDR managers who run weekly cadence reviews — looking at activity by day of week — often spot patterns in their teams that daily reports miss. An SDR whose Monday output is consistently low may be using Monday for excessive admin. One whose Friday call volume is high but conversion is low may be burning dial attempts on the least reachable window. Weekly shape matters as much as daily structure.",
+      },
+      {
+        type: "callout",
+        text: "Structure is a multiplier on skill. An SDR with strong messaging but a fragmented day will consistently underperform against one who has built deliberate habits around when to call, when to write, and when to research. If your SDR team's output is variable without a clear reason, the daily structure question is worth examining before you revisit the script.",
+      },
+    ],
+  },
+  {
     slug: "b2b-buyer-ai-research-before-first-call",
     category: "Sales Development",
     title: "What B2B Buyers Are Doing Before Your SDR's First Call",
