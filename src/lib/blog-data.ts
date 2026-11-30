@@ -27,6 +27,131 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-buyer-ai-research-before-first-call",
+    category: "Sales Development",
+    title: "What B2B Buyers Are Doing Before Your SDR's First Call",
+    excerpt:
+      "B2B buyers increasingly use AI tools to research vendors, map competitive landscapes, and form views before engaging any sales rep. Understanding this shift changes how outbound teams should structure their outreach and what they should lead with.",
+    readTime: "7 min read",
+    date: "30 Nov 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "B2B sales has always had an information asymmetry problem. Historically it ran in the vendor's favour: salespeople knew their product, pricing, and competitive positioning better than buyers did. That asymmetry is shifting. Buyers now have access to the same research tools and aggregated data that vendors use, plus AI assistants that can compile competitive landscapes in minutes. The first call is increasingly not the first time a buyer has thought about your company — it may be the third or fourth, after they have already formed views from independent research.",
+      },
+      {
+        type: "paragraph",
+        text: "This shift is most pronounced in enterprise SaaS procurement, where buying committees include procurement professionals and operations or finance leads who routinely conduct due diligence before engaging vendors. But it is spreading into mid-market decisions and, increasingly, into construction procurement where main contractors and developers assess subcontractor and supplier credibility before initiating formal contact.",
+      },
+      {
+        type: "heading",
+        text: "What modern buyer research actually looks like",
+      },
+      {
+        type: "paragraph",
+        text: "The practical reality is this: a decision-maker considering a new vendor category will often start with an AI tool — ChatGPT, Perplexity, or a similar assistant — and ask it to summarise the competitive landscape, compare vendors, or identify the key questions to ask during evaluation. This produces a rough map of the market quickly and without the involvement of any vendor sales team.",
+      },
+      {
+        type: "paragraph",
+        text: "After the AI overview, buyers typically visit the websites and review platforms of shortlisted vendors, check LinkedIn for team credibility and company growth signals, and may read published case studies or white papers. By the time an SDR's cold email or call arrives, the buyer may have already visited your website, seen your review profiles, and formed an initial impression of where you sit in the market.",
+      },
+      {
+        type: "paragraph",
+        text: "This does not mean buyers are ready to buy — they are often still early in defining the problem. But it does mean they are unlikely to be persuaded by a generic pitch that explains your product category to them. They already know the category.",
+      },
+      {
+        type: "heading",
+        text: "The cold outreach implication",
+      },
+      {
+        type: "paragraph",
+        text: "The most common structure in B2B cold email is: open with a pain statement or category claim, explain the product, cite a vague social proof claim, and make an ask. This structure was always weak, but it is weaker still when the buyer has already reviewed your website and formed an opinion. The email that arrives in their inbox is not introducing anything new.",
+      },
+      {
+        type: "paragraph",
+        text: "What actually creates engagement at this stage is information the buyer cannot easily get from their own research: a specific observation about their business or situation, a point of view that cuts against the conventional market narrative, or an insight about how buyers with similar characteristics have approached the problem. The SDR who opens with something the buyer's pre-research did not surface is immediately more credible than one who reproduces it.",
+      },
+      {
+        type: "paragraph",
+        text: "This requires SDRs to genuinely understand the prospect — not just their industry and company size, but specific signals about their current situation. What tools they appear to be running, what their hiring patterns suggest about priorities, whether a recent announcement shifts the context for the conversation. None of this is available from AI-summarised competitive research; it requires the SDR to have done their own work.",
+      },
+      {
+        type: "heading",
+        text: "What buyers use AI to filter out",
+      },
+      {
+        type: "paragraph",
+        text: "There is a negative version of this shift that SDR teams tend to underestimate. If a buyer uses AI to research vendors and your public positioning is vague — generic claims on the website, thin review profiles, abstract case studies — you are screened out before anyone from your company has spoken with them. The first touch never happens because a human researcher already removed you from consideration.",
+      },
+      {
+        type: "list",
+        heading: "What buyers check and what they draw from it:",
+        items: [
+          "Review platforms: Thin or inconsistent reviews — especially where negative reviews cluster around specific themes — are visible in the first five minutes of research. Buyers ask AI tools what the most common complaints about a vendor are and get reasonably accurate summaries drawn from public review data.",
+          "Website positioning: Generic claims are ignored. Buyers are looking for specific use cases, vertically relevant case studies, and clear differentiation. Vague positioning is easy to filter out.",
+          "LinkedIn presence: Company page follower counts, posting frequency, and employee count signals give buyers a rough sense of company health and trajectory.",
+          "Team credibility: Profiles of founders, sales leaders, and technical leads contribute to the overall impression of whether a vendor is worth engaging.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "For SDR teams, this creates a feedback loop that is easy to miss: poor conversion from cold outreach may partly reflect that buyers are disqualifying vendors before the outreach even lands. Closing this loop requires coordination with marketing to audit and improve public surfaces — not just reviewing pipeline metrics.",
+      },
+      {
+        type: "heading",
+        text: "What this means for SaaS outbound teams",
+      },
+      {
+        type: "paragraph",
+        text: "For SaaS SDR teams, the practical implication is to shift away from product-led openers toward insight-led openers. The question to design messaging around is: what do I know about this prospect's situation that their own research cannot easily surface? This might be an observation about how companies with their specific stack tend to run a particular workflow, a question about a business decision visible in their public announcements, or a specific problem pattern SDRs see repeatedly in accounts at their stage of growth.",
+      },
+      {
+        type: "paragraph",
+        text: "The cold message that earns a response in this environment tends to demonstrate that the SDR has done work beyond reading the prospect's website. It shows knowledge of the prospect's specific context — not just their industry or company size, which are available to anyone doing basic research — but their actual situation.",
+      },
+      {
+        type: "paragraph",
+        text: "A secondary implication is that the meeting itself needs to deliver value from the outset. If a buyer has already researched your category and shortlisted several vendors, a discovery call that opens with a 10-minute product overview is a poor use of their time. SDRs who can ensure the first meeting skips the basics and moves directly to differentiation and fit assessment tend to book more second meetings.",
+      },
+      {
+        type: "heading",
+        text: "Construction sector: different research behaviour, same direction",
+      },
+      {
+        type: "paragraph",
+        text: "In construction procurement, buyer research has traditionally been relationship-led and reference-based: decision-makers lean on personal networks and direct past experience to shortlist suppliers. AI-assisted research has not replaced this in construction — the relationships and site-based credibility signals that matter in construction are not easily replicated by a language model — but it is influencing due diligence at the margins.",
+      },
+      {
+        type: "paragraph",
+        text: "Main contractors and developers increasingly check public records (Companies House filings, Constructionline or CHAS accreditations, planning application involvement), LinkedIn profiles of key staff, and trade media coverage before initiating contact with subcontractors or specialist suppliers. The SDR who reaches out and whose company has thin or inconsistent public information faces a credibility deficit that is now easier to verify quickly than it used to be.",
+      },
+      {
+        type: "paragraph",
+        text: "For construction-focused BD, this reinforces the importance of maintaining professional accreditations, keeping Companies House records current, and ensuring that LinkedIn profiles of company directors and project leads accurately represent current capabilities and project history.",
+      },
+      {
+        type: "heading",
+        text: "Practical adjustments for SDR teams",
+      },
+      {
+        type: "list",
+        heading: "What to change and where to start:",
+        items: [
+          "Audit your review profiles before revising your outreach copy. If your G2 or Capterra profile has fewer than ten reviews or a visible pattern of similar complaints, that is a more urgent fix than your subject line.",
+          "Treat your LinkedIn company page as a buyer-facing asset. Posting frequency, follower growth, and content quality all contribute to the impression a buyer forms before your SDR's first message arrives.",
+          "Shift SDR preparation away from product knowledge toward market knowledge. SDRs who can speak fluently about the buyer's sector — regulatory changes, common workflow challenges, typical stack configurations — are harder to screen out than those who lead with product features.",
+          "Design first meetings for buyers who have already done their research. Move past the product overview and open instead with a specific hypothesis about the buyer's situation, then test whether it is accurate.",
+          "Use signals that buyers cannot easily find themselves as the basis for outreach: hiring patterns, technographic data, specific business events, and patterns the SDR team observes across similar accounts.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "The buyers most worth engaging are often the ones who have already done their own research and are genuinely evaluating the category. Reaching them with outreach that replicates what they found in their self-research is a poor use of their time and yours. The SDR who arrives at the first conversation a step ahead — knowing what the buyer likely found and offering something beyond it — creates a meaningfully different first impression.",
+      },
+    ],
+  },
+  {
     slug: "b2b-sector-event-trigger-outbound-messaging",
     category: "Sales Development",
     title: "Using Industry Events and Regulatory Change as B2B Outbound Triggers",
