@@ -27,6 +27,116 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "ai-sdr-tools-b2b-outbound-evaluation",
+    category: "Sales Development",
+    title: "AI SDR Tools in B2B Outbound: What They Can and Can't Do",
+    excerpt:
+      "A new category of AI SDR tools promises to automate the outbound prospecting function. Understanding what these tools genuinely do well, where they introduce quality risk, and how to deploy them alongside human SDRs requires separating vendor claims from operational reality.",
+    readTime: "7 min read",
+    date: "1 Dec 2026",
+    color: "#6366F1",
+    content: [
+      {
+        type: "paragraph",
+        text: "The AI SDR tool category has matured quickly. Where two or three years ago these were largely experimental products, there are now a substantial number of commercial platforms offering various degrees of autonomous outbound execution — automated sequence writing, personalisation at scale, LinkedIn messaging, and in some cases autonomous conversation handling up to the meeting-booking stage. The sales technology press and many vendors position these as a potential replacement for the SDR function, or at least a dramatic reduction in headcount. The reality, in most deployment contexts, is more nuanced and more conditional.",
+      },
+      {
+        type: "paragraph",
+        text: "This post is not about whether AI SDR tools are real — they are, and the category is growing. It is about what they actually do well, where they introduce quality risk, and how to deploy them in a way that captures the efficiency gain without degrading the pipeline output that the whole programme depends on.",
+      },
+      {
+        type: "heading",
+        text: "What AI SDR tools actually automate",
+      },
+      {
+        type: "paragraph",
+        text: "Most platforms operate on a similar architecture. They pull contact and account data from enrichment sources, use a large language model to generate personalised copy based on those signals, and execute sequences across email and sometimes LinkedIn. The better platforms include deliverability tooling, reply classification, and basic objection routing. Some integrate with CRM systems to track pipeline contribution through to close.",
+      },
+      {
+        type: "paragraph",
+        text: "The mechanical steps being automated — contact research, copy generation, sequence execution, reply classification — are real and genuinely effective for specific scenarios. The question is not whether the automation works, but whether the output quality is sufficient for the buying context your programme operates in.",
+      },
+      {
+        type: "heading",
+        text: "Where they perform well",
+      },
+      {
+        type: "list",
+        items: [
+          "High-volume segments where individual account complexity is low and the buying decision is relatively straightforward",
+          "Reactivation sequences to contacts already in the CRM who have gone cold — lower stakes, higher volume, and minimal personalisation needed",
+          "Event-triggered outreach where the signal is unambiguous (new funding round, leadership hire, office opening) and the message is tightly defined",
+          "Initial first-touch awareness at scale, particularly for products where top-of-funnel volume matters more than deep personalisation",
+          "A/B testing messaging variants at the volume needed to generate statistically meaningful data, in a timeframe that would take a human SDR team months to reach",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The common thread across these scenarios is that the value being created is volume and speed, in contexts where the downside of a slightly impersonal message is limited. These are real benefits — but they represent a subset of what a full outbound programme needs to do.",
+      },
+      {
+        type: "heading",
+        text: "Where the quality risk lives",
+      },
+      {
+        type: "paragraph",
+        text: "The quality degradation that AI SDR tools introduce tends to show up in a few consistent ways. The first is recognisability. AI-generated outreach has developed identifiable patterns — specific sentence constructions, rhythm, and personalisation gestures that signal automation to anyone who receives outreach regularly. A growing share of senior buyers now identify AI-generated messages on first read. For personas who receive high outreach volumes — CISOs, CMOs, VP Sales — this creates a credibility problem before any conversation begins.",
+      },
+      {
+        type: "paragraph",
+        text: "The second is qualification judgment. AI tools book meetings, but they cannot genuinely qualify the prospects they book. Meeting-to-qualified-opportunity conversion from fully automated AI SDR programmes typically runs below what a well-run human SDR programme produces, because the AI has no way to filter out time-wasters, mismatched buyers, or low-probability accounts during the outreach process. The pipeline looks healthy on volume metrics and significantly weaker on quality metrics.",
+      },
+      {
+        type: "paragraph",
+        text: "The third is response handling complexity. When a prospect replies with a nuanced objection, a question requiring product knowledge, or a context-dependent situation — they tried a competitor and had a bad experience, they have a contract expiring in four months, they have an internal initiative that creates urgency — current AI tools handle this poorly. The response either misses the nuance or routes to a generic sequence that loses the momentum the reply represented.",
+      },
+      {
+        type: "callout",
+        text: "The useful framing is not 'AI SDR tool versus human SDR' but 'what does this tool do better than a human, and what does a human do better than this tool?' Most of the genuine value from AI SDR tools sits in execution volume and speed. Most of the genuine value from human SDRs sits in judgment, qualification, and conversation quality. These are not competing — they are complementary, when deployed as such.",
+      },
+      {
+        type: "heading",
+        text: "The hybrid deployment model",
+      },
+      {
+        type: "paragraph",
+        text: "The most effective AI SDR deployments treat the tools as an execution layer, not a replacement layer. Human SDRs own the strategy: target account selection, segment prioritisation, messaging frameworks, and signal-based sequencing decisions. AI tools handle the execution of high-volume first touches, re-engagement sequences, and routine follow-ups. When a prospect replies with anything beyond a one-line response, it routes immediately to a human.",
+      },
+      {
+        type: "paragraph",
+        text: "This model captures the efficiency gains — lower cost per first touch, faster sequence execution, consistent coverage of the lower-priority account tier — without accepting the quality risk of fully autonomous outbound. It also keeps human SDRs focused on work that actually requires their judgment: qualifying live interest, managing multi-contact accounts, and running the conversations that become pipeline.",
+      },
+      {
+        type: "paragraph",
+        text: "One practical implication of this model: human SDRs need more coaching on qualification and conversation skills, not less. Because AI tools are handling the mechanical first-touch volume, the conversations human SDRs have are, on average, with warmer, more interested prospects — which makes the quality of those conversations more consequential. Teams that cut SDR coaching investment as a cost offset against the AI tool spend tend to see the quality gains erode.",
+      },
+      {
+        type: "heading",
+        text: "Setting the right performance expectations",
+      },
+      {
+        type: "paragraph",
+        text: "If you measure AI SDR tool performance on meeting volume alone, the numbers will often look attractive. Meeting volume per sequence will frequently be comparable to or higher than human SDR outreach, particularly in high-volume, lower-complexity segments. This creates the misleading impression that the programme is performing well.",
+      },
+      {
+        type: "paragraph",
+        text: "The metric that matters for pipeline health is cost per qualified opportunity, not cost per meeting. A programme that books twice as many meetings but converts fewer of them to qualified pipeline is not more efficient — it is consuming AE time on poorly qualified conversations, which has a real and measurable cost. Before deploying an AI SDR tool, agree on what a qualified opportunity means in your context, and measure the tool's contribution against that definition rather than against the volume metrics it will naturally optimise for.",
+      },
+      {
+        type: "heading",
+        text: "What this means for SDR hiring and development",
+      },
+      {
+        type: "paragraph",
+        text: "The SDR role does not disappear as AI tools mature — it bifurcates. The commodity volume that AI tools handle well was never the highest-value part of the SDR job; it was the most time-consuming part. What remains and grows in importance is the high-judgment work: strategic account research, multi-stakeholder prospecting, complex objection handling, and the real-time conversations that require a human to navigate.",
+      },
+      {
+        type: "paragraph",
+        text: "SDRs who build genuine qualification and discovery skills alongside their prospecting craft become more valuable as AI tools absorb the commodity layer, not less. Sales leaders who invest in those skills are better positioned to use AI tools effectively — not because the tools are hard to operate, but because the conversations the tools generate still need a human capable of doing something productive with them.",
+      },
+    ],
+  },
+  {
     slug: "b2b-partner-referral-channel-lead-generation",
     category: "B2B Growth",
     title: "Building a Partner Referral Channel Alongside Direct Outbound",
