@@ -27,6 +27,118 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "construction-architect-specifier-outbound-b2b",
+    category: "Construction Marketing",
+    title: "Targeting Architects and Specifiers in UK Construction: The Buyer Layer Most Outbound Programmes Miss",
+    excerpt:
+      "Architects and specifiers influence product and service procurement decisions in UK construction, typically before main contractors are appointed. Reaching this layer early changes the competitive dynamic at tender — but it requires a different kind of outreach from the contractor-focused approaches most construction suppliers use.",
+    readTime: "7 min read",
+    date: "2 Dec 2026",
+    color: "#8B5CF6",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most construction-sector B2B outbound focuses on procurement managers, project managers, and commercial directors at main contractors. These are legitimate decision-makers, but they tend to get involved after design decisions have already been settled. By the time a package goes to tender, many of the technical choices — which systems, which suppliers, which product specifications — have already been locked in upstream by consultants and designers. If your product or service gets specified early, you enter the procurement phase with a structural advantage. If you are engaged for the first time at tender stage, you are starting behind.",
+      },
+      {
+        type: "paragraph",
+        text: "The layer that makes those upstream decisions is the consultant design team: architects, structural engineers, mechanical and electrical engineers, interior designers, and other specialist consultants. This group is collectively referred to as the specification layer, and reaching them is a different kind of outreach challenge from reaching contractors directly.",
+      },
+      {
+        type: "heading",
+        text: "How specification decisions get made in UK construction",
+      },
+      {
+        type: "paragraph",
+        text: "UK construction projects follow the RIBA Plan of Work — a structured sequence from initial brief through to handover and use. Specification decisions happen primarily during Stages 2 through 4: Concept Design, Spatial Coordination, and Technical Design. By Stage 5 (Manufacturing and Construction), product choices are largely settled; a contractor deviating from specification needs consultant approval, which creates friction. Outreach that reaches the design team during Stages 1 to 3 therefore has a much higher probability of influencing the final specification than outreach directed at contractors at any point.",
+      },
+      {
+        type: "paragraph",
+        text: "This matters practically because architects and engineers working on a project may be active months before a contractor is even appointed. They are making specification decisions in relative isolation from commercial pressures, based primarily on technical merit, familiarity with the product or system, ease of specification, and track record on comparable projects.",
+      },
+      {
+        type: "heading",
+        text: "Who sits in the specifier layer",
+      },
+      {
+        type: "list",
+        items: [
+          "Architects (from sole practitioners to large practices): typically specify envelope systems, internal finishes, structural elements, and many specialist products for the projects they lead",
+          "Structural and civil engineers: specify foundation systems, structural frames, specialist groundworks, and structural products",
+          "Mechanical and electrical engineers: specify building services, HVAC systems, lighting, power distribution, and related technology",
+          "Interior designers: specify internal fit-out products, furniture systems, floor finishes, and specialist interior components",
+          "Specialist consultants (acoustics, fire engineering, landscape, facade): specify within their discipline and can be the sole influence on particular product categories",
+        ],
+      },
+      {
+        type: "heading",
+        text: "What specifiers actually care about",
+      },
+      {
+        type: "paragraph",
+        text: "Specification decisions are predominantly technical and risk-driven. Architects and engineers are professionally liable for the buildings and infrastructure they design. Their primary interest in a product or service is not cost — that is the contractor's concern at tender — but performance, compliance with current regulations and standards, and reliability of technical support when problems arise on site.",
+      },
+      {
+        type: "paragraph",
+        text: "Outreach that leads with cost savings or commercial outcomes is typically misaligned with how specifiers evaluate options. What cuts through with this audience is evidence of technical competence: compliance documentation, performance testing data, case studies that describe the technical context of previous projects rather than just the client name and project value, and accessible specification support — NBS-format specification clauses, BIM objects, and product data sheets that make it easy to include a product in a specification without additional work.",
+      },
+      {
+        type: "callout",
+        text: "Specifiers are not buying on price — that decision belongs to the contractor. They are buying on confidence that a product or system will perform, comply, and be supportable when the project goes into construction. Cold outreach that ignores this misreads the audience entirely.",
+      },
+      {
+        type: "heading",
+        text: "Building a list of specifiers to target",
+      },
+      {
+        type: "paragraph",
+        text: "LinkedIn is the most practical tool for identifying specifiers at practices working in your target sector. An architect associate at a practice known for healthcare design is a more relevant target for a healthcare-environment flooring system than a commercial director at a main contractor on a healthcare project. Filtering by job title — Architect, Associate, Project Architect, Engineer, M&E Consultant — combined with company type and sector gives a workable starting list.",
+      },
+      {
+        type: "paragraph",
+        text: "The RIBA Chartered Practice directory is publicly accessible and allows filtering by practice size and sector specialism — useful for identifying the practices most likely to be working on projects relevant to your product or service category. For project-level intelligence, Barbour ABI and Glenigan track live construction projects and include consultant team information, which allows outreach timed to live project activity rather than cold account targeting alone.",
+      },
+      {
+        type: "heading",
+        text: "What outreach looks like for this audience",
+      },
+      {
+        type: "paragraph",
+        text: "First contact messaging for specifiers works differently from contractor outreach. The ask in an initial message should be lower-commitment: not a meeting, but a short conversation or access to a technical resource. Specifiers are not under procurement pressure to evaluate vendors — they have no immediate need to meet a supplier unless a specific project requirement creates one. The goal of initial outreach is to get onto their radar as a technically credible supplier for future project cycles, not to generate an immediate sales conversation.",
+      },
+      {
+        type: "paragraph",
+        text: "Useful opening angles include: a recently completed reference project in a building type the practice works in, an update to relevant technical standards or compliance requirements that affects specification decisions, or a new product or system development that addresses a known constraint in your category. These create a reason to make contact that is relevant to the specifier's day-to-day work rather than to the supplier's sales objectives.",
+      },
+      {
+        type: "heading",
+        text: "Timing outreach to project stage",
+      },
+      {
+        type: "paragraph",
+        text: "If you have project intelligence from a database like Barbour ABI, you can time outreach to the early design stages of projects where your product category is relevant. Stage 2 and 3 outreach, when the design team is actively developing specification packages, has much higher engagement potential than outreach during construction when specifications are already set. Even general account outreach to practices that are known to work in your target building sector is more effective than trying to displace an already-specified competitor during project delivery.",
+      },
+      {
+        type: "heading",
+        text: "Common mistakes when targeting this layer",
+      },
+      {
+        type: "list",
+        items: [
+          "Sending the same outreach message to architects as to contractors: they have different concerns, different buying roles, and different professional cultures — the same message does not translate",
+          "Focusing exclusively on price or procurement terms in initial contact, which signals a misunderstanding of where the specifier sits in the procurement process",
+          "Making no technical depth available: a website with no specification support materials, BIM objects, or downloadable product data undermines credibility with an audience that evaluates suppliers on technical substance",
+          "Ignoring the consultant layer entirely and then wondering why products keep being value-engineered out at tender — this is usually a specification problem, not a commercial one",
+          "Reaching out at Stage 5 or later when specifications are already set and the switching cost is too high for the design team to absorb",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Specification-layer outbound is slower to convert than direct contractor outreach. The cycle from initial contact with a practice to a confirmed specification on a live project can be months or longer. But the competitive dynamic it creates — a specified position that the contractor is expected to match — is fundamentally different from competing on equal terms at tender. For companies selling into the UK construction supply chain, treating architects and specifiers as a distinct outreach audience, with tailored messaging and appropriate timing, is one of the higher-leverage strategies available to a well-structured commercial development team.",
+      },
+    ],
+  },
+  {
     slug: "sdr-linkedin-profile-outbound-credibility",
     category: "Sales Development",
     title: "The SDR's LinkedIn Profile as a Sales Asset: What Prospects Check Before They Reply",
