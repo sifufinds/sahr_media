@@ -27,6 +27,101 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "sdr-linkedin-profile-outbound-credibility",
+    category: "Sales Development",
+    title: "The SDR's LinkedIn Profile as a Sales Asset: What Prospects Check Before They Reply",
+    excerpt:
+      "When a prospect receives a cold email or LinkedIn message, a common immediate response is to look up the sender. The SDR's profile either supports credibility at that moment or quietly undermines it — and most SDR profiles are optimised for job hunting rather than sales conversations.",
+    readTime: "7 min read",
+    date: "2 Dec 2026",
+    color: "#10B981",
+    content: [
+      {
+        type: "paragraph",
+        text: "When an SDR sends a cold email, a meaningful portion of recipients will search the sender's name before deciding whether to respond. On LinkedIn specifically, every connection request and InMail creates an implicit invitation to view the sender's profile. This is not unusual behaviour — it is routine due diligence, particularly for senior buyers who receive high volumes of outreach. The question for any SDR team is whether their individual LinkedIn profiles support or undermine the first impression the outreach message was designed to create.",
+      },
+      {
+        type: "paragraph",
+        text: "Most SDR managers spend significant time on message quality, sequence design, and ICP targeting. Very few spend any structured time on the LinkedIn profiles that prospects will view when they check whether the sender is legitimate. The result is a programme that invests heavily in getting the first message right, then loses credibility at the moment the prospect decides whether to engage — because the profile they find looks like it was designed for a job application.",
+      },
+      {
+        type: "heading",
+        text: "What prospects actually look at",
+      },
+      {
+        type: "paragraph",
+        text: "Profile views from cold outreach tend to follow a predictable pattern. Recipients check whether the person exists and appears to work where they claim — a basic legitimacy check that filters out automation and fake accounts. Beyond that, they look at the headline and current role, particularly to gauge seniority and whether the sender appears to have genuine context for their industry. The About section gets read when it exists and is short enough to scan quickly. The activity feed sometimes gets a glance — whether the person shares relevant industry content, or whether the feed is completely empty. What they are not doing is reading a full career history. They are looking for the fastest signal to confirm whether engaging is worth their time.",
+      },
+      {
+        type: "heading",
+        text: "The job-search profile versus the sales-ready profile",
+      },
+      {
+        type: "paragraph",
+        text: "The majority of SDR LinkedIn profiles are optimised, consciously or not, for recruiter discovery. They emphasise tenure, promotions, and achievement metrics — quarterly quota attainment, pipeline volume, meetings booked. This information is exactly what a hiring manager wants to see. For a prospect trying to decide whether to respond to an outreach message, it carries no value and can actively work against engagement. A profile that opens with quota attainment figures signals that this person is focused on their own targets. It makes the outreach feel less like a conversation and more like a volume exercise. The prospect's instinct — that this message is one of many sent to many people — is confirmed rather than challenged.",
+      },
+      {
+        type: "callout",
+        text: "A prospect looking at your SDR's profile is asking one question: 'Is this person someone I would find it useful to talk to?' Everything on the profile either answers yes or answers no. Quota attainment figures answer no.",
+      },
+      {
+        type: "heading",
+        text: "The five most common profile credibility gaps",
+      },
+      {
+        type: "list",
+        items: [
+          "Headline written for recruiters: 'SDR at [Company] | Exceeding Quota | Building Pipeline' says nothing useful to a prospect. A better version positions the SDR in the context of the buyer's world: 'Helping SaaS companies build qualified pipeline in the UK mid-market' or 'Working with construction contractors on new business development.'",
+          "No About section, or a CV summary: a blank About section is a missed opportunity. A CV summary ('Results-driven sales professional with 3+ years of experience...') actively signals job-hunting mode. The About section should be written for a prospect, not a recruiter — a brief, plain-English explanation of what the SDR does, who they typically work with, and what kind of conversations they are there to have.",
+          "Zero visible industry engagement: an SDR targeting SaaS companies who has no posts, no comments, and no visible engagement with SaaS or B2B content looks disconnected from the space they claim to be working in. Even occasional, thoughtful engagement with relevant content adds a credibility layer that a completely empty feed cannot provide.",
+          "Employer branding inconsistency: the company page on the SDR's profile either does not exist, has incomplete information, or looks significantly less professional than the company's main website. Prospects frequently click through to the company page. If it is sparse or unbranded, it creates doubt about whether the company is real or credible.",
+          "Profile completion gaps: no photo, a placeholder banner image, no location, inconsistent employment dates, or a primary language mismatch all create friction. Each incomplete element is a small signal of carelessness — not disqualifying on its own, but accumulating into an impression.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "What a sales-ready SDR profile includes",
+      },
+      {
+        type: "paragraph",
+        text: "A profile designed to support outbound credibility looks fundamentally different from one designed for job-search visibility. The headline puts the SDR in the buyer's context rather than the job market. The About section is short — three to four sentences at most — written in plain English and explaining who the SDR works with and what they help with. It does not begin with 'I am a passionate sales professional.' It begins with something the prospect recognises as relevant to them.",
+      },
+      {
+        type: "paragraph",
+        text: "The Featured section, if used, should contain one or two pieces of content that are genuinely relevant to the SDR's target sector — a short article, a relevant resource, or a company piece that demonstrates sector engagement rather than self-promotion. Work experience entries should reference the types of companies and sectors the SDR has worked with, written in terms that are meaningful to buyers rather than recruiter-readable keywords. The activity feed does not need to be active daily — but occasional, genuine engagement with relevant industry content is visibly better than a completely silent profile.",
+      },
+      {
+        type: "heading",
+        text: "Running a team profile audit",
+      },
+      {
+        type: "paragraph",
+        text: "A structured profile audit takes less time than it sounds. The most practical approach is for the SDR manager to review each team member's profile against a short criteria list, then run a brief session where changes are made together. The goal is not perfection — it is removing the credibility gaps that are actively working against the team's outreach. A profile that scores reasonably across the basics will not be the reason a prospect declines to respond. A profile with multiple obvious gaps can be.",
+      },
+      {
+        type: "list",
+        heading: "Audit checklist",
+        items: [
+          "Headline: does it describe what the SDR does for buyers, or what the SDR wants recruiters to know?",
+          "About section: does it exist, is it short, and is it written for a prospect rather than a hiring manager?",
+          "Photo: professional, recent, and consistent with the seniority level of the buyers being targeted?",
+          "Company page: is the linked company page complete and consistent with the company's main website?",
+          "Recent activity: is there any visible engagement with content relevant to the target sector?",
+          "Employment dates and consistency: does the experience section create any unexplained gaps or inconsistencies that a prospect might notice?",
+          "Language: if the SDR is based in the UK and targeting UK buyers, is everything in British English?",
+        ],
+      },
+      {
+        type: "heading",
+        text: "What to avoid",
+      },
+      {
+        type: "paragraph",
+        text: "Overclaiming on the profile creates its own problems. An SDR profile that reads like a marketing executive's personal brand — polished thought leadership posts, carefully crafted narratives about industry trends, an About section that sounds like it was written by a PR team — can read as inauthentic, particularly for a junior role. The goal is a profile that is clean, clearly positioned, and free of obvious credibility gaps. It does not need to be impressive — it needs to not raise questions. The outreach message already did the job of creating interest; the profile's role is to hold that interest, not introduce doubt. A quiet, well-structured profile that looks like a real person with genuine sector context does exactly that.",
+      },
+    ],
+  },
+  {
     slug: "b2b-outbound-uk-buyer-adaptation",
     category: "Sales Development",
     title: "Adapting B2B Outbound for UK Buyers: Where the American Playbook Falls Short",

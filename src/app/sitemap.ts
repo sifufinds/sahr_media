@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "sdr-linkedin-profile-outbound-credibility",
   "b2b-outbound-uk-buyer-adaptation",
   "ai-sdr-tools-b2b-outbound-evaluation",
   "b2b-partner-referral-channel-lead-generation",
