@@ -27,6 +27,105 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-outbound-saas-financial-services-sector",
+    category: "SaaS Lead Generation",
+    title: "Cold Outreach Into Financial Services: What SaaS SDRs Need to Understand Before the First Message",
+    excerpt:
+      "Financial services is one of the highest-value verticals for SaaS companies and one of the most difficult to sell into via outbound. Understanding how procurement actually works inside banks, insurers, and asset managers helps SDRs get further — and waste less time — than those who treat financial services like any other enterprise account.",
+    readTime: "8 min read",
+    date: "3 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "Banks, insurers, asset managers, wealth managers, and payment firms consistently rank among the most valuable verticals for SaaS companies targeting UK enterprise and mid-market buyers. Contract values are high, reference accounts are powerful, and the sector is under constant pressure to digitise and automate operations. It is also one of the most difficult verticals to sell into via cold outbound, for reasons that go beyond deal complexity. The procurement environment inside financial services organisations operates differently from most other sectors, and cold outreach that ignores this structural reality tends to either stall in the compliance layer or fail to generate a response at all.",
+      },
+      {
+        type: "heading",
+        text: "Why financial services procurement is structurally different",
+      },
+      {
+        type: "paragraph",
+        text: "Financial services firms are FCA-regulated organisations, which means their exposure to third-party vendor relationships is not just a commercial matter — it is a compliance matter. Under operational resilience requirements and outsourcing rules, regulated firms must manage their critical third-party relationships carefully. This creates a formal vendor approval process that often kicks in before a contract can be signed, and sometimes before a proof of concept can be properly authorised. For SaaS companies, even a buyer who wants to move forward is constrained by a process that requires specific documentation: information security questionnaires, data processing agreements, business continuity evidence, and sometimes sign-off from internal risk and compliance teams.",
+      },
+      {
+        type: "paragraph",
+        text: "The practical effect for outbound is that financial services deals tend to have a longer path from expressed interest to signed contract than equivalent-sized deals in less regulated sectors. SDRs who understand this can set realistic expectations with their AEs, qualify accurately for pipeline purposes, and avoid treating early positive engagement as a close signal. SDRs who do not understand it often find that financial services conversations progress promisingly to initial meetings, then stall invisibly inside a vendor approval process that no one told them about.",
+      },
+      {
+        type: "heading",
+        text: "The buying structure inside financial services",
+      },
+      {
+        type: "paragraph",
+        text: "Unlike sectors where a single executive can approve a software purchase, financial services organisations typically involve multiple layers in vendor decisions. The business unit buyer — a head of operations, a finance director, a head of compliance — has budget authority but not sole approval. IT and information security teams run their own evaluation, often independently of the business buyer. Procurement or vendor management teams may apply additional process requirements. Legal and compliance review the contract and data processing terms. And depending on the category of software, the firm's risk management function may need to sign off too.",
+      },
+      {
+        type: "paragraph",
+        text: "This does not mean cold outreach is ineffective. It means the right entry point matters more than in sectors where a single decision-maker can move quickly. An SDR who opens a conversation with a business unit lead and builds genuine interest has a much better chance of navigating the internal process successfully than one who starts with procurement, which tends to be a reactive function rather than an initiating one. Getting to the person who has the problem is still the job — but understanding that this person will need to bring in several other functions before anything is signed shapes how the conversation needs to develop.",
+      },
+      {
+        type: "heading",
+        text: "What messaging works with financial services buyers",
+      },
+      {
+        type: "paragraph",
+        text: "Financial services buyers are sensitive to risk. The language and framing that works in sectors where growth and speed are the dominant priorities — 'move faster', 'scale quickly', 'automate everything' — tends to land less well with buyers who are accountable to regulators for how their organisation uses technology. This does not mean financial services buyers do not care about efficiency or growth; they do. It means the framing needs to include credibility signals they recognise as relevant to their context: how other regulated firms have deployed the product, what the security posture looks like, and whether there are existing compliance features that reduce implementation risk.",
+      },
+      {
+        type: "callout",
+        text: "Financial services buyers are evaluating vendor risk as well as product value. Cold outreach that only addresses the product — and says nothing about the vendor as a credible partner for a regulated firm — answers only half the question the buyer is actually asking.",
+      },
+      {
+        type: "paragraph",
+        text: "Reference accounts matter more in financial services than in most other sectors. A bank or insurer that is early to adopt a new SaaS product is taking on a degree of innovation risk that most procurement processes are designed to minimise. Naming specific comparable firms in a first message — 'we work with [UK challenger bank] and [tier 2 insurer]' — provides the kind of risk signal the buyer needs to justify progressing. If you do not yet have financial services references, being direct about where you are in the journey ('we have a small number of financial services pilot clients and are expanding the vertical') is more credible than vague social proof from unrelated industries.",
+      },
+      {
+        type: "heading",
+        text: "Building a target list for financial services outbound",
+      },
+      {
+        type: "list",
+        items: [
+          "Target by sub-sector: banks and building societies, insurance underwriters, asset managers, wealth managers, and payment or fintech firms all have different operational priorities and buying cultures — a list that conflates all of these is harder to message well than one focused on a specific sub-sector",
+          "Use LinkedIn Sales Navigator to filter by industry (Financial Services), headcount range, and job title — useful entry points vary by product category, but Chief Operating Officer, Head of Operations, Head of Finance, Chief Risk Officer, Head of Compliance, and Chief Digital Officer are common starting points",
+          "The FCA register is publicly accessible and allows you to identify all FCA-authorised firms with their principal contact details — a useful supplementary source for smaller regulated businesses not well-represented on LinkedIn",
+          "Companies House filings can help with firmographic filtering: identifying growth-stage financial services firms, recent incorporations in fintech, or companies with characteristics relevant to your product category",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Running the outreach cadence",
+      },
+      {
+        type: "paragraph",
+        text: "Cadence structure for financial services outbound does not need to be fundamentally different from other enterprise outbound. A mix of channels — email and LinkedIn — spaced over several weeks, with messages that acknowledge the previous contact without being aggressive about it. What differs is the content of each touchpoint. Each message should reinforce the credibility signals that matter to this audience: regulatory familiarity, security posture, comparable client base, and product maturity. A generic sequence lifted from a SaaS playbook built for tech-sector buyers will perform poorly here.",
+      },
+      {
+        type: "paragraph",
+        text: "The ask in a first message should be calibrated to the complexity of the relationship you are asking them to begin. A large financial services firm receiving a cold message asking for a 30-minute product demo with no prior relationship has a low probability of saying yes. An ask framed as a brief conversation about a specific operational challenge — not a demo, not a sales call — reduces the commitment level and is easier to approve internally. The goal of first contact is an exploratory conversation, not an immediate sales process. That framing matters more in financial services than in most other sectors.",
+      },
+      {
+        type: "heading",
+        text: "Common mistakes when targeting financial services",
+      },
+      {
+        type: "list",
+        items: [
+          "Sending case studies from non-regulated industries: a financial services buyer who sees a case study from a media company or retail business gets no signal about whether this vendor has navigated the compliance environment relevant to them",
+          "Ignoring the information security requirement: messaging that makes no mention of security, data processing, or compliance signals either that the product has not been evaluated in a regulated context or that the SDR has not done their research",
+          "Moving too quickly to demo: pushing for a product walkthrough before a prospect has decided you are worth their time is a common mistake that can close conversations that would otherwise have progressed",
+          "Treating all financial services firms as equivalent: a 10-person fintech startup operating under limited FCA permissions has a very different procurement process from a tier 1 bank — the same outreach cadence and messaging rarely works for both",
+          "Starting the conversation with procurement: vendor management teams in financial services are process gatekeepers, not champions — initial outreach that lands with procurement rather than the business buyer is harder to convert into a commercial conversation",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Financial services is a vertical worth the additional complexity for SaaS companies that have the product credibility and security posture to compete. The deals tend to be larger, the contracts longer, and the reference accounts more powerful for opening subsequent opportunities. The outbound strategy that works here is not fundamentally different from good B2B practice — research before contact, relevant messaging, appropriate asks — but the specific requirements of the audience mean that shortcuts common elsewhere will consistently underperform. SDRs who invest time in understanding how financial services firms actually buy, and who position their company as a credible partner for a regulated context, will get more out of this vertical than those who treat it as an extension of a standard enterprise motion.",
+      },
+    ],
+  },
+  {
     slug: "construction-architect-specifier-outbound-b2b",
     category: "Construction Marketing",
     title: "Targeting Architects and Specifiers in UK Construction: The Buyer Layer Most Outbound Programmes Miss",
