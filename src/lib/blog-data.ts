@@ -27,6 +27,108 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-outreach-legal-sector-law-firms-in-house-legal-saas",
+    category: "SaaS Lead Generation",
+    title: "Cold Outreach Into the Legal Sector: Law Firms and In-House Legal Teams as SaaS Buyers",
+    excerpt:
+      "Law firms and corporate in-house legal departments are both in the legal sector but buy software for different reasons, through different structures, and with different risk tolerances. SaaS SDRs who treat them as the same audience tend to underperform in both.",
+    readTime: "7 min read",
+    date: "3 Dec 2026",
+    color: "#6366F1",
+    content: [
+      {
+        type: "paragraph",
+        text: "The UK legal sector is a consistent target for SaaS companies selling practice management, document automation, contract management, e-billing, compliance, and HR software. Contract values are high, retention rates tend to be strong, and a law firm reference carries significant weight when opening conversations with other firms in the same tier. It is also a sector where the same outreach approach rarely works across its two main buyer types: law firms and corporate in-house legal teams operate with different structures, different budget ownership, and different risk tolerances. Treating them as a single audience is one of the most common mistakes SaaS SDRs make when targeting legal.",
+      },
+      {
+        type: "heading",
+        text: "How law firms actually make buying decisions",
+      },
+      {
+        type: "paragraph",
+        text: "Law firms — from large City practices down to regional commercial firms — are structured as partnerships or limited liability partnerships. This creates a buying environment that differs from most corporate contexts in one important way: there is no single executive who can approve a software purchase unilaterally for a firm-wide tool. Technology decisions typically require buy-in from a Practice Technology Director or Head of IT, relevant practice group heads, and in many cases a management committee for any significant investment. Even where a Chief Operating Officer or Director of Finance has nominal authority over operational systems, introducing software that touches fee-earner workflow will typically require partner engagement before anything is confirmed.",
+      },
+      {
+        type: "paragraph",
+        text: "The implication for outbound is that the fastest route to a conversation is not always the fastest route to a sale. Starting with the IT or technology team is a reasonable approach if your product is infrastructure-adjacent, but if you are selling into practice operations — legal workflow, matter management, document generation — getting to fee-earner champions is often more productive. A senior associate or partner who sees value in a tool and raises it internally carries more weight than a technology team that recommends it without fee-earner engagement behind it.",
+      },
+      {
+        type: "heading",
+        text: "How in-house legal teams buy",
+      },
+      {
+        type: "paragraph",
+        text: "Corporate in-house legal departments are a structurally different buyer. The General Counsel or Head of Legal controls the legal team's budget, but capital expenditure on technology typically routes through IT or procurement at mid-market and enterprise companies. Legal departments in smaller companies are often compact — a team of two to five — which means buying decisions can move quickly when the GC is convinced, and very slowly when they are not. At larger corporates, the in-house team may have a dedicated Legal Operations function responsible for technology procurement, which mirrors the IT and technology team dynamic at law firms but tends to have clearer approval processes.",
+      },
+      {
+        type: "paragraph",
+        text: "The in-house legal buyer is under different pressure from the law firm buyer. Law firms use technology to protect fee-earner time and deliver client service efficiently. In-house legal teams are cost centres, increasingly under pressure to demonstrate efficiency and reduce spend on external counsel. Technology that helps the in-house team do more without increasing headcount or external legal spend — contract management tools, self-service request portals, automated review — speaks directly to the internal business case they need to make to their CFO. That framing tends to land better than messaging built for the law firm context, where the value proposition centres on protecting billable time and client output quality.",
+      },
+      {
+        type: "callout",
+        text: "Law firms and in-house legal teams are both in the legal sector, but they are buying for structurally opposite reasons. Law firms use technology to deliver services more efficiently and profitably. In-house teams use it to avoid external legal spend and do more with their existing headcount. The same message rarely serves both.",
+      },
+      {
+        type: "heading",
+        text: "Messaging that works with legal buyers",
+      },
+      {
+        type: "paragraph",
+        text: "Both law firm and in-house legal buyers share one characteristic: they are professionally cautious. Lawyers are trained to identify risk in propositions, and that habit does not turn off when they receive a sales message. Outreach that makes strong unqualified claims tends to create scepticism rather than interest. Qualified, specific claims — framed around what firms of a comparable size or type have achieved — are more effective, particularly when they can be traced back to a named reference client in a recognisable context.",
+      },
+      {
+        type: "paragraph",
+        text: "Data protection is a significant concern for both buyer types. Law firms handle highly sensitive client information and are subject to SRA conduct rules around confidentiality and data handling. In-house teams handle sensitive commercial and HR information and are accountable to their data protection officer and Group IT. Messaging that addresses data processing, security posture, and information handling early — not buried in a later-stage information pack — removes one of the first internal objections a legal buyer will raise. It also signals that you understand the environment you are selling into, which matters in a sector where vendor credibility is part of the buying decision.",
+      },
+      {
+        type: "paragraph",
+        text: "Professional peer references carry more weight in legal than in most other sectors. Law firms look to what comparable firms in their tier are using; in-house teams look to what peers at similar-sized organisations have deployed. Named references in the same context provide far more conversion signal than generic claims about working with leading legal teams. If you do not yet have strong legal sector references, being direct about your position — that you have a small number of initial legal sector clients and are building the vertical — is more credible than vague proof from unrelated industries.",
+      },
+      {
+        type: "heading",
+        text: "Building a prospecting list for the legal sector",
+      },
+      {
+        type: "list",
+        heading: "For law firms:",
+        items: [
+          "LinkedIn Sales Navigator filtered by industry (Law Practice), headcount range, and UK geography gives a solid working list of commercial practices across City, national, and regional tiers",
+          "The Law Society's Find a Solicitor directory is publicly accessible and covers all SRA-regulated firms in England and Wales — useful for identifying firms in specific practice areas or geographies",
+          "Legal 500 and Chambers and Partners rank UK law firms by practice area and tier — helpful if your product is specific to a practice group such as real estate, employment, or corporate",
+          "Job titles to target vary by product type: Head of IT or Practice Technology Director for infrastructure and firm-wide systems, COO or Director of Finance for operational tools, senior fee-earners in relevant practice groups for practice-specific products",
+        ],
+      },
+      {
+        type: "list",
+        heading: "For in-house legal teams:",
+        items: [
+          "LinkedIn filters combining industry and job title (General Counsel, Head of Legal, Legal Operations Manager, Legal Counsel) work well for mid-market and large corporate targets",
+          "Companies House and commercial data sources help narrow to companies above a revenue or headcount threshold where a dedicated in-house legal function is likely to exist",
+          "LinkedIn Sales Navigator department headcount filters can identify companies with meaningful legal teams rather than a sole GC handling everything",
+          "Job posting signals are useful here — a company advertising for a second or third in-house lawyer, or a Legal Operations role, is a team growing past the point where manual processes work",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Common mistakes when targeting legal sector buyers",
+      },
+      {
+        type: "list",
+        items: [
+          "Using hyperbolic claims without qualification: legal buyers will dismiss them and the credibility damage carries into every subsequent touchpoint in the same cadence",
+          "Sending the same sequence to law firms and in-house teams: different structure, different pressure, different value proposition — treat them as separate outbound motions with separate messaging",
+          "Missing the IT sign-off route for firm-wide systems: even when your champion is a fee-earner or department head, most firm-wide implementations at law firms require IT involvement — build relationships with both simultaneously where possible",
+          "Using social proof from non-legal industries: a law firm or in-house team needs to see that comparable legal peers have adopted and trust the product; a retail or media reference provides no relevant signal",
+          "Underweighting data handling in the first message: legal buyers will raise this internally regardless of whether you raise it first — addressing it proactively signals sector understanding and removes one early objection before it has a chance to stall progress",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Legal is a sector where relationship and credibility carry significant weight in the buying decision. Cold outreach that demonstrates genuine understanding of how legal organisations buy — their professional risk awareness, their data handling constraints, their peer-reference culture — will consistently outperform generic SaaS messaging. The SDR who does ten minutes of research into a firm, finds a relevant peer reference, and addresses data handling in the first message is in a different category from the one sending a standard enterprise cadence. That gap is especially wide in legal, where buyers are professionally trained to distinguish between someone who understands their world and someone who does not.",
+      },
+    ],
+  },
+  {
     slug: "b2b-outbound-saas-financial-services-sector",
     category: "SaaS Lead Generation",
     title: "Cold Outreach Into Financial Services: What SaaS SDRs Need to Understand Before the First Message",
