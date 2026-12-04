@@ -27,6 +27,123 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-cold-outreach-uk-logistics-transport-saas",
+    category: "SaaS Lead Generation",
+    title: "Cold Outreach Into UK Logistics and Transport: What SaaS SDRs Need to Know",
+    excerpt:
+      "UK logistics and transport is a large, operationally intense sector with consistent SaaS spend across fleet management, compliance, and supply chain tools — but its buying culture is shaped by driver regulations, tight margins, and operational leaders who have little time for technology-first messaging.",
+    readTime: "7 min read",
+    date: "4 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "UK logistics and transport is a persistent target for SaaS companies selling fleet management and telematics systems, transport management software (TMS), warehouse management systems (WMS), driver compliance and tachograph tools, route optimisation platforms, last-mile delivery software, and workforce scheduling tools. The sector is large, operationally intensive, and under sustained cost and regulatory pressure — conditions that consistently create technology buying cycles. It also generates strong reference accounts: a named 3PL, a regional haulier with a recognisable fleet size, or a last-mile operator serving a major retailer carries credibility when approaching other operators at comparable scale. The challenge is that logistics buyers are operationally focused, time-constrained, and deeply sceptical of vendor approaches that do not demonstrate sector understanding — and cold outreach that misreads this context either goes unanswered or generates sharp rejections.",
+      },
+      {
+        type: "heading",
+        text: "How logistics buyers think about technology decisions",
+      },
+      {
+        type: "paragraph",
+        text: "Logistics and transport companies run on margins that leave very little room for error — in vehicle utilisation, fuel consumption, driver hours compliance, customer SLA adherence, and labour cost management. Technology investment in this sector is evaluated by its direct effect on these operational metrics: does this reduce fuel spend, eliminate a compliance risk, improve fleet utilisation, reduce driver turnover, or cut the cost of a fulfilment operation? The vocabulary that lands in logistics — load efficiency, tachograph compliance, driver debriefs, POD (proof of delivery), yard management, carrier rates — is operational. A message that leads with software architecture or platform capabilities will be read by a buyer who is thinking about whether the trucks will be loaded and on the road by 06:00.",
+      },
+      {
+        type: "paragraph",
+        text: "Regulatory compliance is an unusually strong buying driver in logistics and transport. Operators holding an O-licence (operator licence) are subject to DVSA oversight, driver hours rules under EU and AETR regulations, working time legislation, and vehicle roadworthiness requirements. A compliance failure can result in licence curtailment, suspension, or revocation — the kind of outcome that ends a business rather than just creating a problem to manage. Any SaaS product that reduces compliance exposure — tachograph analysis software, driver debrief systems, digital vehicle inspection tools, or automated infringement reporting — has a buying case grounded in operational risk, not productivity gains. SDRs who understand the O-licence environment and can speak to compliance requirements will find that this angle opens more conversations than any other in the road transport market.",
+      },
+      {
+        type: "heading",
+        text: "The two segments: road haulage and 3PL versus supply chain and distribution",
+      },
+      {
+        type: "paragraph",
+        text: "The logistics sector divides into two distinct buying cultures. Road hauliers and owner-operators — companies whose core business is moving freight under their own O-licence — are operationally lean, often family-owned or privately held, and make technology decisions in a relatively short cycle driven by the owner-director, Transport Manager, or Operations Director. IT is rarely a distinct function at mid-market scale; technology decisions are made by operational leaders with direct line of sight to the business problem. These buyers respond well to messages framed around compliance risk, driver cost, and vehicle utilisation. They are time-constrained and sceptical of vendors who have not done basic homework, but they are accessible via LinkedIn and RHA/Logistics UK directories and will engage quickly when the problem framing is accurate.",
+      },
+      {
+        type: "paragraph",
+        text: "Third-party logistics providers (3PLs), supply chain companies, and in-house distribution operations within larger retailers or manufacturers operate closer to an enterprise buying model, particularly at scale. Here, there is a Head of IT or IT Director, a procurement function, and a formal evaluation process for significant technology investments. The operational champion — a Logistics Director, Head of Warehousing, or Supply Chain Director — builds and owns the business case, but IT and procurement are involved in vendor selection. For SaaS companies, this means multi-threaded outbound: reaching both the operational champion and the IT function, with messaging calibrated to each. The 3PL and supply chain segment is also more likely to have formal RFP processes for significant system replacements — particularly WMS, TMS, and yard management systems — which means pipeline built through outbound can still face a competitive procurement process before close.",
+      },
+      {
+        type: "heading",
+        text: "Who makes the buying decision by product category",
+      },
+      {
+        type: "list",
+        items: [
+          "Fleet management and telematics: typically the Fleet Manager or Head of Fleet is the primary champion; in mid-market hauliers, the Transport Manager (a legally required role for O-licence holders) is often the most knowledgeable buyer and the most effective first contact; IT is involved in data integration and system security at larger companies",
+          "Driver compliance and tachograph management: the Transport Manager is the statutory compliance owner and almost always the initiating buyer — this is a regulatory requirement first and a technology decision second, which creates a sharper, more urgent buying case than most SaaS categories",
+          "Transport Management System (TMS): typically requires Operations Director or Head of Logistics as champion, with IT Director involvement for data and integration requirements; at scale, a Supply Chain Director or COO may hold the final approval",
+          "Warehouse Management System (WMS): the Head of Warehousing or Warehouse Operations Manager is the primary functional buyer; in a 3PL, the Operations Director or Logistics Director typically drives the business case; IT is a material stakeholder for systems of this complexity",
+          "Route optimisation and last-mile delivery: the Head of Delivery Operations or Logistics Director is the typical champion; for companies with customer-facing delivery SLAs, the customer service or account management leadership often has secondary influence because delivery performance directly affects client relationships",
+          "Driver and workforce scheduling: HR and Operations are joint stakeholders, with the Operations Director or Head of Transport holding the primary business case; in companies under sustained driver shortage pressure, this category attracts senior attention that routine workforce tools do not",
+        ],
+      },
+      {
+        type: "heading",
+        text: "What messaging lands with logistics and transport buyers",
+      },
+      {
+        type: "paragraph",
+        text: "The most effective first messages to logistics buyers are written in operational language and frame the problem before the solution — specifically, problems the buyer is already managing. Compliance risk (tachograph infringements, driver hours breaches, DVSA operator compliance risk scores), vehicle utilisation and empty running, fuel cost and driver behaviour, customer SLA breach costs, and rising labour costs are all live concerns across most of the sector. A first message that opens with recognition of one of these pressures — not generic productivity language — creates a different quality of response than a feature-led approach.",
+      },
+      {
+        type: "callout",
+        text: "Logistics buyers receive a high volume of outbound from technology vendors, and they screen messages quickly. The messages that get read are those that use operational language, name a specific pressure the buyer recognises, and reference a comparable operator at a similar scale or service type. A message that could have been sent to any company in any sector will be ignored; one that demonstrates you understand the sector is in a different category.",
+      },
+      {
+        type: "paragraph",
+        text: "Reference accounts matter considerably in logistics, and the specificity of the reference matters more than its scale. A road haulier reference does not transfer cleanly to a 3PL, and a temperature-controlled food distribution reference carries more weight with other cold chain operators than a general freight reference of the same size. Where you have references in a specific sub-sector — bulk liquid tanker operators, refrigerated transport, next-day parcel delivery, construction materials distribution, container haulage — using that specificity in messaging signals that you understand the operational environment, not just the sector label. If your reference base is thin, being direct about where you are is more credible than a vague claim about working with leading UK logistics providers.",
+      },
+      {
+        type: "heading",
+        text: "Building a prospecting list for UK logistics and transport",
+      },
+      {
+        type: "list",
+        items: [
+          "The Road Haulage Association (RHA) and Logistics UK (formerly the Freight Transport Association) are the two main trade bodies for the sector; both publish event programmes, awards, and directories that identify active operators and their senior leadership",
+          "The UK Warehousing Association (UKWA) publishes member directories covering 3PLs and warehousing operators; the Chartered Institute of Logistics and Transport (CILT) has a professional network that includes senior logistics and supply chain leaders across the sector",
+          "Companies House SIC codes for road haulage (49410), warehousing and storage (52100), and other freight transport activities identify the universe of UK operators; filtering by headcount and geography narrows to the addressable mid-market",
+          "LinkedIn Sales Navigator filtered by industry (Logistics and Supply Chain, Transportation/Trucking/Railroad) combined with UK geography, company size, and job title provides working contact lists — search specifically for Transport Manager, Fleet Manager, Head of Logistics, Logistics Director, and Operations Director titles",
+          "Job posting signals work effectively in logistics: a company advertising for a Transport Manager, Digital Operations Lead, or Telematics Analyst is typically mid-way through an operational improvement cycle; a company recruiting multiple drivers alongside a Transport Planner role signals growth that often precedes a technology review",
+          "Logistics UK's Motor Transport Awards, the RHA's Haulage Champion of the Year, and the UKWA Warehouse Innovation Awards identify operators investing actively in operational improvement — award entries and winners are publicly listed and name both the company and its senior leadership",
+          "Contracts Finder occasionally surfaces logistics-related technology procurement notices from public sector-contracted logistics providers; most commercial logistics technology procurement is not publicly tendered, but public sector contracts held by logistics companies are a signal of company scale and procurement maturity",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Working with logistics procurement timelines",
+      },
+      {
+        type: "paragraph",
+        text: "Technology procurement in mid-market road haulage moves relatively quickly by enterprise standards. Owner-directors and Transport Managers who recognise a compliance or operational problem can move from initial conversation to a commercial decision in weeks rather than months, particularly for point solutions like tachograph management, driver behaviour monitoring, or vehicle inspection tools. The urgency is often real — a DVSA examination, a near-miss incident, or a notification of an O-licence compliance visit can accelerate a buying decision considerably. SDRs who understand these triggers and can position their product as a risk reduction tool during an acute compliance concern will convert at a higher rate than those running a standard enterprise sales motion.",
+      },
+      {
+        type: "paragraph",
+        text: "At the 3PL and supply chain end of the market, procurement timelines are longer and more structured. A WMS replacement or TMS implementation at a mid-to-large 3PL is a multi-year project with significant capital commitment, internal politics around system change, and a procurement process that may formally require competitive tender above certain contract values. For these accounts, early-stage pipeline built through outbound feeds revenue quarters away, and the SDR motion is about getting on the shortlist for the next evaluation cycle rather than generating immediate pipeline. Getting to the operational champion before they issue an RFP is the structural advantage that outbound provides — a vendor who is already in conversation with the Head of Logistics before the formal process starts is in a materially better position than one responding to a tender they did not influence.",
+      },
+      {
+        type: "heading",
+        text: "Common mistakes when targeting UK logistics",
+      },
+      {
+        type: "list",
+        items: [
+          "Leading with software features and integration architecture: logistics buyers are evaluating whether a vendor understands their operation, not their tech stack — operational language and problem framing should precede any discussion of product capabilities",
+          "Treating haulage and 3PL as the same market: a road haulier and a 3PL have different regulatory environments, different buying triggers, and different internal structures — messaging that works for one will often miss with the other",
+          "Missing the Transport Manager as a buyer: in road haulage, the Transport Manager is a statutory role with direct compliance ownership and significant influence over technology decisions — omitting this title from a prospecting list misses one of the most motivated buyers in the sector",
+          "Ignoring the O-licence compliance angle: compliance risk is a sharper buying case in road transport than in almost any other sector; a vendor who fails to connect their product to DVSA compliance, operator compliance risk scores, or driver hours management is leaving the most compelling entry point untouched",
+          "Applying an enterprise sales timeline to mid-market haulage: owner-managed hauliers move faster than the enterprise buying model predicts — an SDR who waits for a formal evaluation process to begin in a company that makes decisions at director level within days is structuring a sales motion that is too slow for the opportunity",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Logistics and transport is a sector where SDR outreach tends to be less sophisticated than in financial services or legal, which creates a real quality advantage for teams willing to invest in sector understanding. A first message that uses operational language, names a compliance or cost pressure the buyer recognises, and references a comparable operator in the right sub-sector will be in a different category from the generic SaaS outreach most logistics buyers receive. The investment in understanding the O-licence environment, the trade body landscape, and the difference between a haulier and a 3PL pays off in a sector where most competitors are still sending technology-first messages to buyers who are thinking about whether the fleet will pass its next DVSA check.",
+      },
+    ],
+  },
+  {
     slug: "b2b-cold-outreach-uk-manufacturing-industrial-saas",
     category: "SaaS Lead Generation",
     title: "Cold Outreach Into UK Manufacturing: What SaaS SDRs Need to Know",
