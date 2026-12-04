@@ -27,6 +27,118 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-cold-outreach-uk-retail-fmcg-saas",
+    category: "SaaS Lead Generation",
+    title: "Cold Outreach Into UK Retail and FMCG: What SaaS SDRs Need to Know",
+    excerpt:
+      "UK retail and FMCG is a large, commercially driven sector investing steadily in technology across supply chain, workforce management, and digital operations — but its buying culture is shaped by margin pressure, formal procurement, and a wide gap between enterprise retailers and challenger brands that demands distinct approaches for each.",
+    readTime: "8 min read",
+    date: "4 Dec 2026",
+    color: "#8B5CF6",
+    content: [
+      {
+        type: "paragraph",
+        text: "UK retail and FMCG is one of the most consistently active SaaS buying sectors in the country. Retailers of all sizes are investing in inventory and demand planning tools, workforce scheduling and labour management systems, e-commerce and order management platforms, in-store analytics and loss prevention tools, loyalty and customer data platforms, and ERP and finance management software. FMCG manufacturers and brand owners sit alongside this with their own SaaS stack covering trade spend management, demand forecasting, retail execution, and sales force automation tools. The sector is large enough to generate substantial addressable market at multiple deal sizes, and the sustained pressure from cost inflation, e-commerce competition, and shifting shopper behaviour has created an environment where technology buyers are genuinely evaluating new solutions — not just reviewing contracts. The challenge for SDRs is that retail is a mature SaaS buying environment where most technology vendors already target the same organisations, procurement is often formal above certain spend thresholds, and the gap between an enterprise grocer and an independent specialist retailer is wide enough to require distinct approaches for each.",
+      },
+      {
+        type: "heading",
+        text: "How retail and FMCG buyers evaluate technology",
+      },
+      {
+        type: "paragraph",
+        text: "The commercial pressure in UK retail is real and consistent. Retailers are managing costs across a supply chain that remains expensive and unpredictable, a workforce whose scheduling costs are material to store profitability, and a consumer environment where price sensitivity has hardened. Technology investment is evaluated in direct relation to these pressures: does this reduce waste, improve labour scheduling efficiency, reduce markdowns, improve stock availability, speed up fulfilment, or give the trading team better visibility into what is selling and where? The vocabulary that lands in retail — availability, planogram compliance, markdown cadence, shrinkage, labour-to-sales ratio, days of cover, sell-through — is commercial and operational. A message that leads with integration architecture, platform scalability, or AI-powered insights will be read by a buyer who is primarily thinking about whether stock will be on shelf and whether the wage bill is manageable for the period.",
+      },
+      {
+        type: "paragraph",
+        text: "FMCG manufacturers think about their retail technology stack differently from retailers. The core commercial concern for an FMCG business selling through retail channels is what happens to their product at the shelf — availability, distribution, pricing, promotional compliance, and visibility relative to competitors. Tools that give field sales teams better data, improve promotional ROI tracking, or automate the management of trade spend (which can represent a significant share of a large FMCG company's revenue) are evaluated against measurable commercial outcomes. This is a different buying context from a retailer managing internal operations, and SDRs who conflate the two markets will find their messaging missing both.",
+      },
+      {
+        type: "heading",
+        text: "The two segments: retailers versus FMCG manufacturers and brands",
+      },
+      {
+        type: "paragraph",
+        text: "The retail buyer universe divides in ways that matter for outreach. At the enterprise end — the major grocery multiples, large department stores, national fashion chains — there is a mature IT function, formal procurement with approval thresholds, a Digital or Technology Director, and functional heads who build business cases for the commercial, supply chain, and operations functions. Technology decisions at this end of the market follow a recognisable enterprise buying cycle: an internal champion, an IT evaluation, a procurement stage, potentially an RFP. The SDR opportunity here is to reach the functional champion before a formal process is initiated — a Head of Supply Chain or Head of Store Operations who is already thinking about a problem is a materially better prospect than a contact name on an RFP that has already been issued.",
+      },
+      {
+        type: "paragraph",
+        text: "Challenger retailers, independent specialists, and fast-growing direct-to-consumer brands operate on shorter procurement timelines and are often in a period of active investment in their operational infrastructure. A multi-site specialist retailer that has outgrown its original stock management system, or a DTC brand scaling into wholesale and retail distribution for the first time, is an actively motivated buyer who often makes decisions quickly once they have identified the right solution. This end of the market is accessible via LinkedIn and company-level research tools and responds well to targeted, specific messaging that speaks to their growth stage and operational maturity.",
+      },
+      {
+        type: "heading",
+        text: "Who makes the buying decision by product category",
+      },
+      {
+        type: "list",
+        items: [
+          "Inventory management and demand planning: the Head of Buying Operations, Supply Chain Director, or Replenishment Manager is the primary functional buyer; in smaller retailers the Trading Director or Head of Merchandise often holds this remit; IT is involved in systems integration at scale but the business case is owned by the commercial or supply chain function",
+          "Workforce management and labour scheduling: the Head of People Operations or HR Director is the initiating buyer in larger retailers; in store-operations-led businesses the Retail Operations Director or Head of Stores may own this alongside HR; finance holds the commercial approval because labour cost is material to store profitability",
+          "E-commerce and order management platforms: the Chief Digital Officer or Head of Ecommerce drives the business case; in retail businesses that treat digital as a channel rather than a separate P&L, the Ecommerce Director or Head of Digital Channels is the champion with IT Director involvement for systems integration",
+          "Loyalty and customer data platforms: the Head of CRM, Head of Customer, or Marketing Director typically holds this; in grocery and fuel retail, the data and analytics function is a co-stakeholder because loyalty data is commercially central to the business",
+          "In-store analytics and loss prevention: Retail Operations Directors and Heads of Loss Prevention are the primary buyers; finance and security leadership may be involved depending on company structure",
+          "FMCG trade spend and retail execution tools: the National Account Manager team, Head of Customer Marketing, or Commercial Director initiates these purchases; in larger FMCG businesses a dedicated Revenue Growth Management function may hold responsibility for trade investment tools",
+        ],
+      },
+      {
+        type: "heading",
+        text: "What messaging lands with retail and FMCG buyers",
+      },
+      {
+        type: "paragraph",
+        text: "The most effective first messages to retail buyers frame the problem in commercial language before describing any solution — and the problem they frame should be recognisable from the buyer's current operating environment. Stock availability and waste, labour cost management, markdown reduction, fulfilment SLA performance, and promotional effectiveness are live concerns across most of the sector. A message that opens with a specific operational pressure — not a generic claim about transformation or efficiency — creates a qualitatively different response than a feature-first approach. The specificity of the company reference matters: a named grocery retailer at comparable scale, a fashion chain in the same tier, or a DTC brand at a similar growth stage transfers credibility in a way that a vague claim about leading retailers does not.",
+      },
+      {
+        type: "callout",
+        text: "Retail buyers receive a high volume of outbound from technology vendors, and the market is experienced enough to screen generic approaches immediately. The messages that earn engagement are those written in operational and commercial language — availability, margin, labour, waste, sell-through — that name a pressure the buyer already recognises. A first message that could have been sent to any company in any sector will be treated the same way: ignored.",
+      },
+      {
+        type: "heading",
+        text: "Building a prospecting list for UK retail and FMCG",
+      },
+      {
+        type: "list",
+        items: [
+          "LinkedIn Sales Navigator filtered by industry (Retail, Consumer Goods, Food and Beverages) combined with UK geography, company size, and job title produces effective starting lists — the most productive titles vary by product category but consistently include Head of Supply Chain, Head of Ecommerce, Retail Operations Director, Head of HR/People, Head of Buying, and CIO/IT Director",
+          "The British Retail Consortium (BRC) and the Institute of Grocery Distribution (IGD) publish event calendars, awards programmes, and research that surface active retailers and their senior leadership; IGD in particular covers FMCG and food retail with research depth that makes it useful for understanding sector-level buying triggers",
+          "Companies House SIC codes for retail (codes 47xxx) and food manufacturing (codes 10xxx, 11xxx) combined with headcount filtering identifies the addressable universe of UK operators at mid-market and above",
+          "The Grocer magazine, Retail Gazette, and Drapers (for fashion) regularly profile retailers and their leadership, covering new appointments, strategic initiatives, and investment in operational change — these are rich sources of trigger-based prospecting signals",
+          "Job posting signals work well in retail: a retailer advertising for a Supply Chain Technology Lead, Head of Digital Operations, or Demand Planning Manager is typically mid-way through a technology evaluation; a FMCG company recruiting a Revenue Growth Management Analyst or Trade Investment Manager signals activity in those SaaS categories",
+          "Food and drink FMCG companies can be identified via the Food and Drink Federation (FDF) member directory, which covers manufacturers by size and category; awards programmes like The Grocer Gold Awards identify brands actively investing in commercial development",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Working with retail procurement timelines",
+      },
+      {
+        type: "paragraph",
+        text: "Technology procurement in mid-market retail moves at varying speeds depending on company structure and investment cycle. Fast-growing challenger retailers and scaling DTC brands can move from initial conversation to a commercial decision in a matter of weeks for point solutions — inventory management, workforce scheduling, or analytics tools — particularly where the operational need is acute and the internal process is light. The SDR who reaches a Retail Operations Director who is actively struggling with a scheduling problem, or an Ecommerce Director who knows their current order management platform is limiting growth, will find that the sales cycle is shorter than the enterprise model predicts.",
+      },
+      {
+        type: "paragraph",
+        text: "At enterprise scale — large grocery multiples, national department stores, or major fashion retailers — procurement timelines are significantly longer and more structured. Technology investments above material spend thresholds require formal business cases, IT evaluation, procurement involvement, and in some cases external review. The practical implication for outbound is that enterprise retail pipeline built today feeds revenue quarters away, and the SDR motion is about relationship-building and business case influence rather than immediate conversion. The structural advantage of outbound at this end of the market is getting to the functional champion before a formal evaluation begins — a vendor already in conversation with the Head of Supply Chain before an RFP is issued is in a different competitive position from one responding to a brief that someone else helped shape.",
+      },
+      {
+        type: "heading",
+        text: "Common mistakes when targeting UK retail and FMCG",
+      },
+      {
+        type: "list",
+        items: [
+          "Conflating retailers and FMCG manufacturers: these are different buying environments with different internal structures, different operational problems, and different buying triggers — messaging calibrated to one will often miss with the other",
+          "Treating all retailers as the same market: an enterprise grocery multiple and a challenger fashion brand have different buying cultures, different procurement structures, and different levels of operational sophistication; a single message strategy will not serve both effectively",
+          "Leading with digital transformation messaging: retail buyers have heard this language for years and it no longer carries credibility — operational specificity (availability, margin, labour cost, sell-through) outperforms category-level claims every time",
+          "Missing the commercial buying triggers: retailer technology investment tends to accelerate when margin pressure is acute, when a business is scaling rapidly, or when a strategic initiative (new channel, new market, new fulfilment model) requires new infrastructure — outbound timed to these signals consistently outperforms undifferentiated volume approaches",
+          "Reaching only IT when the business case sits in commercial or operations: in retail, technology budgets are frequently championed by functional leaders in supply chain, trading, or digital rather than IT — an SDR who targets only the CIO or IT Director will miss the operational champions who actually initiate and own these buying decisions",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "UK retail and FMCG is a genuinely active SaaS buying market with a range of segments that reward distinct approaches. The investment in understanding the difference between a mid-market grocery retailer and an FMCG brand, between a challenger DTC business and an enterprise department store, translates directly into more accurate prospecting, sharper messaging, and higher conversion from cold outreach. Most SaaS vendors approach retail with the same generic outreach they apply to every sector; the ones who invest in operational language, commercial specificity, and correctly targeted contacts will find a materially different quality of response.",
+      },
+    ],
+  },
+  {
     slug: "b2b-cold-outreach-uk-logistics-transport-saas",
     category: "SaaS Lead Generation",
     title: "Cold Outreach Into UK Logistics and Transport: What SaaS SDRs Need to Know",
