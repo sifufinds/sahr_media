@@ -27,6 +27,115 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-cold-outreach-uk-hospitality-hotels-restaurants-saas",
+    category: "SaaS Lead Generation",
+    title: "Cold Outreach Into UK Hospitality: What SaaS SDRs Need to Know",
+    excerpt:
+      "UK hospitality — hotels, restaurant groups, pub chains, and leisure operators — is a sizable SaaS buying market where operational pressures, thin margins, and high staff turnover create distinct buying triggers and decision-making structures that differ markedly from corporate software buyers.",
+    readTime: "7 min read",
+    date: "5 Dec 2026",
+    color: "#EC4899",
+    content: [
+      {
+        type: "paragraph",
+        text: "UK hospitality covers a wide commercial landscape: branded hotel chains and independent operators, national restaurant groups and regional multi-site businesses, managed pub groups and tenanted estate operators, leisure and entertainment venues, and the growing contract catering and facilities management sector. The SaaS buying activity across this landscape is substantial and growing: property management systems for hotels, revenue management software, restaurant EPoS and ordering platforms, workforce scheduling and HR systems, procurement and inventory management tools, guest experience and loyalty platforms, and business intelligence and reporting software all have active buyers at different levels of the market. The sector's commercial characteristics — high labour costs, thin operating margins, complex multi-site management, and significant operational dependency on technology — create a buying culture that is pragmatic, operationally focused, and increasingly receptive to technology that can demonstrably reduce cost or improve yield. The challenge for SDRs is that hospitality is fragmented across ownership models, operates in genuinely margin-constrained conditions, and has a decision-making structure that varies significantly between a single-site independent operator and a PLC-owned national chain.",
+      },
+      {
+        type: "heading",
+        text: "How hospitality businesses evaluate technology",
+      },
+      {
+        type: "paragraph",
+        text: "Hospitality operators evaluate technology differently from most corporate buyers, and understanding this shapes how outreach should be framed. The sector operates on margins that leave limited tolerance for technology initiatives that consume management time, require extended implementation, or fail to deliver measurable operational impact within a short timeframe. SaaS purchases in hospitality are predominantly evaluated against operational metrics: labour cost as a percentage of revenue, RevPAR (revenue per available room) for hotels, food and beverage cost percentage, staff scheduling efficiency, and upsell revenue. Vendors who can frame the value of their product in these operational terms — rather than in generic software efficiency claims — are taken more seriously in this environment. Technology that integrates with existing systems is also weighted heavily: hospitality operators typically run several interconnected platforms (PMS, POS, payroll, booking engine), and new additions that require custom integration work are viewed sceptically by already stretched operations teams.",
+      },
+      {
+        type: "paragraph",
+        text: "The budget authority structure in hospitality differs by size and ownership model. In a single-site or small-group independent, the owner-operator or General Manager typically makes or heavily influences all technology purchase decisions, with little formal procurement process. In a mid-size group of 5–50 sites, a Finance Director, Head of Operations, or IT Director will typically lead evaluation while the Managing Director or CEO holds final approval. In large chains and PLCs, formal procurement processes, supplier approval frameworks, and multi-year technology roadmaps govern what gets bought — and reaching the right person in the right function is as important as the message itself. Cold outreach that ignores this structure — sending the same message to a sole trader independent and a national estate operator — consistently underperforms relative to outreach calibrated to the right organisational tier.",
+      },
+      {
+        type: "heading",
+        text: "Key segments: what each looks like for SDRs",
+      },
+      {
+        type: "paragraph",
+        text: "Independent and boutique hotels represent a large population of potential buyers for property management, revenue management, and guest experience tools. These operators often run legacy on-premise PMS platforms with limited integration capability and face competitive pressure from online travel agencies and booking platforms that larger chains can absorb more easily. The buying trigger for this segment is typically a growth event (opening a second property, taking on a management contract) or a pain point with the current system (inability to integrate with modern booking channels, manual reporting, unreliable support). The decision-maker is usually the owner-operator or General Manager, who makes pragmatic decisions based on operational impact rather than formal ROI models. This segment can move quickly when the problem is clear.",
+      },
+      {
+        type: "paragraph",
+        text: "National branded hotel chains and large independent groups operate with more structured technology programmes and longer buying cycles. These organisations typically have an IT Director, Head of Technology, or Director of Revenue Management who oversees the technology estate and leads vendor evaluation. The CTO or IT Director is usually the right outreach target for PMS, integrations, and technology infrastructure; the Revenue Manager or Director of Revenue Management for revenue optimisation and pricing tools; the HR or People Director for workforce and scheduling platforms. The buying cycle for a national chain can extend over many months and involve multiple stakeholders, a formal RFP, and pilot requirements — but the deal values are proportionally larger, and winning a branded chain often creates reference customer value that justifies the longer sales cycle.",
+      },
+      {
+        type: "paragraph",
+        text: "Restaurant groups and national pub operators are predominantly buyers of EPoS, ordering, inventory, and workforce management tools. The pub estate in the UK is divided between managed houses — where the pub company employs the bar staff and runs the operation directly — and tenanted or leased houses, where an independent operator runs the business under agreement with the pub company. Managed estate operators buy technology centrally through a Head of Technology or IT function; tenanted estate operators have less direct technology control over individual sites. For SaaS vendors, managed pub groups and national restaurant chains with a centralised IT function are the more productive targets for outbound — tenanted estates require a different go-to-market model closer to SMB or partner sales. For restaurant groups specifically, the Operations Director, Head of Technology, and Finance Director are the typical buying committee for significant platform decisions.",
+      },
+      {
+        type: "heading",
+        text: "Who makes buying decisions by product category",
+      },
+      {
+        type: "list",
+        items: [
+          "Property management systems (hotels): the IT Director or Head of Technology leads evaluation in group operators; in independent hotels, the General Manager or owner-operator holds approval; the Revenue Manager and Finance Director are critical commercial stakeholders whose sign-off is typically required; the switching cost for PMS is high, so these decisions are infrequent and require a strong operational case built around a clear pain point with the current system",
+          "Revenue management software: the Revenue Manager, Director of Revenue Management, or VP of Distribution is the primary buyer in hotel groups; this function sits at the intersection of sales, operations, and IT, making stakeholder alignment important; independent hotels may not have a dedicated revenue manager, in which case the General Manager or owner holds this responsibility alongside broader commercial decisions",
+          "EPoS and ordering platforms (restaurants and pubs): the IT Director, Head of Operations, or Operations Director typically leads evaluation in multi-site operators; the Finance Director is a key stakeholder on cost and reporting integration; for single-site independents, the owner-manager makes the decision directly; payment integration, kitchen display compatibility, and existing POS hardware are common early qualification questions that signal an engaged buyer",
+          "Workforce scheduling and HR platforms: the HR Director or People Director is the operational buyer in group operators; the Finance Director is a critical stakeholder given that labour cost is the largest cost line in hospitality P&Ls; in smaller operators, the General Manager or owner-operator holds this; Making Tax Digital and auto-enrolment compliance pressures are relevant buying triggers in this category that create urgency beyond operational preference",
+          "Procurement and inventory management: the Head of Procurement, Supply Chain Manager, or Finance Director leads evaluation in group operators; this category has strong overlap with ERP and finance systems, making the Finance Director a mandatory stakeholder; food cost percentage reduction and waste reduction are the strongest commercial frames for this category in restaurant and pub operators",
+          "Guest experience, loyalty, and CRM: the Marketing Director, Head of Marketing, or Loyalty Director is the primary buyer in hotel chains and national operators; in smaller groups, this may fall to a Commercial Director or General Manager; the case for loyalty and CRM investment is primarily commercial — direct booking growth, repeat visit rate — making the commercial and finance functions central to evaluation alongside marketing",
+        ],
+      },
+      {
+        type: "heading",
+        text: "What messaging lands with hospitality buyers",
+      },
+      {
+        type: "paragraph",
+        text: "The most effective cold outreach to hospitality operators frames a recognisable operational problem before naming any solution. Labour cost and scheduling inefficiency is the most broadly felt operational pressure across the sector — most hospitality businesses operate on rota-based scheduling, face significant variability in demand, and lose money on over-staffing or under-staffing in ways that are measurable and known to any Finance Director in the sector. For hotel operators, RevPAR pressure from OTA commission dependency and pricing opacity are commercially significant problems that most revenue-focused buyers will acknowledge immediately. For restaurant and pub operators, food and beverage cost percentage and wastage control are persistent operational concerns where even marginal improvements translate directly to margin. Cold messages that frame these operational realities — rather than leading with product features — open conversations at a materially higher rate.",
+      },
+      {
+        type: "paragraph",
+        text: "The vocabulary that signals sector credibility in hospitality outreach is specific and varies by sub-segment. For hotels: RevPAR, ADR (average daily rate), occupancy, rate parity, channel mix, booking pace, GDS, OTA dependency, direct booking ratio. For restaurants: covers, GP (gross profit) percentage, food cost percentage, kitchen throughput, table turn rate. For pubs: wet sales, food margin, like-for-like sales, estate management, managed versus tenanted estate. Using these terms correctly — and avoiding generic claims about operational efficiency or digital transformation — signals that the outreach was written for someone who understands the commercial reality of running a hospitality business, not assembled from a generic SaaS template.",
+      },
+      {
+        type: "callout",
+        text: "Hospitality buyers receive significant volumes of technology vendor outreach, and most of it ignores the commercial reality of the sector: thin margins, high labour dependency, and operational decisions that need to show up in the P&L within weeks, not quarters. Cold messages that lead with a recognisable operational pressure — OTA commission eating into direct booking margin for a hotel group, wage cost variability for a multi-site restaurant operator — consistently outperform feature-led messaging. The buyers who respond are the ones who recognise their own problem in the first sentence.",
+      },
+      {
+        type: "heading",
+        text: "Building a prospecting list for UK hospitality",
+      },
+      {
+        type: "list",
+        items: [
+          "The Caterer's annual Top 100 Hotel Companies and Restaurant Power 100 lists profile the UK's leading hotel groups and restaurant operators with named leadership, providing a reliable starting point for group-level hospitality outreach where centralised technology buying decisions are made",
+          "The Morning Advertiser, the UK pub trade publication, and the British Beer and Pub Association (BBPA) annual statistical handbook profile the leading managed pub groups by estate size with named leadership — a reliable foundation for targeting the pub sector's most commercially active operators",
+          "LinkedIn Sales Navigator filtered by industry (Hospitality, Food and Beverages, Restaurants) and company size, with job titles including IT Director, Head of Technology, Operations Director, Finance Director, HR Director, and Revenue Manager, generates usable targeting lists across mid-to-large operators; filtering by company size above 200 employees focuses the list on group operators with centralised technology buying",
+          "UKHospitality, the trade association for the UK hospitality sector, publishes member directories and research that surface active group operators and senior contacts across hotels, restaurants, and leisure; member-level companies typically represent the minimum commercial scale where centralised SaaS buying decisions are made",
+          "Job posting signals work particularly well in hospitality: a group advertising for a Head of Technology, IT Project Manager, Revenue Manager, or Head of People is typically mid-way through an operational or technology programme; operators hiring for centralised Finance or Operations roles are building the internal infrastructure that creates technology buying decisions",
+          "Companies House company search filtered by SIC codes 5510 (Hotels), 5610 (Restaurants), and 5630 (Bars) with headcount and geography filtering identifies the broader population of UK operators, supplementing trade press lists and LinkedIn data with the full market population; filtering for companies with 50 or more employees isolates the group operators where centralised technology buying decisions are made",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Common mistakes when targeting UK hospitality",
+      },
+      {
+        type: "list",
+        items: [
+          "Treating hospitality as a single segment is the most consistent error: the buying structure, vocabulary, operational pressures, and technology priorities of a branded hotel chain, a managed pub group, and a national restaurant operator are substantially different — a single outreach template serves none of them effectively",
+          "Contacting the wrong buyer by product category is a frequent mistake: hotel technology decisions are split between IT, Revenue Management, and Finance depending on the category; reaching the IT Director for a revenue management tool, or the Revenue Manager for a workforce scheduling platform, delays the sales cycle and reduces conversion because the recipient lacks the operational context to evaluate the message",
+          "Ignoring integration complexity as a buying objection: hospitality operators run interconnected systems where a PMS, POS, payroll, and booking engine all need to work together; cold messages that do not acknowledge integration with existing environments signal commercial naivety about how hospitality technology actually works in a multi-site operation",
+          "Sending high-volume, undifferentiated sequences to group operators damages credibility with buyers who already receive significant vendor outreach; a thoughtful, low-volume approach calibrated to the specific operational pressures of the recipient's segment consistently outperforms high-cadence automation for senior hospitality buyers",
+          "Underestimating seasonality: hospitality buying cycles are shaped by when operators have management bandwidth, which varies significantly by sector and calendar — peak operational periods in summer and over Christmas are low-bandwidth times for many operators, while shoulder seasons are often when technology review conversations happen; outreach sequences that do not account for operational seasonality will generate a disproportionate volume of non-responses",
+          "Failing to address total cost of ownership: hospitality operators with tight margins are acutely sensitive to implementation cost, training time, and the operational disruption of system changes; cold messages that address only subscription cost and ignore implementation and change management risk are routinely discounted by experienced buyers in this sector",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "UK hospitality rewards SDRs who invest in operational credibility — who understand that RevPAR and direct booking share matter to a hotel group's Revenue Manager, that wage cost percentage matters to a restaurant group's Finance Director, and that system integration complexity matters to any multi-site operator's IT function. The SaaS buying activity across the sector is real, driven by genuine operational pressures and competitive dynamics that create clear technology purchasing triggers. Vendors who build outreach around the specific commercial pressures of the sub-segment they are targeting — with messages written for the right buyer by category and calibrated to the operational language of the sector — will find materially more productive conversations than those who approach hospitality as undifferentiated business buyers.",
+      },
+    ],
+  },
+  {
     slug: "b2b-cold-outreach-uk-professional-services-accountancy-consultancy",
     category: "SaaS Lead Generation",
     title: "Cold Outreach Into UK Professional Services Firms: What SaaS SDRs Need to Know",
