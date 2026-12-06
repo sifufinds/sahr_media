@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "b2b-cold-outreach-uk-housing-associations-registered-providers",
   "b2b-cold-outreach-uk-hospitality-hotels-restaurants-saas",
   "b2b-cold-outreach-uk-professional-services-accountancy-consultancy",
   "b2b-cold-outreach-uk-property-real-estate-saas",
