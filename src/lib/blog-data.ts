@@ -27,6 +27,104 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-icp-refinement-pipeline-data-outbound",
+    category: "Sales Development",
+    title: "ICP Refinement: How to Use Pipeline Data to Sharpen Your Outbound Targeting",
+    excerpt:
+      "An ideal customer profile defined once and never updated is a hypothesis that has stopped learning. Here is how to use closed-won, closed-lost, and disqualified pipeline data to continuously sharpen who you target and where your prospecting effort actually belongs.",
+    readTime: "7 min read",
+    date: "6 Dec 2026",
+    color: "#8B5CF6",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most outbound programmes define an ideal customer profile during setup — a document capturing company size, sector, buyer persona, and a rough description of the problem the product solves. It informs the first prospecting lists and shapes the initial messaging. Then it largely stops changing, while the pipeline data accumulating every quarter increasingly diverges from the original hypothesis. Teams that treat ICP definition as a one-time task consistently allocate prospecting effort to segments that look like a fit on paper but rarely convert, while missing adjacent segments where deals are quietly closing faster but that nobody has updated the targeting to reflect. The ICP is not a document. It is a continuously refined hypothesis about which companies are likely to become customers, and the pipeline is its test environment.",
+      },
+      {
+        type: "heading",
+        text: "What your closed-won data tells you",
+      },
+      {
+        type: "paragraph",
+        text: "The most direct ICP refinement input is a detailed analysis of deals that actually closed. Most sales teams have a reasonable sense of their average deal size or time to close overall, but fewer systematically examine how those metrics vary across segments: by company size band, sector, geography, the buyer persona who initiated the conversation, tech stack, or the operational trigger that made the company receptive. When you segment closed-won deals by these dimensions and examine which combinations produce the fastest sales cycles, the highest win rates, and the most predictable post-sale outcomes, a tighter and more accurate ICP typically emerges — and it is rarely identical to the one written at the start of the programme.",
+      },
+      {
+        type: "paragraph",
+        text: "The practical exercise is straightforward. Pull the last 20 to 30 closed-won deals and tag each one against: company size band, sector, the buyer persona who first engaged, the number of stakeholders involved in the final decision, the time from first contact to signed contract, and the primary business problem the sale was anchored to. Cluster the results and look for concentrations. If the majority of your fastest-converting deals are professional services firms with 50 to 200 employees where the partner or MD was the initiating contact, and those deals closed in six to eight weeks rather than your overall average of twelve to sixteen weeks, that segment almost certainly deserves a larger share of your prospecting effort — and a more precisely tuned outreach message than the broader ICP currently reflects.",
+      },
+      {
+        type: "heading",
+        text: "Reading your closed-lost and disqualified pipeline",
+      },
+      {
+        type: "paragraph",
+        text: "Closed-lost and disqualified deals are equally important as refinement inputs but are systematically underused. Teams that examine loss reasons at all typically record a single-field CRM entry — lost to competitor, no budget, no decision — that conceals the segmentation patterns that would actually inform targeting improvements. The question worth asking for every material loss is not what the stated reason was, but whether the loss was a consequence of the prospect never being a viable buyer in the first place, or whether a genuinely viable buyer was lost due to sales execution or product fit. If a material portion of your disqualified and lost pipeline represents companies that entered the funnel matching your ICP but consistently failed to convert on structural grounds — wrong budget cycle, wrong buying authority, decision process inconsistent with your sales cycle — that is evidence the ICP is capturing companies that look right but behave differently from your actual buyers.",
+      },
+      {
+        type: "callout",
+        text: "The difference between losing a deal because a prospect chose a competitor and losing a deal because the prospect was never going to buy anything from anyone is the most important distinction in loss analysis. The first is a sales and competitive issue. The second is an ICP issue — and acting on it by removing that segment from active targeting is not a narrowing of opportunity, it is a reallocation of effort toward higher-probability pipeline.",
+      },
+      {
+        type: "heading",
+        text: "Signals that your ICP is drifting",
+      },
+      {
+        type: "list",
+        items: [
+          "A consistent drop in conversion rate at a specific funnel stage — particularly from discovery call to qualified opportunity — often indicates that outreach is reaching people who are curious but not actual buyers; the problem is typically in targeting, not in how calls are run",
+          "A growing gap between the pipeline generated by SDRs and the pipeline that AEs actually work and progress; if AEs are routinely deprioritising SDR-sourced leads from certain segments, that is a live signal that the ICP those segments represent is not matching what actually sells",
+          "Average sales cycle length increasing without an obvious cause; companies where the buying process is longer than your model assumed are frequently a sign that the ICP included companies where budget authority sits further up the organisation than anticipated",
+          "Rising disqualification rates at discovery stage for a specific sector or company type; if the same type of company consistently fails qualification criteria that were intended to filter them in, the ICP is misconfigured for that segment",
+          "SDR conversations that repeatedly surface the same objection from a specific segment — particularly objections that reveal a structural mismatch such as wrong buying cycle, wrong budget ownership, or a problem the product does not solve for that company type",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Running a quarterly ICP review",
+      },
+      {
+        type: "list",
+        items: [
+          "Pull closed-won deals from the past quarter and segment them by company size, sector, buyer persona, and time to close. Flag the two or three segments with the highest win rates and shortest sales cycles — these are the segments most worth increasing prospecting effort toward in the next quarter",
+          "Pull closed-lost and disqualified opportunities from the same period and tag each with a primary reason. Identify whether any segment accounts for a disproportionate share of losses relative to the volume prospected into it, not just by absolute count",
+          "Review stage-by-stage conversion rates across your funnel by segment. A segment with healthy discovery-call bookings but poor conversion from meeting to qualified opportunity typically indicates that initial messaging is resonating with people who are not actual buyers",
+          "Compare recent pipeline with pipeline generated six and twelve months ago. If certain sectors or company types appear frequently in older pipeline but rarely in recent won deals, the ICP captured those companies aspirationally rather than on the evidence of actual conversion",
+          "Review any accounts the sales team has started winning without them appearing in the original ICP. These adjacent wins are often the highest-value ICP expansion signal — a segment the original hypothesis missed, whose conversion data is now real rather than theoretical",
+        ],
+      },
+      {
+        type: "heading",
+        text: "When to narrow versus when to expand",
+      },
+      {
+        type: "paragraph",
+        text: "The ICP refinement decision is usually framed as narrowing or expanding, but in practice the two moves address different problems. Narrowing — removing a segment from active targeting because it consistently fails to convert despite matching the ICP criteria — reduces prospecting volume but increases efficiency: fewer conversations with the wrong companies means more capacity for conversations with the right ones. Expanding — adding a segment based on observed conversion data — increases addressable market without the efficiency costs of pursuing non-converting segments. The mistake most teams make is expanding the ICP in response to pressure to increase pipeline volume, without the evidence of actual conversion in the new segment. An ICP expanded on aspiration rather than data generates the same problem the original ICP created: prospecting effort allocated to companies that look like buyers but do not behave like them.",
+      },
+      {
+        type: "paragraph",
+        text: "For construction businesses, ICP refinement often reveals that winning segments are more specific than original targeting assumed: not commercial construction projects generally, but main contractors working on education and healthcare sector projects in a particular region within a specific contract value range. For SaaS teams, it frequently surfaces a buyer persona distinction the original ICP missed — the operational director who initiated the conversation rather than the IT buyer who co-evaluated it, or the company stage that correlated with the actual ability to buy.",
+      },
+      {
+        type: "heading",
+        text: "Updating your outbound targeting after a refinement",
+      },
+      {
+        type: "list",
+        items: [
+          "Refilter your prospecting database against the refined ICP criteria and tag records accordingly. Accounts in active cadence that do not match the refined criteria should be deprioritised — continuing sequences to prospects you have determined are unlikely buyers is a workflow cost with a negative expected return",
+          "Update the persona mapping in your outreach sequences to reflect the initiating buyer correctly. If closed-won analysis shows a consistent pattern of initial conversations opened by the operational director rather than IT, sequences that lead with IT-first messaging are reaching the wrong person in the right account",
+          "Revise list-building criteria in Sales Navigator or your data source to reflect the tighter firmographic parameters the refinement produced. The prospecting filter that matched a broad employee range now matches a specific band; the sector filter that included all professional services now weights specifically toward the sub-sectors with actual conversion history",
+          "Communicate the ICP changes to both SDR and AE teams. If SDRs are prospecting a segment that AEs are routinely declining because deals do not close, that misalignment needs to be surfaced and resolved with updated shared criteria rather than managed informally",
+          "Document the ICP version and the evidence behind each change. Teams that maintain a version history of their ICP — with the data that drove each update — build institutional knowledge about how their market actually behaves, rather than repeatedly rediscovering the same lessons when team members turn over",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The discipline of refining the ICP on actual pipeline evidence rather than intuition or aspiration is the operational foundation of an outbound programme that improves over time. It does not require complex analytics infrastructure — a CRM with reliable stage tracking and loss reason capture is sufficient. What it requires is the habit of treating the question of which companies actually buy, and which consume sales time without converting, as a question that deserves a quarterly, evidence-based answer rather than a one-time hypothesis that sits unchanged while the pipeline tells a different story.",
+      },
+    ],
+  },
+  {
     slug: "b2b-cold-outreach-uk-local-authorities-councils-saas-construction",
     category: "B2B Growth",
     title: "Cold Outreach to UK Local Authorities: What SaaS and Construction Vendors Need to Know",
