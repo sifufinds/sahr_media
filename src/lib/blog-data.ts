@@ -27,6 +27,84 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-cold-outreach-uk-mid-market-md-ceo-decision-maker",
+    category: "Sales Development",
+    title: "B2B Cold Outreach to UK Mid-Market Managing Directors: Why Standard Executive Outreach Fails",
+    excerpt:
+      "The Managing Director or CEO of a UK mid-market business is often the final decision-maker for significant software and services purchases, yet most SDR cold outreach reaches them with messaging calibrated for a very different kind of executive.",
+    readTime: "7 min read",
+    date: "8 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "The Managing Director or CEO of a UK mid-market business — typically a company somewhere between twenty and several hundred employees — is a structurally different buyer from the enterprise C-suite executives that most SDR training and messaging frameworks are built around. In a mid-market or SME context, the MD is not one member of a buying committee; they are frequently the entire buying committee, the budget holder, and the person who will decide in the first conversation whether the product is worth exploring. They are time-poor in a way that is different from an enterprise executive — they are not managing an email volume that requires filtering delegation; they are simply running a business where their attention is the most constrained resource. Cold outreach calibrated for the enterprise VP or Director persona, with its longer messages, capability walkthroughs, and third-party credentialling, almost always underperforms with this buyer. Getting it right requires understanding what the MD is actually trying to solve and how they prefer to evaluate whether a conversation is worth their time.",
+      },
+      {
+        type: "heading",
+        text: "What the mid-market MD is responsible for",
+      },
+      {
+        type: "paragraph",
+        text: "The MD or CEO of a UK mid-market business typically carries a scope of accountability that spans the whole organisation in a way that functional executives do not. They are accountable for revenue growth, cost base, operational delivery, people management, and in many cases direct client relationships — simultaneously. In founder-led businesses, they also carry the financial exposure of having built the company personally. This breadth of accountability creates a buyer profile that is simultaneously very commercial — they evaluate purchases through the lens of business outcome and financial impact — and very operationally grounded, because they have direct visibility into the parts of the business where problems live. Unlike an enterprise C-suite executive who may be evaluating tools they will never personally use, the mid-market MD often has a working understanding of the operational problem an SDR is calling about, because they have dealt with it directly or watched it affect their team.",
+      },
+      {
+        type: "heading",
+        text: "Why standard SDR outreach fails at this level",
+      },
+      {
+        type: "paragraph",
+        text: "The most common failure in cold outreach to MDs and CEOs is message length. SDR sequences built for Director and VP-level buyers are frequently too long for an MD who is reading email on their phone between client calls, finance meetings, and HR issues. A message that takes forty-five seconds to read before getting to the point is a message the MD will not finish. The second failure is leading with credentials — company name, client logos, award mentions — before naming the problem. MDs in mid-market businesses have a low threshold for what they categorise as vendor marketing versus a direct conversation about something relevant to their business. A message that leads with 'we work with leading UK businesses to deliver transformation at scale' is in the marketing category before the second clause has resolved. It signals that the sender has not thought specifically about this business and this person, which immediately reduces the probability of a reply.",
+      },
+      {
+        type: "paragraph",
+        text: "The third failure is feature-first messaging in any form. The mid-market MD does not evaluate purchases based on feature lists. They evaluate based on outcomes and risk — will this solve the problem, will it work in a business like mine, will the transition create disruption they cannot afford, and what does it cost. A message that describes a product's capability without first establishing that the problem the capability solves is real and present for this business reads as a speculative pitch, not a relevant offer. The MD's internal filter for cold outreach is very simple: does this person understand what I am dealing with right now, and is what they are offering directly relevant to it? A message that gets through that filter with a clear yes triggers a reply; a message that leaves either question unanswered does not.",
+      },
+      {
+        type: "heading",
+        text: "What triggers an MD to reply to cold outreach",
+      },
+      {
+        type: "paragraph",
+        text: "The buying trigger that makes a mid-market MD respond to cold outreach is usually one of a small number of live operational or commercial pressures. Growth-related friction is a common one: a business that has grown faster than its processes or systems can accommodate creates specific operational problems the MD is aware of daily — finance reporting that takes too long, sales data that is unreliable, HR processes that do not scale. A cold message that names one of these growth friction points specifically, and positions the product as the resolution, creates immediate relevance for an MD who is living that problem. The message works because it identifies something they already know is wrong and positions an answer, rather than introducing a problem they had not considered.",
+      },
+      {
+        type: "paragraph",
+        text: "Cost structure and margin pressure are a second consistent trigger. MDs in mid-market businesses have direct line of sight to their cost base, and tools that credibly reduce overhead, increase output per person, or protect margin get attention in a way that productivity-only tools do not. A message that connects the product to a specific cost driver — not by listing features, but by naming the cost mechanism and explaining how it is reduced — will cut through for an MD who is watching costs carefully. The third common trigger is competitive or market pressure: an MD who has watched a competitor grow faster or win deals they did not win is in a heightened state of evaluative openness. A cold message that credibly addresses how to close that gap, in terms specific to the sector, will find a more receptive audience than the same message delivered to a business under no particular competitive pressure.",
+      },
+      {
+        type: "list",
+        heading: "Cold outreach message angles that consistently work for UK mid-market MDs:",
+        items: [
+          "Growth friction naming: identify the specific operational breakdown that fast growth tends to cause in the MD's sector — finance reporting lag, inconsistent sales data, HR administration overhead — and open with recognition of that problem rather than a product description; this demonstrates sector fluency and positions the conversation as relevant before the second sentence",
+          "Cost and margin framing: connect the product to a specific cost driver the MD will recognise — not generic efficiency language, but a named operational overhead — and explain the reduction mechanism in one sentence; MDs who are cost-focused respond to precision, not to vague efficiency claims",
+          "Time-to-value and low-disruption positioning: mid-market MDs are acutely sensitive to implementation risk; a cold message that acknowledges this directly and explains specifically why the product does not create the transition overhead they are anticipating will address their most likely objection before the first call",
+          "Direct outcome framing with comparable context: frame the ask around a specific, recognisable business outcome with a comparator from a similar-sized business in the same sector; the more specific and familiar the comparator, the more credible it reads to an MD who has heard many general claims",
+        ],
+      },
+      {
+        type: "callout",
+        text: "The mid-market MD is a highly efficient message evaluator. What cuts through is not polish or social proof — it is a message that names something true about their business in the first two lines and answers the implied question 'is this for me?' before the reader has to scroll.",
+      },
+      {
+        type: "heading",
+        text: "Channel considerations for the MD persona",
+      },
+      {
+        type: "paragraph",
+        text: "UK mid-market MDs are often more reachable by phone and LinkedIn than by email, contrary to channel preferences built around enterprise buyers. This varies considerably by sector and company size — a 30-person technology business will have an MD with different communication habits from a 150-person manufacturer or a 200-person professional services firm — but as a default, phone is worth prioritising earlier in the sequence for this persona. MDs running smaller businesses often have more direct inbound call access than a VP in an enterprise organisation, and a well-prepared, brief cold call that gets to the point in the first thirty seconds has a reasonable chance of converting to a conversation. The discipline on the phone is identical to the discipline in email: name the problem first, ask a direct question that invites the MD to confirm or deny its relevance, and demonstrate familiarity with the business that signals basic preparation rather than list-blasting.",
+      },
+      {
+        type: "heading",
+        text: "Sequence length and follow-up timing",
+      },
+      {
+        type: "paragraph",
+        text: "Sequences for mid-market MDs can be shorter than sequences for functional VP and Director-level buyers, because the decision is concentrated in one person rather than distributed across a committee. If the MD has seen your email, your LinkedIn message, and your call and has not responded after two to three weeks, they have likely formed a negative evaluation. Continuing to send follow-up messages past this point damages credibility without meaningfully increasing conversion. A tighter sequence of four to six touches over ten to fifteen days is typically more effective than a longer sequence that creates the impression of automated volume outreach. When a mid-market MD does reply — positively or negatively — they are often direct about why, which makes this persona particularly useful for messaging calibration: a clear no with a reason from an MD is more actionable signal than a non-reply from a VP who filtered the message at the inbox layer.",
+      },
+    ],
+  },
+  {
     slug: "construction-commercial-director-cold-outreach-b2b",
     category: "Construction Marketing",
     title: "Cold Outreach to Construction Commercial Directors: What SaaS Sellers Miss",
