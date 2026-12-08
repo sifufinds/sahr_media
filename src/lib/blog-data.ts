@@ -27,6 +27,88 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-cold-outreach-head-of-demand-generation-vp-demand-gen-saas",
+    category: "SaaS Lead Generation",
+    title: "Cold Outreach to Heads of Demand Generation: Why Standard SaaS Sales Outreach Misfires",
+    excerpt:
+      "The Head of Demand Generation is one of the most commercially focused buyers in a SaaS company, yet most cold outreach reaching them is calibrated for a VP of Marketing — a structurally different role with different priorities and a fundamentally different buying lens.",
+    readTime: "7 min read",
+    date: "8 Dec 2026",
+    color: "#6366F1",
+    content: [
+      {
+        type: "paragraph",
+        text: "The Head of Demand Generation — often titled VP of Demand Generation, Head of Demand Gen, or Demand Generation Manager depending on the company's growth stage — occupies a structurally different role from the CMO or VP of Marketing, despite sitting within the marketing function. The demand generation leader is explicitly accountable for pipeline: how much is generated, through which channels, at what cost, and at what quality. In many SaaS organisations, they report directly into revenue-related metrics — marketing-qualified leads, pipeline coverage, and sometimes pipeline attributed to marketing. This makes them one of the most commercially oriented buyers in the marketing department, yet most cold outreach that reaches them is built around assumptions that apply to a CMO: brand, awareness, and strategic marketing spend. The result is messaging that lands without resonance, because it speaks to objectives the demand gen leader is not primarily measured against.",
+      },
+      {
+        type: "heading",
+        text: "What the demand generation function owns",
+      },
+      {
+        type: "paragraph",
+        text: "The demand generation leader in a SaaS company is typically accountable for the volume and quality of pipeline entering the top of the funnel from marketing-driven sources. This includes paid acquisition (search, LinkedIn, review sites), content distribution and SEO-generated demand, event and webinar pipeline, marketing automation and nurture programs, and in many organisations the SDR function or the inbound lead qualification process. Critically, they are accountable not just for lead volume but for the downstream performance of those leads: MQL-to-SQL conversion rates, pipeline coverage ratios, cost per qualified opportunity, and in some organisations, revenue attributed to marketing-sourced pipeline. This accountability structure means the demand generation leader is evaluating every new program or vendor against one primary lens: will this generate qualified pipeline at a cost that improves our overall program economics?",
+      },
+      {
+        type: "heading",
+        text: "The commercial pressures that drive buying decisions",
+      },
+      {
+        type: "paragraph",
+        text: "Three live pressures create the conditions under which a demand generation leader will actively evaluate new programs or vendors. The first is a pipeline shortfall relative to target. When marketing-generated pipeline is running below the number needed to support revenue targets, the Head of Demand Gen is under explicit pressure to find new sources of qualified pipeline quickly. In this state, they are actively looking — not passively receiving vendor outreach. A cold message that arrives when this pressure is live, and addresses it directly, will find a materially more receptive audience than the same message in a period when pipeline is comfortably above target.",
+      },
+      {
+        type: "paragraph",
+        text: "The second pressure is cost deterioration within existing channels. Paid acquisition costs in SaaS have risen consistently across major channels as competition for search terms and LinkedIn audiences has intensified. When cost per lead in existing programs climbs to a point where the economics of the demand gen program deteriorate — cost per pipeline opportunity exceeds what the revenue model can support — the demand gen leader needs to find channels with better unit economics. A vendor that can credibly present a lower cost per qualified meeting than current paid channels will get attention from a demand gen leader who is watching their cost per opportunity trend upward.",
+      },
+      {
+        type: "paragraph",
+        text: "The third is channel concentration risk. Most demand gen programs at scale rely on a small number of primary channels. When one of those channels underperforms — an algorithm change affecting organic search, privacy regulation changes reducing paid social targeting precision, or rising auction costs — the team needs to diversify its channel mix quickly. A cold outreach message that arrives immediately after a visible channel disruption, and positions the offer as a diversification play rather than a replacement for existing channels, can be highly timely for a demand gen leader actively managing that exposure.",
+      },
+      {
+        type: "heading",
+        text: "Why standard outreach fails for this persona",
+      },
+      {
+        type: "paragraph",
+        text: "The most common failure in cold outreach to demand generation leaders is miscalibration on what they care about. Messages built around reach, brand awareness, audience quality, or content performance are speaking to CMO and VP Marketing objectives. The demand gen leader cares about these metrics only insofar as they translate into qualified pipeline at acceptable cost. A message that leads with impressions, followers, domain authority, or content engagement will be evaluated by the demand gen leader as a marketing brand play — interesting possibly, but not urgent, and not measurable in the terms they report on.",
+      },
+      {
+        type: "paragraph",
+        text: "The second failure is leading with channel mechanics before establishing pipeline outcome. A cold message that opens by describing how a channel works — the mix of outbound touchpoints, the content approach, the sequencing methodology — is describing a process rather than naming an outcome. The demand gen leader's first question is not how the channel works; it is what it produces, in what volume, at what cost, for a business like theirs. A message that gets to that answer in the first two lines — without preamble about methodology — is structurally better positioned than one that asks the reader to understand a capability before they have been told what result it delivers.",
+      },
+      {
+        type: "paragraph",
+        text: "The third failure is treating the demand gen leader as a committee buyer rather than a commercial decision-maker. In many SaaS companies, the Head of Demand Gen has genuine budget authority for new program spend within their function, without needing to escalate to the CMO or CFO for decisions below a threshold. Outreach that is heavily focused on booking a discovery call framed as 'understanding your current approach' misreads both the authority this person holds and the speed at which they can move when they have identified a clear need. A message that treats them as the decision-maker — and frames the ask accordingly — is more consistent with how they actually operate.",
+      },
+      {
+        type: "heading",
+        text: "Message angles that consistently land with demand generation leaders",
+      },
+      {
+        type: "list",
+        heading: "Cold outreach angles calibrated to the demand generation buyer:",
+        items: [
+          "Pipeline-gap framing: open with recognition of a specific pipeline pressure the company may be experiencing — not a generic claim about demand gen challenges, but something observable from public signals such as recent growth in the SDR team, a new product announcement that implies new pipeline requirements, or a funding round that suggests revenue targets have expanded — and position what you offer as a specific answer to that gap rather than a general capability",
+          "Cost per outcome comparison: frame the offer around cost per qualified meeting or cost per pipeline opportunity rather than cost per lead; demand gen leaders think in downstream conversion terms, and a message that speaks their measurement language signals you understand what they are optimising for, even before the first conversation",
+          "Channel diversification positioning: when a channel disruption or cost increase event is recent and visible in the market, a message that explicitly names the disruption and positions the offer as a way to reduce channel concentration risk will find a significantly more receptive audience; this requires paying attention to channel-level developments in the SaaS marketing ecosystem, but the timing advantage is real",
+          "Conversion quality signals over volume claims: demand gen leaders are acutely aware of the difference between lead volume and pipeline quality; a message that leads with qualification criteria, ICP match rates, or the percentage of meetings that convert to qualified opportunity signals that the sender understands what matters, while a message leading with volume metrics prompts immediate scepticism from anyone who has bought volume-based programs before",
+        ],
+      },
+      {
+        type: "callout",
+        text: "The demand generation leader evaluates new vendors the same way they evaluate any marketing channel: what is the cost per qualified outcome, what is the conversion rate downstream, and can it scale predictably? A cold message that answers those questions early — with specificity, not generalities — is a message they will read to the end.",
+      },
+      {
+        type: "heading",
+        text: "Sequence design and channel considerations",
+      },
+      {
+        type: "paragraph",
+        text: "Demand generation leaders operate within a marketing function that sends and receives high volumes of commercial outreach, which means they have a well-developed filter for vendor messages that look automated or generic. Personalisation that demonstrates familiarity with the company's specific pipeline situation — not just the category — is worth the investment for this persona. Email is the primary first-touch channel for most demand gen leaders in SaaS organisations, but LinkedIn is worth using as a secondary channel for personas who are visibly active on the platform; many demand gen leaders engage publicly with marketing and revenue content, which creates natural connection and reference points for follow-up messages. Sequences for this persona can be moderately short — four to five touches over ten to twelve days — because a demand gen leader who has not engaged after that period is either not experiencing the right pressure at that moment, or the message has not established enough relevance to earn a response. A revised message frame and re-approach after four to six weeks is typically more effective than extending the original sequence beyond six touches and diminishing the signal-to-noise ratio of the outreach.",
+      },
+    ],
+  },
+  {
     slug: "b2b-cold-outreach-uk-mid-market-md-ceo-decision-maker",
     category: "Sales Development",
     title: "B2B Cold Outreach to UK Mid-Market Managing Directors: Why Standard Executive Outreach Fails",
