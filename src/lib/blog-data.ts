@@ -27,6 +27,92 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "construction-commercial-director-cold-outreach-b2b",
+    category: "Construction Marketing",
+    title: "Cold Outreach to Construction Commercial Directors: What SaaS Sellers Miss",
+    excerpt:
+      "The Commercial Director in a main contractor or specialist subcontractor is one of the most commercially consequential buyers in construction, yet most SaaS cold outreach either misses the persona entirely or lands on the wrong problem framing.",
+    readTime: "6 min read",
+    date: "8 Dec 2026",
+    color: "#10B981",
+    content: [
+      {
+        type: "paragraph",
+        text: "The Commercial Director — or in many organisations, the Commercial Manager or Head of Commercial — is a central buyer in mid-to-large construction businesses for a category of software that is growing: cost management platforms, contract administration tools, CVR automation, quantity surveying software, project analytics, and claims management. Despite this, most SaaS cold outreach to construction organisations either bypasses the commercial function entirely in favour of IT or the C-suite, or lands with messaging framed around the wrong problem. The result is a buyer with a live, urgent requirement for specific tooling who consistently does not receive outreach that speaks to what they actually need. Getting this right means understanding what the commercial function in construction does, what pressures it operates under, and why the framing conventions that work in SaaS-native industries often fail in this context.",
+      },
+      {
+        type: "heading",
+        text: "What the construction commercial function owns",
+      },
+      {
+        type: "paragraph",
+        text: "In a main contractor or specialist subcontractor, the commercial function sits at the intersection of contract law, project finance, and procurement. The Commercial Director or Commercial Manager is typically accountable for the financial performance of live projects: tracking contract values and variations, preparing and agreeing cost and value reconciliations (CVRs) with the finance team, managing subcontract procurement and payment, overseeing the submission and agreement of variations and claims, and resolving final accounts at project completion. In organisations of sufficient size, the commercial function also owns the management of commercial risk — the exposure created by contract terms, programme changes, claims from subcontractors, and disputes with clients. This is not an administrative function; it is the team most directly responsible for whether the company makes or loses money on its projects.",
+      },
+      {
+        type: "heading",
+        text: "The commercial pressures that drive buying decisions",
+      },
+      {
+        type: "paragraph",
+        text: "Several pressures on the commercial function create live buying context that effective cold outreach can tap into. The first is CVR accuracy and reporting cycle time. Most commercial teams are preparing cost and value reconciliations on a monthly or bi-monthly basis, often using a combination of spreadsheets and legacy cost management systems, with significant manual reconciliation effort. The process is time-consuming, error-prone, and creates tension between commercial teams and finance because the two functions frequently produce cost reports that do not reconcile. Any product that credibly reduces the manual work in CVR production or improves the reliability of cost data will find a receptive audience with this pressure.",
+      },
+      {
+        type: "paragraph",
+        text: "The second is subcontract procurement and payment management. Construction commercial functions in companies running multiple simultaneous projects frequently struggle with subcontract administration — ensuring subcontract orders are issued on the right terms, tracking applications for payment against agreed subcontract values, and managing retention. Where this is handled in spreadsheets rather than dedicated software, the error rate and administrative overhead are significant. A third pressure is claims and dispute management. Construction projects generate a volume of commercial correspondence — instructions, early warning notices, compensation events under NEC contracts or variations under JCT — that creates significant administrative burden for commercial teams and directly affects whether claims are pursued, agreed, and recovered in full. Organisations that do not have adequate tooling for this frequently find commercial correspondence poorly documented, claims inadequately substantiated, and final accounts taking far longer to close than they should.",
+      },
+      {
+        type: "heading",
+        text: "Why standard SaaS outreach fails for this persona",
+      },
+      {
+        type: "paragraph",
+        text: "Most cold outreach reaching construction commercial buyers fails because it is calibrated for a different kind of buyer. The two most common mistakes are capability-led messaging and technology-frame pitching. Capability-led messages describe software features — integrations, dashboards, automation — without situating them in the specific problems the commercial function faces. The Commercial Director who receives a message describing a 'powerful commercial management platform with real-time cost reporting' does not have enough context to evaluate whether the product is relevant to their specific problem, and in the absence of a problem framing they recognise, the message is ignored. Technology-frame pitching makes the same error differently: leading with cloud migration, digital transformation, or cutting-edge technology language. Construction commercial buyers are operationally focused and commercially measured. They are not evaluating tools on the basis of digital transformation credentials; they are evaluating tools on the basis of whether they will reduce the work, reduce the risk, and improve the reliability of cost data their business depends on.",
+      },
+      {
+        type: "heading",
+        text: "Messaging angles that work",
+      },
+      {
+        type: "paragraph",
+        text: "The cold outreach angles that consistently create a reply from construction commercial buyers are ones that name a specific operational problem the commercial function recognises. CVR accuracy and the tension between commercial and finance reporting is one of the most credible entry points — a message that opens by acknowledging the gap between the commercial team's cost view and the finance team's cost view, and positions this as a problem the sender can resolve, immediately demonstrates relevant understanding of the job. Subcontract payment and application management is another: commercial teams managing ten or twenty subcontracts simultaneously on a single project carry a volume of payment applications, assessments, and retention calculations that creates genuine administrative pressure, and a message that speaks to this pressure specifically will resonate with any Commercial Manager who is spending Friday afternoons on spreadsheet reconciliation.",
+      },
+      {
+        type: "list",
+        heading: "Specific problem framings that work for construction commercial cold outreach:",
+        items: [
+          "CVR inaccuracy and commercial-finance reconciliation: the monthly tension between what the commercial team reports and what finance records creates persistent friction in most construction businesses — framing your product around eliminating this reconciliation overhead resonates immediately with both titles",
+          "Subcontract payment administration volume: managing applications for payment, assessments, and retention across a portfolio of live projects creates significant manual overhead in organisations running multiple simultaneous contracts — a message naming this operational burden specifically will cut through for Commercial Managers and Senior QSs dealing with it every week",
+          "Open final account backlog: unclosed final accounts create commercial exposure and delay cash collection — positioning software around faster final account resolution addresses a live financial problem rather than a future benefit, and is immediately credible to any commercial team carrying a stack of open accounts",
+          "NEC and JCT correspondence and claim substantiation: commercial teams using generic email and filing systems frequently find that early warning notices, compensation events, and variation records are inadequately documented when they matter most — tooling that structures this correspondence at source has a specific, operational problem to solve",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Final account cycle time is an effective angle across both main contractors and subcontractors. Many construction businesses carry open final accounts for months or years after project completion, representing uncertain commercial exposure and unrealised revenue. A tool that helps close final accounts faster — through better documentation, automated correspondence management, or clearer claim substantiation — directly addresses a commercial and cash flow problem that most construction businesses have in live form at any given time. The key across all of these angles is specificity: the message needs to demonstrate familiarity with the specific mechanics of construction commercial work, not just generic cost management or financial oversight language.",
+      },
+      {
+        type: "callout",
+        text: "The commercial buyer in construction makes decisions based on operational evidence, not vendor credentials. A cold message that describes a specific problem they dealt with this week, in the terms they would use internally, will cut through the volume of generic outreach they receive because it immediately signals that the sender actually understands the job.",
+      },
+      {
+        type: "heading",
+        text: "The Quantity Surveyor as influencer in the buying committee",
+      },
+      {
+        type: "paragraph",
+        text: "In many construction organisations, the Quantity Surveyor (QS) or Senior QS is the person who will actually use commercial software day-to-day, and their view of a tool carries significant weight with the Commercial Director who signs off on the purchase. Cold outreach that ignores the QS layer and targets only the Commercial Director is missing an important part of the buying committee. A sequencing approach that contacts both the Commercial Director — with a commercial and strategic problem framing — and the Senior QS or Head of Surveying — with a more operational and task-level framing — creates two entry points into the conversation and reduces the risk of a single-thread approach. For tools that are genuinely adopted and used at the QS level, the QS is sometimes the more effective first point of contact, because they have direct experience of the operational problem, while the Commercial Director evaluates on cost and business case. The QS conversation can generate internal demand that the Director-level message then validates.",
+      },
+      {
+        type: "heading",
+        text: "Cold call versus email for construction commercial buyers",
+      },
+      {
+        type: "paragraph",
+        text: "Construction commercial functions are typically more reachable by phone than many SaaS-native buyers. Senior Quantity Surveyors and Commercial Managers often do not spend most of their working day managing email; they are on site, in project meetings, and dealing with subcontractors. Phone-first sequencing frequently outperforms email-first for this persona, particularly for smaller and mid-sized contractors where the commercial team is small enough that calls reach decision-makers rather than gatekeeper layers. Where email is the primary channel, it performs better when short and problem-led — not a detailed capability overview, but a single sentence naming the specific problem and asking whether it is relevant, in a format that can be read and evaluated in thirty seconds on a phone screen between site visits or project meetings.",
+      },
+    ],
+  },
+  {
     slug: "b2b-cold-outreach-chief-data-officer-vp-analytics-saas-buyer",
     category: "Sales Development",
     title: "B2B Cold Outreach to Chief Data Officers and VP Analytics: Messaging That Lands",
