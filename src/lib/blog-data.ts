@@ -27,6 +27,87 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-contract-award-win-prospecting-trigger",
+    category: "Sales Development",
+    title: "Contract Wins and Award Announcements as B2B Prospecting Triggers: How to Reach Companies at the Moment of Growth",
+    excerpt:
+      "A company that has just won a major contract or public sector tender is in a window of active decision-making — growing headcount, procuring supplies, upgrading systems. Most competitors aren't watching. That gap is worth exploiting.",
+    readTime: "6 min read",
+    date: "9 Dec 2026",
+    color: "#F59E0B",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most trigger-based outbound prospecting tracks signals like funding rounds, executive job changes, and company headcount growth. These are well-documented and, as a result, heavily competed. A signal class that is used far less systematically — but that creates equally strong buying moments — is contract wins and award announcements. When a company publicly announces it has won a significant contract, secured a major public sector tender, or been recognised through a business award, that announcement is a leading indicator of a decision-making window that opens quickly and closes fast. Suppliers, technology vendors, and professional services firms that have mapped which contract wins predict their type of sale can reach those companies with a genuinely specific, timely message at the moment when growth decisions are actively being made.",
+      },
+      {
+        type: "heading",
+        text: "Why contract wins create buying moments",
+      },
+      {
+        type: "paragraph",
+        text: "The commercial logic is consistent whether you're selling to construction firms or SaaS companies. A main contractor who has just been awarded a large infrastructure or commercial build project is imminently going to need: specialist subcontractors, materials suppliers, project management software if they're scaling, and potentially additional permanent or contract hires. The time between contract award and project mobilisation is often measured in weeks, not months. If you sell into any part of that supply chain, the window to get in front of the procurement team before they've finalised supplier lists is short and predictable. Reaching them after shortlists are set is significantly harder. The pattern is the same in SaaS contexts: a mid-market company that publicly announces a major new enterprise client or a significant public sector contract win is typically about to hire, invest in infrastructure, and evaluate the tools that will help them deliver at the new scale. Those decisions don't take months to begin — they happen fast.",
+      },
+      {
+        type: "heading",
+        text: "Where to find contract win and award announcements",
+      },
+      {
+        type: "list",
+        items: [
+          "Contracts Finder: the UK government's public procurement portal publishes awarded contracts above £10,000 for central government and above £25,000 for local government and NHS. Every award record names the winning supplier, the contracting authority, the contract value, and the award date. For construction and professional services firms, this is an underused prospecting database — the awarded suppliers are companies actively delivering public sector work, with procurement decisions already made and project timelines confirmed",
+          "Find a Tender Service: for high-value contracts above OJEU thresholds, Find a Tender publishes award notices that include the winning bidder and contract value. High-value infrastructure and construction awards are listed here and are searchable by CPV code — the procurement classification system used across public sector contracting in the UK",
+          "Company LinkedIn pages: companies routinely post contract win announcements on LinkedIn, often with explicit mention of the client, the value, and the nature of the work. Sales Navigator allows filtering by company updates, and a keyword search for 'awarded', 'contract win', or 'successful bid' in company posts surfaces these announcements in near real time",
+          "Industry trade press: construction-specific publications and sector-specific trade press regularly report significant contract awards, often with more detail than the company's own announcement — including which firms are named on framework lots, who won competitive tenders, and what the project scope involves",
+          "Business awards databases: sector-specific awards publish shortlists and winners throughout the year. A shortlisted company has been validated externally, is likely to announce publicly, and is in a moment of heightened visibility — which makes outreach referencing the recognition more credible than cold contact with no hook",
+        ],
+      },
+      {
+        type: "heading",
+        text: "How to frame the outreach message",
+      },
+      {
+        type: "paragraph",
+        text: "The most common failure in award-triggered outreach is sending a congratulatory message that stops at the congratulation. 'Congratulations on winning [contract] — we work with firms like yours' is better than a cold email with no trigger, but not by much. The stronger version ties the award directly to a specific, predictable challenge the win creates. For a construction main contractor that has just won a large commercial project, that might be: mobilisation pressure, specialist subcontractor capacity in a particular trade, or project control tools that scale beyond spreadsheets. For a professional services firm that has just announced a new enterprise client, it might be: the data infrastructure to service a larger account, the compliance overhead that comes with enterprise clients, or the delivery workflow tools that become necessary at higher complexity. The outreach should name the win and then pivot immediately to what it means operationally for the recipient — not what your product does, but what challenge the win predictably creates that you're positioned to help with.",
+      },
+      {
+        type: "callout",
+        text: "The difference between a congratulatory email and a trigger-based one: 'Congratulations on the [contract name] award — worth a quick call to talk about how we help [type of firm] manage [specific operational challenge] at this stage of a project?' The specificity of the problem ties the message to the win, not to your product.",
+      },
+      {
+        type: "heading",
+        text: "The timing constraint: why this window is narrow",
+      },
+      {
+        type: "paragraph",
+        text: "Contract award-triggered outreach has a shelf life. The productive window for reaching out is within two to four weeks of the announcement for most construction and services contracts, and within the first four to six weeks for a growth-stage SaaS company announcing a major new client. Beyond that window, mobilisation is underway, supplier lists are finalised, and decisions are locked. For public sector contracts, the award notice date is a reliable proxy for when the decision was made — which is typically before the notice appears publicly. This means the window between public announcement and operational start is often shorter than it looks. For high-value construction projects, monitoring planning permissions via local authority planning portals or commercial intelligence platforms is worth considering as an earlier signal — planning approvals precede contract awards, and reaching subcontractors and suppliers at planning stage rather than post-award gives a longer runway. That said, planning-stage signals require a different message: the project is likely, not confirmed, so the outreach must be framed accordingly rather than treating the project as a done deal.",
+      },
+      {
+        type: "heading",
+        text: "Building a systematic tracking process",
+      },
+      {
+        type: "paragraph",
+        text: "The practical challenge with contract-win prospecting is that it doesn't happen on a fixed schedule — announcements arrive irregularly, and manual monitoring of multiple sources is time-intensive without a system. The firms that do this well build a lightweight routine: a weekly review of Contracts Finder filtered by relevant CPV codes or categories, a LinkedIn Sales Navigator alert set to surface company posts containing key terms like 'contract awarded' or 'successful tender', and a brief scan of relevant trade press. This doesn't require large-scale automation — it's a 60-to-90-minute weekly process built around standing alerts and a short account list that gets reviewed and actioned in the same session. The key discipline is converting the signal to outreach within the same week it surfaces, rather than adding it to a backlog that gets reviewed when the moment has already passed. The speed of the follow-through is what separates firms that actually benefit from trigger-based prospecting from those who have the data but don't act on it in time.",
+      },
+      {
+        type: "heading",
+        text: "What to avoid",
+      },
+      {
+        type: "list",
+        heading: "Award-triggered outreach fails in predictable ways:",
+        items: [
+          "Purely congratulatory messages with no commercial thread — the prospect understands you've seen the announcement but cannot see why it's relevant to them",
+          "Outreach that arrives weeks or months after the announcement — by which point it reads as a cold email with an outdated hook rather than a genuinely timed approach",
+          "Treating all wins as equivalent — a small public sector contract award doesn't create the same operational pressure as a large multi-year project, and the specificity of the message should reflect the actual scale and nature of the win",
+          "Targeting the wrong buyer within the company — a contract win is often a commercial director's achievement, but the resulting buying decisions sit with procurement, operations, project managers, or IT, depending on what you're selling. The trigger identifies the account; the right contact still needs to be mapped separately",
+          "Outreach sent before the award is confirmed — congratulating a company on a shortlisting before they've won is awkward if they're unsuccessful. Wait for the confirmed award announcement before triggering outreach, unless you're using the shortlisting as a reason to introduce yourself well before the decision lands",
+        ],
+      },
+    ],
+  },
+  {
     slug: "saas-product-release-outbound-trigger-new-feature-prospecting",
     category: "SaaS Lead Generation",
     title: "Using Product Releases as Outbound Triggers: How SaaS SDR Teams Should Capitalise on New Feature Launches",
