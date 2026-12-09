@@ -27,6 +27,83 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-solo-sdr-single-rep-outbound-motion",
+    category: "Sales Development",
+    title: "The Solo SDR: How to Run B2B Outbound When You're the Only Rep Doing It",
+    excerpt:
+      "Most outbound playbooks assume a team. When you're the only SDR at a company — typical at pre-Series A SaaS firms and smaller B2B businesses — the structure has to come from you, not from the team dynamic around you.",
+    readTime: "7 min read",
+    date: "9 Dec 2026",
+    color: "#8B5CF6",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most SDR playbooks, management frameworks, and training programmes are written for SDR teams — groups of three or more reps working a shared territory or segment under a dedicated manager. The common structures for performance management, coaching, and accountability all assume a collective. That's not the situation for a large share of practising SDRs. At pre-Series A and early Series A SaaS companies, it's common for the outbound function to consist of a single rep, often reporting to a founder, VP Sales, or revenue leader who carries their own quota and has limited time to actively develop the SDR's skills. The same pattern exists at B2B professional services firms and smaller construction businesses that have hired their first dedicated business development person. In those situations, the frameworks built for teams don't translate directly — and the reps who succeed are the ones who build a self-managed system rather than waiting for external structure to materialise.",
+      },
+      {
+        type: "heading",
+        text: "Why team frameworks don't port to the solo context",
+      },
+      {
+        type: "paragraph",
+        text: "SDR team structures generate two things that solo reps have to replicate deliberately: comparative data and social accountability. When three or four reps are working the same sequences and running the same campaigns, underperformance is immediately visible — not because anyone is watching closely, but because the data speaks for itself against the team's baseline. A solo rep has no such context. If your open rate is 42% and your reply rate is 6%, you have no internal benchmark to tell you whether that's reasonable for your market, your ICP, and your offer. You're calibrating against industry benchmarks that may not reflect your specific segment or message quality. Social accountability works the same way: in a team, the visible pace of colleagues — how many calls they're logging, how many meetings they're booking — creates ambient pressure that shapes individual effort. Remove the team and that pressure disappears unless it's replaced by something deliberate.",
+      },
+      {
+        type: "heading",
+        text: "Setting your own targets without a team baseline",
+      },
+      {
+        type: "paragraph",
+        text: "The practical starting point is to separate activity targets from outcome targets, and to treat the first 60 to 90 days as a calibration period rather than a quota-carrying one. For activity, set daily non-negotiables: a fixed number of new account touches, a fixed number of calls, and a minimum number of new outbound-qualified contacts added to active sequences per week. For outcomes, treat your early data as the baseline you'll improve against — not a benchmark you've already failed. The productive question after 90 days isn't 'did I hit quota?' but 'do I now understand which segments, messages, and channels produce replies, and what does that imply about where the quota should be set?' A solo SDR who doesn't understand their own funnel conversion rates at 90 days hasn't built the foundation needed to improve reliably.",
+      },
+      {
+        type: "list",
+        heading: "Three disciplines that replace the team structure:",
+        items: [
+          "Track the full sequence from contact added to email sent to reply received to meeting booked to meeting attended. Each conversion point tells you something different. Reply rate reflects message quality and ICP fit. Meeting-attended rate reflects meeting quality and your confirmation process. Without tracking these separately, troubleshooting is guesswork.",
+          "Run a weekly 30-minute review — non-negotiable. What moved, what stalled, and what you'll change. Write it down. This is the closest proxy to the coaching cadence a manager would otherwise provide.",
+          "Be specific with leadership about your conversion benchmarks and what it would take to shift them. If your reply rate is low, is that because of list quality, messaging, ICP targeting, or the offer itself? The conversation with leadership needs to be specific rather than 'results are soft this week.'",
+        ],
+      },
+      {
+        type: "heading",
+        text: "List building and data management without ops support",
+      },
+      {
+        type: "paragraph",
+        text: "SDR teams at scale typically have dedicated revenue operations support — someone who builds lists, maintains CRM data quality, handles enrichment, and monitors contact decay. As a solo rep, that work falls on you, and the temptation is to treat it as a secondary task that happens in the margins. It shouldn't be. The quality of your prospecting list is a multiplier on everything else. A morning spent contacting the wrong companies, reaching the wrong roles, or hitting stale email addresses produces nothing regardless of message quality. The pragmatic approach is to dedicate a fixed block of time each week to list maintenance and new contact sourcing — typically one to two hours — and treat it with the same seriousness as call blocks and sequence management. Tools like Apollo, Cognism, or LinkedIn Sales Navigator carry most of the contact sourcing load, but the ICP logic, segmentation decisions, and quality filtering still require human judgement that tools can't replicate.",
+      },
+      {
+        type: "heading",
+        text: "Structuring your day without external accountability",
+      },
+      {
+        type: "callout",
+        text: "The most common failure mode for solo SDRs isn't low activity during structured time — it's the absence of structured time. Without a manager setting call blocks, team huddles, or sequenced work sessions, the day becomes reactive and fragmented.",
+      },
+      {
+        type: "paragraph",
+        text: "Time-blocking is not a productivity concept — for solo outbound work, it's a structural requirement. Mornings (before 11am in most UK B2B markets) are call time: prospecting calls to cold contacts, follow-up calls to live opportunities, and callback attempts to reply-stage prospects. The afternoon is for sequence management: reviewing replies, moving contacts through cadences, and the written work of outreach — LinkedIn messages, follow-up emails, lead research. Administrative work — CRM updates, reporting, list building — fits at the margins, not as a separate block that expands to fill the day. The trap for solo SDRs is that administrative work feels productive and carries no rejection risk. The discipline required is to treat anything that doesn't directly move a prospect toward a meeting as secondary to the work that does.",
+      },
+      {
+        type: "heading",
+        text: "Developing messaging without a marketing team",
+      },
+      {
+        type: "paragraph",
+        text: "SDR teams working alongside a demand generation function have ongoing access to marketing-tested copy, campaign data, and content to reference in outreach. A solo SDR at an early-stage company typically has none of that infrastructure. The practical workaround is to treat your own sequence data as the testing environment. Run distinct subject line variants across cohorts, track reply rate by variant, and iterate based on what moves. Do the same with opening lines and CTAs. The testing doesn't need to be statistically rigorous to be useful — if one version of a message consistently generates more replies than another across 30 to 50 outreach contacts, that's signal worth acting on. The same applies to positioning: pay close attention to the specific language prospects use in their replies — whether objection or interest — and reflect that language back in your next iteration. The vocabulary buyers use to describe their own challenges is often more accurate positioning than the language a product or marketing team uses to describe the solution.",
+      },
+      {
+        type: "heading",
+        text: "When to escalate the capacity argument",
+      },
+      {
+        type: "paragraph",
+        text: "A well-run solo SDR motion will eventually hit a ceiling — not because the rep isn't performing, but because outbound pipeline at meaningful scale requires more systematic coverage than one person can produce. The point at which that ceiling becomes visible is when the rep can clearly demonstrate that the outbound channel is generating qualified pipeline at an acceptable cost per meeting, the addressable market still has significant untouched coverage, and the constraint is capacity rather than strategy or message quality. That's the moment to make a specific, data-backed case for a second rep or fractional outbound support — not 'it's hard to do this alone,' but 'we're generating X meetings per week from Y outreach volume, leaving Z% of the addressable list untouched, and adding a second rep would likely increase output at similar efficiency.' Leadership responds to that kind of argument. They don't have an easy answer to it.",
+      },
+    ],
+  },
+  {
     slug: "b2b-contract-award-win-prospecting-trigger",
     category: "Sales Development",
     title: "Contract Wins and Award Announcements as B2B Prospecting Triggers: How to Reach Companies at the Moment of Growth",
