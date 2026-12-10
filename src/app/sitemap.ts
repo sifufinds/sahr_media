@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "b2b-uk-market-entry-expansion-prospecting-signal",
   "b2b-lookalike-prospecting-customer-data-outbound",
   "b2b-solo-sdr-single-rep-outbound-motion",
   "b2b-contract-award-win-prospecting-trigger",
