@@ -27,6 +27,99 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-lookalike-prospecting-customer-data-outbound",
+    category: "SaaS Lead Generation",
+    title: "Customer Data as a Prospecting Tool: How to Build Lookalike Target Lists from Your Best Accounts",
+    excerpt:
+      "Most B2B ICP exercises produce a document that sits in a folder. Converting your best existing customers into a live, searchable prospecting filter changes outbound targeting from hypothesis to evidence.",
+    readTime: "7 min read",
+    date: "10 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most ICP exercises produce a document rather than a system. The document describes the theoretical ideal customer — industry vertical, company size, job title, budget bracket — and gets reviewed at the start of a new sales hire's onboarding or during a planning cycle. What it rarely does is connect directly to the daily decisions made by SDRs when building target lists: which companies to include, which to skip, and which signals to treat as qualifying. The gap between the stated ICP and the actual target list widens steadily, often without anyone noticing. The most direct way to close that gap is to start the analysis not from a planning document, but from the data already sitting in your CRM — your existing best customers.",
+      },
+      {
+        type: "heading",
+        text: "What closed-won data tells you that an ICP document doesn't",
+      },
+      {
+        type: "paragraph",
+        text: "Existing customers provide something theoretical ICP work can't: confirmed outcomes. These are companies that bought your product or service, went through implementation, used it in production, and stayed. That confirmation changes the analysis entirely. When you examine your highest-value accounts — the ones with longest tenure, highest contract value, lowest churn risk, and most expansion revenue — you're looking at evidence of fit rather than a hypothesis about it. The goal of lookalike prospecting is to extract every attribute those accounts share and use it to construct a prospecting target defined by demonstrated outcomes rather than assumed suitability.",
+      },
+      {
+        type: "paragraph",
+        text: "The practical risk of skipping this step is that the assumed ICP and the actual winning pattern diverge without anyone realising. A sales team that believes it sells best to mid-market SaaS companies with a finance automation use case might be, in practice, closing the fastest and largest deals with Series B fintech companies using the product for revenue reconciliation. That distinction matters a great deal for outbound targeting, and it's invisible without looking at the data.",
+      },
+      {
+        type: "heading",
+        text: "The attributes worth extracting from your best accounts",
+      },
+      {
+        type: "list",
+        items: [
+          "Company size by specific headcount range, not broad band labels — '50-150 employees' rather than 'SMB' or 'mid-market', which are too imprecise to translate into prospecting filters",
+          "Sub-vertical classification — not just the top-level industry, but the specific niche within it where your best accounts operate, since a category like 'construction' or 'professional services' contains segments with very different buying behaviours",
+          "Technology stack at the time of purchase — particularly tools your product integrated with or displaced, which often signals readiness and familiarity with the problem you solve",
+          "Growth trajectory at time of purchase — whether they were scaling headcount rapidly, stable, or in a restructuring phase, since buying behaviour differs significantly across these states",
+          "Trigger event at time of purchase — what had changed in their business before they engaged: a new hire, a funding round, a compliance requirement, or a failed existing solution",
+          "Buyer persona specifics — job title and seniority, but also specific responsibilities and reporting line within the org chart, since a VP of Operations who reports to the CFO makes decisions differently from one who reports to the CEO",
+          "Deal structure — average contract size, typical sales cycle length, and number of stakeholders involved in the final decision",
+          "Geographic cluster — which regions or markets your best accounts are concentrated in, particularly relevant for UK-focused outbound where regional market dynamics vary",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Translating attributes into searchable prospecting filters",
+      },
+      {
+        type: "paragraph",
+        text: "The gap between an ICP narrative and a working target list is searchability. 'Professional services firms that value efficiency' cannot be turned into a Sales Navigator filter. 'Professional services firms with 80-250 employees, using Salesforce as their CRM, in the UK, growing headcount by 20% year-on-year' can be. For each attribute extracted from closed-won data, the practical question is whether it translates into a filter applicable in Apollo, Cognism, or LinkedIn Sales Navigator. Industry codes, headcount ranges, technology keywords, company growth signals, and geographic parameters are all searchable. Descriptions of culture, mindset, or strategic orientation are not — and including them in the analysis without translating them into observable proxies keeps the ICP in document form rather than moving it into the targeting phase.",
+      },
+      {
+        type: "paragraph",
+        text: "The test is whether applying the combined set of filters produces a list of meaningful size. Too narrow and the total addressable market shrinks to a point where sustained outbound isn't viable. Too broad and the lookalike logic gets diluted and you're back to general segment targeting. Finding the right level of specificity usually requires two or three iterations before the filter set produces a list that is both recognisably similar to your best accounts and large enough to run outbound against consistently.",
+      },
+      {
+        type: "callout",
+        text: "The lookalike list is not a replacement for your ICP — it's a validation of it. If the filter set it produces doesn't match what your stated ICP describes, the ICP document is wrong or the segmentation needs rethinking.",
+      },
+      {
+        type: "heading",
+        text: "How the outreach message changes for a lookalike audience",
+      },
+      {
+        type: "paragraph",
+        text: "Prospecting into a lookalike segment changes what you can credibly say in a cold outreach message. You're not selling to a broad category — you're reaching companies that share specific, documented characteristics with accounts where you've already succeeded. That changes the specificity level available to you. Instead of 'we work with companies like yours,' you can say 'we work with [sub-vertical] companies at [specific size range] who are running [relevant tech stack], typically around [specific trigger event]' and anchor that claim with an outcome relevant to their situation. That level of specificity earns attention in a way that category-level positioning doesn't, because it signals that your team has done the analysis to know why this particular account is worth contacting — not just that it matches a general profile.",
+      },
+      {
+        type: "heading",
+        text: "When the data contradicts the assumed ICP",
+      },
+      {
+        type: "paragraph",
+        text: "This is where the exercise gets genuinely valuable, and sometimes uncomfortable. When closed-won data reveals that your actual best accounts don't match the officially stated ICP, it creates a decision point. It might mean the ICP needs to be updated to reflect where you actually win. It might mean your best accounts are concentrated in a narrower segment than your ICP suggests — which argues for more focused outbound rather than broader coverage. Or it might reveal a segment where you've consistently won that nobody has officially prioritised. Any of these is actionable. None of them is discoverable if you treat the ICP as a fixed document rather than a testable hypothesis that your closed-won data should be allowed to challenge.",
+      },
+      {
+        type: "paragraph",
+        text: "Sales teams that use their customer base as a prospecting filter iteratively — reviewing the analysis quarterly and updating target criteria when new patterns emerge in win data — end up with outbound targeting that tightens over time. Sales teams that treat the ICP as a planning artefact and the target list as a separate operational decision end up with the two drifting apart until a poor pipeline quarter prompts a strategy review that should have been routine.",
+      },
+      {
+        type: "heading",
+        text: "Building the analysis into the ongoing targeting process",
+      },
+      {
+        type: "paragraph",
+        text: "The analysis doesn't have to be a one-time exercise. As deals close, reviewing whether new wins match the established lookalike profile — and updating the filter criteria quarterly when they don't — creates a live feedback loop between pipeline and target definition. For SDR teams, this means target lists stay aligned with where the business actually wins rather than where the team was originally pointed. For founders running their own outbound, it's the most grounded version of ICP refinement available, because it's driven by evidence from actual customers rather than planning-room assumptions.",
+      },
+      {
+        type: "paragraph",
+        text: "The practical cadence is straightforward: at the end of each quarter, review the closed-won accounts from that period and add them to the analysis. Update the filter criteria if the new wins reveal a pattern shift. Run the updated filter set against the prospecting database to refresh the target list. This keeps the lookalike logic current without requiring a full ICP review every time the business wins a contract in a slightly different context. The discipline is treating the customer base as a prospecting input that updates regularly, rather than a one-time calibration exercise that gets forgotten between planning cycles.",
+      },
+    ],
+  },
+  {
     slug: "b2b-solo-sdr-single-rep-outbound-motion",
     category: "Sales Development",
     title: "The Solo SDR: How to Run B2B Outbound When You're the Only Rep Doing It",
