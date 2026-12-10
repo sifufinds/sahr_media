@@ -27,6 +27,104 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-rfp-evaluation-uninvited-vendor-outreach",
+    category: "B2B Growth",
+    title: "Getting Into a B2B Evaluation You Weren't Invited To",
+    excerpt:
+      "Most B2B vendor evaluations begin with a shortlist formed before any outreach is sent. Getting into a live evaluation after the shortlist is set requires a different approach than standard cold outreach.",
+    readTime: "6 min read",
+    date: "10 Dec 2026",
+    color: "#F59E0B",
+    content: [
+      {
+        type: "paragraph",
+        text: "When a company runs a formal vendor evaluation — whether it's an RFP, an informal shortlist process, or a structured demo sequence — the shortlist is usually formed before most potential vendors know the process has started. The buyer identifies three to six vendors from existing knowledge, analyst recommendations, peer referrals, or prior contact. They send invitations. The evaluation begins. Vendors not on the initial shortlist find out the process is happening only when they finally reach a decision-maker who tells them, with varying degrees of apology, that the selection has already been made or is about to be.",
+      },
+      {
+        type: "paragraph",
+        text: "The standard response to this situation is to accept the miss and log the account for the next renewal cycle. That's often the right call. But it isn't always — and understanding when to try to enter a live evaluation, and how to do it, is a specific outbound skill that most SDR teams haven't developed deliberately.",
+      },
+      {
+        type: "heading",
+        text: "Signals that a live evaluation is in progress",
+      },
+      {
+        type: "paragraph",
+        text: "The challenge with live evaluations is that buyers rarely announce them. But the evaluation process creates observable signals that can be identified before the decision is made:",
+      },
+      {
+        type: "list",
+        items: [
+          "Multiple LinkedIn profile visits to your company page from the same organisation within a short window, particularly from different job titles — this often indicates internal vendor research before or during shortlist construction",
+          "A spike in website visits from a specific company's domain, particularly to pricing, comparison, or integration pages",
+          "A job posting at the company that references evaluating or implementing a category of tools — these often appear just before or during a formal evaluation process",
+          "Peer review requests posted on G2, Capterra, or LinkedIn from someone at the company asking for vendor recommendations in your category",
+          "A contact at the company begins following your LinkedIn company page or engaging with your content after a period of no activity",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "None of these signals is definitive on its own. Two or more appearing within a short window for the same account is worth investigating before treating it as standard outreach timing.",
+      },
+      {
+        type: "heading",
+        text: "Why standard cold outreach fails when a decision is imminent",
+      },
+      {
+        type: "paragraph",
+        text: "When a buyer is mid-evaluation, the standard cold email framework doesn't apply. The buyer isn't in a discovery frame of mind — they're in a decision frame. They've already spent weeks defining requirements, issuing information requests to shortlisted vendors, and running demo calls. An email that opens with a problem-led message arrives badly when the buyer has already defined their problem in an RFP document and is evaluating vendor responses to it.",
+      },
+      {
+        type: "paragraph",
+        text: "The other failure mode is timing-blind positioning. Saying 'we'd love to show you what we do' is an ask the buyer has already responded to — with the vendors they invited. Repeating it without acknowledging the evaluation context treats the buyer as if they're still in a discovery phase they left behind weeks ago. The message that has the best chance of getting a response needs to do three things: acknowledge that an evaluation is likely in progress, offer something genuinely additive rather than a standard demo request, and be short enough that it costs the buyer almost nothing to read.",
+      },
+      {
+        type: "heading",
+        text: "The specific ask that can get you into a live evaluation",
+      },
+      {
+        type: "paragraph",
+        text: "The ask that tends to work in this context isn't 'can we get a demo in the diary.' It's closer to: 'you're likely in the middle of evaluating options in this space — if you're not already assessing [specific capability], it's worth a ten-minute call before you finalise, and I can tell you exactly what that call would cover.' That formulation acknowledges the evaluation without requiring the buyer to disclose it. It leads with a specific, bounded value claim rather than a generic request for time. And it gives the buyer permission to decline while providing a reason to respond if there's a genuine gap in their current evaluation.",
+      },
+      {
+        type: "paragraph",
+        text: "The underlying principle is that buyers in an active evaluation will sometimes add a vendor to the shortlist if they believe that vendor offers something the existing shortlisted options don't — particularly if they haven't yet finalised their requirements or if one of the shortlisted vendors has already created a negative impression. What you're looking for in the response is a signal that the buyer has a gap, not an opportunity to restart the conversation from the beginning.",
+      },
+      {
+        type: "callout",
+        text: "An evaluation in progress isn't a closed door — it's a compressed timeline. The question is whether you can offer something specific enough to justify adding one more vendor before the process closes.",
+      },
+      {
+        type: "heading",
+        text: "Construction context: entering a tender after the list is set",
+      },
+      {
+        type: "paragraph",
+        text: "In construction procurement, the equivalent of a live RFP is a tender that has already been issued to an approved supplier list. If your company isn't on the client's preferred supplier register, you'll typically receive a tender invitation only if you're already known to the procurement team. The window to enter a live tender after it has been issued is narrow, but it exists — particularly for sub-contract packages where the main contractor is still finalising their supply chain, or where a specified supplier has dropped out of a package.",
+      },
+      {
+        type: "paragraph",
+        text: "The outreach in this context goes to the main contractor's buying team or the client's project manager, specifically focused on a supply chain gap rather than a general capability pitch. The question to open with isn't 'can you add us to the tender list' — it's 'is there any package on this project where the supply chain isn't fully confirmed?' That question requires the recipient to check something specific rather than dismiss a general request for consideration.",
+      },
+      {
+        type: "heading",
+        text: "When you're told it's too late",
+      },
+      {
+        type: "paragraph",
+        text: "When a buyer explicitly says the decision has been made or is being made within days, the value of further outreach in this cycle is low and the cost to the relationship of pushing further is high. The right response is to acknowledge it, ask a single question — which vendor did you select, and is that something you'd be willing to share — and use the answer to understand why you weren't on the original shortlist. If the same vendor appears repeatedly across multiple accounts where you were absent from the shortlist, that tells you something specific about where your positioning or category visibility needs work before the next cycle begins.",
+      },
+      {
+        type: "heading",
+        text: "Shortening the gap before the next evaluation starts",
+      },
+      {
+        type: "paragraph",
+        text: "The most effective long-term response to missing evaluations isn't improving late-entry outreach — it's shortening the gap between when evaluations start and when you're identified as a potential vendor. That means being findable through the channels buyers use when forming a shortlist: G2, LinkedIn, analyst reports, peer communities, and existing customer referrals. For SDR teams running outbound to target accounts, it means keeping those accounts in a low-cadence nurture that ensures the buyer's awareness of your company isn't zero when the next evaluation begins. The goal isn't a high-frequency touch sequence — it's a periodic signal that your company exists and is relevant, so that when the buyer opens a blank document to start their vendor shortlist, your name is already in their recent memory.",
+      },
+    ],
+  },
+  {
     slug: "b2b-uk-market-entry-expansion-prospecting-signal",
     category: "SaaS Lead Generation",
     title: "B2B Outbound to Companies Expanding into the UK: Finding the Window Before It Closes",
