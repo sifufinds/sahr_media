@@ -27,6 +27,121 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-cold-outreach-uk-education-sector-universities-saas",
+    category: "SaaS Lead Generation",
+    title: "Cold Outreach to UK Universities and the Education Sector: What SaaS Sellers Need to Know",
+    excerpt:
+      "UK universities, further education colleges, and multi-academy trusts are active buyers of SaaS tools, but their procurement structures, decision timelines, and budget cycles differ significantly from commercial organisations. Standard outbound frameworks need adjustment to reach this sector effectively.",
+    readTime: "7 min read",
+    date: "11 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "The UK education sector — universities, further education colleges, and multi-academy trusts — collectively employs hundreds of thousands of staff, manages substantial property and financial assets, and runs operational functions that require the same range of software as a mid-market commercial organisation. HR and payroll, finance and procurement, CRM, compliance, facilities, project management, and analytics tools are all actively bought across the sector. For SaaS sellers with a horizontal product that fits operational functions, UK education represents a large, underpenetrated market that most outbound programmes ignore.",
+      },
+      {
+        type: "paragraph",
+        text: "The reasons it's ignored are partly structural. Education procurement has a reputation for being slow, bureaucratic, and price-sensitive — a reputation that is partly accurate and partly overstated. The slowness is real for large contracts that go through formal tender. The price sensitivity varies significantly by institution type and by where the spend comes from. The key to making education outbound work is understanding which parts of the sector are worth pursuing, which institutional roles hold budget authority, and how to frame outreach against the operational pressures these buyers actually face.",
+      },
+      {
+        type: "heading",
+        text: "Higher education: how universities buy software",
+      },
+      {
+        type: "paragraph",
+        text: "UK universities are complex institutions with both commercial and public sector characteristics. Most are independent charities with their own governance structures, significant commercial operations — catering, accommodation, IP licensing, executive education — and large professional services functions that operate like a mid-to-large enterprise. Buying decisions for operational software typically sit with professional service directors: the CFO, CHRO, Registrar, Director of IT, or Director of Estates. The Vice Chancellor's office is not the target for a SaaS outreach campaign.",
+      },
+      {
+        type: "paragraph",
+        text: "Universities above a certain scale typically have formal procurement policies requiring competitive tender for contracts above an internally set threshold. Below that threshold, most will accept direct proposals through a request-for-quotation process. In practice, many SaaS contracts for one-to-three-year agreements at standard commercial price points fall within the range where direct commercial engagement is possible, particularly if the budget holder has discretionary authority within their function. Understanding the threshold before initiating outreach — often findable in the institution's published financial regulations — determines whether the conversation should be a direct commercial discussion or whether it needs to be positioned as a pre-tender engagement.",
+      },
+      {
+        type: "paragraph",
+        text: "Many universities also participate in sector-specific framework agreements negotiated through Jisc, which provides shared technology procurement services for UK higher and further education. SaaS vendors not on these frameworks should be aware that some buyers will prefer to procure through a framework route if one is available. Understanding whether your product sits in a category covered by an existing education framework — and either pursuing inclusion or knowing how to position direct negotiation as a viable alternative — is relevant context for how conversations develop.",
+      },
+      {
+        type: "heading",
+        text: "Further education: a different buyer profile",
+      },
+      {
+        type: "paragraph",
+        text: "Further education colleges are distinct from universities in scale, funding model, and institutional culture. Most FE colleges are publicly funded through the Education and Skills Funding Agency, with income tied largely to student numbers and qualification completion rates. The operational budget for running costs — including software — is typically held by the Principal, the Vice Principal Finance, or a Business Director, depending on the college's size.",
+      },
+      {
+        type: "paragraph",
+        text: "FE colleges are generally smaller institutions than universities, more locally focused, and less likely to have sophisticated internal IT procurement processes. This creates both an opportunity and a challenge. The opportunity: decision-making is often more direct, with fewer layers between a cold email and the person who can actually sign a contract. The challenge: the institutional knowledge of available products is lower, there is less budget discretion, and decisions are frequently made based on existing supplier relationships or sector peer recommendations rather than through open market evaluation. References from other FE colleges carry significant weight in this environment.",
+      },
+      {
+        type: "heading",
+        text: "Multi-Academy Trusts: the most commercially interesting segment",
+      },
+      {
+        type: "paragraph",
+        text: "Multi-Academy Trusts (MATs) are the most commercially interesting segment of the UK education sector for most SaaS outbound programmes. A MAT is a charitable company that operates multiple schools — anywhere from a handful to over a hundred — from a central office function. The central office handles financial consolidation, HR, payroll, and IT infrastructure for all the schools in the trust, creating a purchasing pattern that resembles a mid-market business services company more than a school: a finance director managing consolidated accounts across multiple entities, an HR director handling employment across a large workforce, and IT leadership responsible for infrastructure and software across all sites.",
+      },
+      {
+        type: "paragraph",
+        text: "MATs typically have a Chief Executive Officer, a Chief Financial Officer, a Director of HR, and an IT Director in the central team, with relatively clear spending authority at each function. The governance structure is similar to a charity: a trustee board sets spending policy and delegates authority to the executive team. The CFO or CEO typically has discretion to approve software contracts within a defined threshold without requiring trustee sign-off. For cold outreach: target the CFO or IT Director for finance and infrastructure tools, the HR Director for people and payroll tools, and the CEO for strategic operational decisions.",
+      },
+      {
+        type: "callout",
+        text: "MATs with ten or more schools in their trust operate at a scale that justifies serious commercial engagement. A single contract covering all schools in a large MAT can represent substantially more revenue than multiple separate commercial accounts at the same contract value.",
+      },
+      {
+        type: "heading",
+        text: "Budget timing in the education sector",
+      },
+      {
+        type: "paragraph",
+        text: "The financial year for most academy trusts and FE colleges runs 1 September to 31 August — aligned with the academic year rather than the tax year. Budgets are set and approved by the governing board in the spring term, typically between February and May, for the following academic year. University financial years vary by institution: some end 31 July, others 31 December. The practical implication is that for MATs and colleges, the budget planning window runs from January to April, and software contracts intended to start in September need to be progressed during this period.",
+      },
+      {
+        type: "paragraph",
+        text: "The highest-receptivity windows for education outreach are October to December — early in the academic year, when new priorities are fresh and teams are settling into the year — and January to March, when budget decisions for the following academic year are being made. Cold outreach in June or July targeting a September implementation is unlikely to succeed: budget commitments are typically made by then, and new procurement processes for the following year haven't yet started.",
+      },
+      {
+        type: "heading",
+        text: "What changes in the outreach message",
+      },
+      {
+        type: "paragraph",
+        text: "Education sector buyers face a specific set of institutional pressures that the outreach message should acknowledge. For finance teams: MATs are required to follow the Academies Accounts Direction, a specific financial reporting framework issued annually by the Department for Education. Universities are subject to the Office for Students regulatory framework. Any finance or reporting tool marketed to education buyers should demonstrate awareness of these sector-specific reporting requirements rather than relying on a generic finance product pitch. Referencing the AAD or OfS frameworks in the first line of an email signals genuine sector knowledge.",
+      },
+      {
+        type: "paragraph",
+        text: "For HR tools: education employment has sector-specific elements — the Teachers' Pension Scheme, term-time-only contracts, supply teacher management, and the specific pay spine structures that apply to teaching and support staff. An outreach message that references these specifics separates the email from generic HR software pitches the buyer receives regularly. For IT tools: Cyber Essentials certification, which is mandated for all schools receiving DfE technology funding, is a live procurement consideration for MAT IT directors that informed outreach should reference.",
+      },
+      {
+        type: "paragraph",
+        text: "Price framing in education needs to reflect how budgets are structured and how spending decisions are justified. Education operational spend is ultimately justified in terms of its contribution to educational outcomes or operational efficiency. Framing a tool as reducing administrative overhead to free staff time for student-facing work maps directly to the accountability language that education leaders use. Generic commercial ROI framing — reduced headcount costs, improved margin — tends to land less well in a sector where margin is not a primary operational metric and where finance leaders are accountable to governors and funders for how operational budget is allocated.",
+      },
+      {
+        type: "heading",
+        text: "Qualifying education prospects before building the list",
+      },
+      {
+        type: "list",
+        heading: "Apply these criteria before building a contact list:",
+        items: [
+          "Institution scale: MATs with eight or more schools have the operational complexity that justifies professional back-office software; universities with over 5,000 students typically have professionalised operational functions with dedicated budget holders",
+          "Operational maturity: institutions with dedicated finance directors, HR directors, or IT directors as named roles — rather than these functions combined with other responsibilities — are further along the operational maturity curve and more likely to be evaluating professional software",
+          "Existing technology signals: institutions referencing specific existing tools in job postings (Sage, Unit4, Civica, Access Group, MHR, Bromcom) are further along the technology adoption curve and more likely to be evaluating alternatives",
+          "Recent trigger events: a MAT merger or rebrand, a new CFO or CEO appointment, a failed Ofsted inspection triggering operational review, or a government funding announcement for a specific institution can all create in-market buying moments",
+          "Data sources: the Department for Education's publicly available academies and schools database (Get Information About Schools) includes income, pupil numbers, and trust membership, allowing size-based qualification without relying on estimated revenue figures",
+        ],
+      },
+      {
+        type: "heading",
+        text: "For construction: education as a client sector",
+      },
+      {
+        type: "paragraph",
+        text: "Construction companies targeting the education sector face a large and consistent pipeline of capital projects: school expansions and refurbishments, new academy free school builds, university campus development, and ongoing maintenance programmes. The key difference from commercial construction clients is that education procurement for capital works almost always uses formal competitive tender — most MATs and universities are required by their governance obligations to tender construction works above a relatively low threshold. This means building relationships before a tender is issued matters more than it does in commercial markets. A construction company known to a trust's business director or Director of Estates before a project is scoped has significantly better prospects of making the shortlist than one responding cold to a contract notice on Find a Tender or Contracts Finder.",
+      },
+    ],
+  },
+  {
     slug: "b2b-cold-outreach-uk-charity-third-sector-saas",
     category: "SaaS Lead Generation",
     title: "Cold Outreach to UK Charities and the Third Sector: What SaaS Sellers Need to Know",
