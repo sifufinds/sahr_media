@@ -27,6 +27,107 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-cold-outreach-uk-charity-third-sector-saas",
+    category: "SaaS Lead Generation",
+    title: "Cold Outreach to UK Charities and the Third Sector: What SaaS Sellers Need to Know",
+    excerpt:
+      "UK charities are active buyers of SaaS tools, but their procurement patterns, decision timelines, and budget structures differ significantly from commercial businesses. Standard outbound frameworks need adjustment to reach this sector effectively.",
+    readTime: "7 min read",
+    date: "11 Dec 2026",
+    color: "#8B5CF6",
+    content: [
+      {
+        type: "paragraph",
+        text: "The UK third sector includes tens of thousands of registered charities operating at a scale that requires professional operational infrastructure: HR and payroll systems, CRM and donor management tools, finance and accounting software, compliance platforms, and project management tools. The largest charities have dedicated procurement processes, IT functions, and technology budgets. The mid-tier — roughly £500,000 to £5 million in annual income — is where the buying patterns get most interesting for SaaS outbound: sophisticated enough to need operational software, but often making technology decisions without a dedicated IT function and with limited market knowledge of available tools.",
+      },
+      {
+        type: "paragraph",
+        text: "Most SaaS companies underweight the third sector in their ICP, either because the category isn't on their radar or because they assume procurement is too slow or the sector too price-sensitive. For some products that's accurate. For many others — particularly those in finance, HR, CRM, compliance, and operations — the third sector represents a large, underserved, and structurally distinct buyer segment that cold outbound can reach effectively once the approach is adjusted.",
+      },
+      {
+        type: "heading",
+        text: "How charity procurement decisions actually work",
+      },
+      {
+        type: "paragraph",
+        text: "Charity governance creates decision-making dynamics that differ from commercial procurement. Most charities are governed by a trustee board that sets spending policy and approves major expenditures above a delegation threshold. For technology purchases, the typical delegation structure gives the CEO or Director of Finance authority to approve software contracts up to a certain value without requiring trustee sign-off. Above that threshold, any new contract requires board or finance committee approval, which typically means waiting for the next scheduled meeting — often quarterly. Understanding this delegation structure is essential for timing outreach and structuring the initial conversation.",
+      },
+      {
+        type: "paragraph",
+        text: "The practical implication for SDRs is that cold outreach in the third sector should target the person with delegated spending authority, not the trustee board. Trustees are volunteers and rarely the operational contact. The CEO, Director of Finance, or Head of Operations — depending on the product category — typically has the authority to progress a conversation to evaluation stage. Getting trustee sign-off is a later step in the process, and pitching at board level in cold outreach is usually counterproductive: trustees in charitable roles expect strategic briefings, not vendor pitches.",
+      },
+      {
+        type: "heading",
+        text: "Budget timing in the third sector",
+      },
+      {
+        type: "paragraph",
+        text: "Many UK charities operate on an April-to-March financial year, aligned with the UK tax year. This creates a budget cycle with predictable timing: new budgets are approved between January and March for the following financial year, procurement decisions for new tools are often made in Q1 of the new year (April to June), and year-end urgency to commit unspent budget appears from January to March. For SaaS sellers running outbound campaigns, this calendar creates two distinct windows: the Q1 window when new budgets are live and decision-makers are open to evaluating tools, and the year-end window when unspent IT or operational budgets sometimes need to be committed before the financial year closes.",
+      },
+      {
+        type: "paragraph",
+        text: "Restricted funding creates an additional layer of complexity. A significant proportion of charity income arrives as restricted grants — funding given for a specific purpose and not transferable to general operational costs. A charity might have substantial restricted income from a programme grant while facing real constraints on unrestricted core funding available for infrastructure like software. When a contact says they don't have budget, it may mean the charity has restricted income but limited unrestricted operational budget, rather than a genuine capacity constraint. Asking which budget pot would fund the tool — programme budget, core operational, or a specific grant — often opens a more productive conversation than accepting an initial budget objection at face value.",
+      },
+      {
+        type: "heading",
+        text: "Which roles to target",
+      },
+      {
+        type: "list",
+        items: [
+          "Director of Finance / Head of Finance: the most common decision-maker for finance, accounting, payroll, and compliance tools; typically has delegated authority to approve software spend up to the charity's threshold",
+          "CEO / Executive Director: relevant for strategic tools such as CRM and case management, and for larger contracts requiring sign-off; also the right target when the charity has no dedicated finance function",
+          "Head of Operations / Operations Director: relevant for HR, facilities, project management, and operational efficiency tools; often has delegated budget for operational systems",
+          "IT Manager / Head of Digital: increasingly common in charities with income above £2 million; typically the technical gatekeeper rather than the budget holder, but a useful internal champion",
+          "Head of Fundraising / Director of Development: relevant for donor management, marketing automation, and analytics tools; often has their own operational budget separate from core finance",
+        ],
+      },
+      {
+        type: "heading",
+        text: "What changes in the outreach message",
+      },
+      {
+        type: "paragraph",
+        text: "Price sensitivity is real in the third sector, but the reason is structural rather than simply commercial. Charities face accountability pressure from funders and the public to demonstrate that overhead costs are kept low relative to programme spending. A tool that costs several thousand pounds a year needs to be justifiable not just on ROI grounds, but on the grounds that spending charitable funds on operational software is an appropriate use of donor money. The outreach message needs to address this accountability frame directly. The most effective framing is to position the tool's cost as enabling higher programme output — 'this reduces the time your finance team spends on X, freeing capacity for the work you're funded to do' — rather than a standard commercial ROI narrative.",
+      },
+      {
+        type: "callout",
+        text: "Third-sector buyers respond well to sector-specific proof. If you work with other charities, name them. A reference account with a recognisable charity name does more work in a third-sector cold email than a list of commercial logos the buyer doesn't recognise.",
+      },
+      {
+        type: "paragraph",
+        text: "Compliance and governance references in the outreach message carry more weight here than in commercial contexts. UK charities have specific reporting obligations to the Charity Commission, specific Gift Aid and VAT rules, and are frequently subject to funder audits. A message that demonstrates awareness of these constraints — Charity Commission annual returns, SORP accounting standards, restricted fund reporting — signals sector knowledge and positions the product against the actual regulatory context the buyer is managing, rather than a generic compliance argument.",
+      },
+      {
+        type: "heading",
+        text: "Qualifying charity prospects before you build the list",
+      },
+      {
+        type: "list",
+        heading: "Apply these criteria before building a contact list:",
+        items: [
+          "Income threshold: charities with annual income below £500,000 are unlikely to have the operational scale to need most B2B SaaS products, or the decision-making infrastructure to progress a commercial conversation efficiently",
+          "Operational model: charities delivering services with paid staff are more likely to need operational software than purely grant-making foundations or volunteer-run organisations",
+          "Existing technology use: charities referencing specific existing tools — Xero, Salesforce, Microsoft 365 — are further along the technology adoption curve and closer to being in-market for adjacent or replacement tools",
+          "Funding stability: charities with diversified income streams are more stable prospects than those dependent on a single large grant that may not be renewed",
+          "Procurement professionalism: charities that reference technology governance, an IT policy, or formal procurement processes in their published accounts are more likely to have a structured vendor evaluation process",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The Charity Commission's public register contains financial data, annual accounts, and reporting history for all registered charities in England and Wales. For Scotland, the OSCR register covers Scottish charities. Both are searchable by income band, sector, and location — making it possible to build a qualified prospect list based on confirmed financial data rather than estimated revenue figures. This is a more reliable signal than the revenue estimates that Apollo or Cognism provide for commercial organisations, since charity income is publicly filed.",
+      },
+      {
+        type: "heading",
+        text: "For construction: charities as construction clients",
+      },
+      {
+        type: "paragraph",
+        text: "Construction companies targeting charitable clients face similar dynamics. Charitable trusts, religious organisations, housing associations with charitable status, hospices, and community development organisations all commission construction works — refurbishments, fit-outs, new builds, and maintenance programmes. Their procurement processes typically follow the same governance model: a trustee-delegated authority structure, restricted and unrestricted funding, and April year-end budget cycles for many. The buyer is often a building committee, project manager, or operations director rather than a commercial procurement team, and the value case needs to demonstrate an understanding of charitable asset management rather than pure commercial build value. Planning application data and charity-sector property announcements via local planning portals are both useful signals for identifying live construction opportunities in this segment.",
+      },
+    ],
+  },
+  {
     slug: "b2b-rfp-evaluation-uninvited-vendor-outreach",
     category: "B2B Growth",
     title: "Getting Into a B2B Evaluation You Weren't Invited To",
