@@ -27,6 +27,114 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-multi-vendor-evaluation-active-shortlist-strategy",
+    category: "Sales Development",
+    title: "How to Win a Competitive B2B Vendor Evaluation Once You're on the Shortlist",
+    excerpt:
+      "Being shortlisted is not the same as being preferred. Most vendors on a B2B shortlist behave identically from that point forward — and lose ground because of it. Here's how to manage the evaluation phase differently.",
+    readTime: "7 min read",
+    date: "12 Dec 2026",
+    color: "#6366F1",
+    content: [
+      {
+        type: "paragraph",
+        text: "Being shortlisted in a B2B vendor evaluation is not the same as being preferred. Getting onto the list means your positioning, outreach, or reputation was strong enough to get you into the room. But the evaluation phase — from shortlist to decision — is where most deals are actually won and lost, and many sales teams manage it poorly. They treat each formal activity as a standalone event, go quiet between touchpoints, and hand the evaluation to whoever makes better use of the gaps.",
+      },
+      {
+        type: "heading",
+        text: "What actually happens inside a buyer's evaluation",
+      },
+      {
+        type: "paragraph",
+        text: "Most shortlisted vendors receive the same set of activities from the buyer: a demonstration, a requirements questionnaire or RFP response, reference checks, and a commercial proposal. Completing these activities competently is table stakes — it keeps you in the running, but it doesn't differentiate you from the other vendors who also completed them competently. The formal evaluation process is rarely what determines the winner.",
+      },
+      {
+        type: "paragraph",
+        text: "What determines the winner is the cumulative impression the buyer forms across all interactions — formal and informal — during the evaluation period. That impression is shaped by the quality of your responses, by how easy you are to work with, by how well you understand their situation, and by whether you behave like a trusted adviser or a vendor trying to close a deal. Buyers making a significant software or services decision are often anxious about getting it wrong. The vendor who consistently reduces that anxiety tends to win.",
+      },
+      {
+        type: "heading",
+        text: "Why shortlisted vendors go quiet and what it costs them",
+      },
+      {
+        type: "paragraph",
+        text: "Active evaluations run on momentum. Buyers are forming an impression continuously, not just during scheduled touchpoints. A vendor who delivers a strong demo in week two, disappears, and re-emerges with a proposal in week six has handed the evaluation to whoever filled those four weeks.",
+      },
+      {
+        type: "paragraph",
+        text: "The gap between formal activities is where impressions are consolidated. If a buyer finds themselves thinking about Vendor A three times in the week after the demos and thinking about Vendor B only when they check the calendar reminder for the reference call, Vendor A has a structural advantage that has nothing to do with product capability.",
+      },
+      {
+        type: "paragraph",
+        text: "Maintaining contact between formal activities doesn't mean flooding the buyer's inbox. It means keeping yourself present through genuinely useful interactions: a brief note with a relevant article they mentioned, a follow-up document that answers a question raised in the demo, a heads-up that someone from your team will be attending a conference they mentioned. Each of these interactions should add something, not just check in.",
+      },
+      {
+        type: "heading",
+        text: "How to read your position in the evaluation without asking directly",
+      },
+      {
+        type: "paragraph",
+        text: "Most sales teams ask their champion where they stand at some point during an evaluation. This often produces vague reassurance rather than useful information, and it puts the champion in an awkward position if the honest answer isn't flattering. A better approach is to read position from the quality of engagement, not from a direct question.",
+      },
+      {
+        type: "paragraph",
+        text: "The indicators that actually reveal your position are behavioural. A buyer who expands the number of stakeholders attending your follow-up call is treating you as a serious candidate. One who adds a procurement contact to the conversation has mentally moved to commercial stage. A buyer who proactively sends you additional context about their requirements, or who raises concerns directly rather than letting them sit, is invested in making the evaluation work.",
+      },
+      {
+        type: "paragraph",
+        text: "Contrast this with the signals that indicate you're fading: requests for the same information twice, meetings postponed without rescheduled dates, brief replies to detailed questions, no stakeholder expansion beyond the initial contact. These patterns don't guarantee a loss, but they do require a response — either directly addressing whatever is creating distance, or escalating contact to reach a stakeholder who can recalibrate the evaluation.",
+      },
+      {
+        type: "callout",
+        text: "The question that reveals the most isn't 'where do we stand?' — it's 'what would make this an easy decision for your team?' A buyer who answers that question in detail is engaged. One who deflects is usually managing you toward a no.",
+      },
+      {
+        type: "heading",
+        text: "The role of your champion in a competitive evaluation",
+      },
+      {
+        type: "paragraph",
+        text: "A champion is not just a friendly contact inside the buying organisation. In a competitive evaluation, they are your intelligence source, your internal advocate, and your early-warning system. How you support them determines how effectively they can advocate.",
+      },
+      {
+        type: "paragraph",
+        text: "The most common mistake is treating the champion as the recipient of information rather than as someone who needs to actively use it. A champion can advocate for you in internal discussions you will never be part of — budget conversations, comparison discussions, the debrief after demos. But only if they have the right material. A concise competitive comparison that honestly acknowledges where competitors are strong and explains why your approach is still the better fit is far more useful to a champion than a deck that claims you're superior in every dimension. Buyers are sophisticated: a champion presenting unrealistic claims loses credibility faster than a champion presenting an honest, well-reasoned case.",
+      },
+      {
+        type: "paragraph",
+        text: "Enable your champion by giving them specificity. Instead of leaving them to describe your product in general terms, give them language for the two or three things that matter most in this particular evaluation. If the buyer's core concern is implementation risk, give your champion a one-page summary of your implementation track record and what you do differently. If the concern is integration complexity, give them the technical brief. The champion is a sales resource that most vendors underdeploy.",
+      },
+      {
+        type: "heading",
+        text: "What differentiates you after the demo",
+      },
+      {
+        type: "paragraph",
+        text: "By the time all shortlisted vendors have completed demos, the buyer has seen similar feature sets presented with similar confidence. The differentiation from that point comes from three things: how you handle the gaps (questions you couldn't answer in the moment, functionality that isn't quite ready), how customised your proposal feels, and how proactively you address risks you know the buyer has.",
+      },
+      {
+        type: "paragraph",
+        text: "Handling gaps honestly accelerates trust faster than papering over them. A vendor who comes back within 24 hours with a detailed, honest answer to a hard technical question demonstrates the responsiveness a buyer will expect from a long-term partner. One who avoids the question or gives a vague answer confirms the anxiety about vendor reliability that every buyer carries into an evaluation.",
+      },
+      {
+        type: "paragraph",
+        text: "Proposal customisation is not about design. It's about whether the proposal reads as though it was written for this buyer's specific situation, or whether it's a standard document with the company name swapped in. The specific business challenge they described, the internal pressure they mentioned in passing, the integration requirement they flagged — these should all appear in the proposal, addressed directly, in their language. A buyer reading a proposal that reflects their situation accurately tends to interpret it as evidence that the vendor listened, understood, and can be trusted.",
+      },
+      {
+        type: "heading",
+        text: "The final phase: what to do before the decision lands",
+      },
+      {
+        type: "paragraph",
+        text: "The final phase — after proposals are submitted but before the decision is announced — is where most vendors make their last significant moves, and most of them are wrong. Extending commercial concessions at the last moment, chasing for updates daily, and offering add-ons that weren't in the original scope all signal that your confidence in the proposal itself is lower than you'd like them to believe.",
+      },
+      {
+        type: "paragraph",
+        text: "A better use of the final phase is a brief, substantive message to your main contact that restates the two or three things that matter most in the decision — not the whole pitch, but the core argument — and confirms your readiness to move forward when they are. It's a finalising note, not another attempt to close. Buyers at decision stage don't need more information. They need confirmation that their choice is defensible. And the vendor who makes it easiest to justify internally, not just strongest on paper, wins more of these decisions than the one with the best feature set.",
+      },
+    ],
+  },
+  {
     slug: "b2b-cold-outreach-uk-energy-utilities-saas-construction",
     category: "SaaS Lead Generation",
     title: "Cold Outreach to UK Energy and Utilities Companies: What SaaS Sellers and Construction Businesses Need to Know",
