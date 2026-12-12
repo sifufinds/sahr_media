@@ -27,6 +27,106 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-outbound-dual-track-technical-economic-buyer",
+    category: "Sales Development",
+    title: "Running Dual-Track Outbound: Reaching Technical Users and Economic Buyers in the Same Account",
+    excerpt:
+      "Most B2B outbound targets one stakeholder type per account and waits to see who responds. In complex purchases, that approach leaves the deal permanently dependent on a single contact's internal influence. Here's how to run structured parallel outreach to both the technical user and the economic buyer.",
+    readTime: "7 min read",
+    date: "12 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most outbound SDRs working complex accounts follow a simple pattern: pick the most senior relevant contact, work through the sequence, and hand off to an AE if they respond. The logic is that the person who responds will navigate internal stakeholders on your behalf once they're engaged. In an easy sale with a short cycle, this sometimes works. In a sale where the technical user and the economic buyer are different people — which describes most SaaS and professional services deals above a certain size — this approach creates a structural risk. You are dependent on a single person's willingness and ability to champion you internally, before they've even decided they want to.",
+      },
+      {
+        type: "heading",
+        text: "Why single-threaded outbound creates pipeline fragility",
+      },
+      {
+        type: "paragraph",
+        text: "When you are live with only one contact in an account, everything depends on them. If they lose the authority to approve the spend, if they go on leave, if they change their mind about whether the problem is worth solving, the opportunity stalls completely. There is no alternative path and no secondary relationship to fall back on. The SDR who worked the account has no way to know the opportunity is at risk until the AE's calls start going unanswered.",
+      },
+      {
+        type: "paragraph",
+        text: "The fix is not to work accounts harder through a single contact. It is to establish parallel relationships from the outset — with the person who will use or manage the product and with the person who will approve the spend. These two contacts are often different people with different concerns, different response patterns, and different reasons to engage with an unsolicited approach.",
+      },
+      {
+        type: "heading",
+        text: "The two stakeholder types you need in every complex account",
+      },
+      {
+        type: "paragraph",
+        text: "In B2B SaaS sales, the technical stakeholder is typically the department head or operational manager whose team will use the product: the VP of Revenue Operations for a sales tool, the IT Director for infrastructure software, the Head of Operations for a workflow platform. This person understands the problem in operational terms. They can evaluate a product, run a pilot, articulate internal pain, and sponsor a business case. What they often lack is unilateral approval authority for the spend — particularly once a deal exceeds the operational budget threshold.",
+      },
+      {
+        type: "paragraph",
+        text: "The economic buyer is the person who controls the budget or whose sign-off is required for a purchase of this size. For mid-market SaaS, this is often the CFO, the CEO, or a senior department head with P&L responsibility. This person typically has limited interest in product details. Their concern is ROI, risk, vendor credibility, and whether the spend is worth it relative to competing priorities. Getting to them through the technical stakeholder can work — but it also means a motivated champion is filtering your message, and that filter rarely works in your favour when the champion has their own priorities.",
+      },
+      {
+        type: "heading",
+        text: "Finding both stakeholders at the same target account",
+      },
+      {
+        type: "paragraph",
+        text: "Finding the right two contacts requires being precise about the buying structure for your specific deal type. For SaaS selling into a 150-person company, the economic buyer is often the CEO or COO. For SaaS selling into a 2,000-person enterprise, the economic buyer for an operations tool is probably the CFO or a divisional MD. Knowing your typical deal structure tells you which title to look for before you even open LinkedIn.",
+      },
+      {
+        type: "paragraph",
+        text: "For the technical stakeholder, search for the operational title that owns the problem: Head of Sales Ops, IT Manager, Head of Procurement. For the economic buyer, start with the C-suite or the most senior person with clear budget authority for the department in question. It is not always the CEO — in a 500-person company, a divisional CFO or department director may have more relevance than the group CEO who operates at a higher level of abstraction. The goal is to find the person who will be asked to approve the invoice, not the person with the most impressive title.",
+      },
+      {
+        type: "heading",
+        text: "Writing outreach for each track without contradicting yourself",
+      },
+      {
+        type: "paragraph",
+        text: "The fundamental rule of dual-track outreach is that neither contact should receive a message that would look strange if the other person forwarded it to them. This sets a constraint: your messaging to the technical user and your messaging to the economic buyer should be different in emphasis but consistent in claim. You should not promise the technical user a fast implementation while telling the CFO that implementation requires careful planning. You should not describe the problem to one stakeholder in language that would be unrecognisable to the other.",
+      },
+      {
+        type: "paragraph",
+        text: "For the technical user, lead with operational relevance: the specific problem, the inefficiency it creates, the downstream effects on their team. For the economic buyer, lead with business outcomes and risk reduction. The underlying claim is the same in both cases — your product addresses a specific problem that is costing this business — but the frame is different. The technical user wants to know if it will work. The economic buyer wants to know if it is worth it.",
+      },
+      {
+        type: "callout",
+        text: "The test for dual-track messaging: if the economic buyer forwarded your email to the technical user, would the technical user be surprised by what it said? If yes, the messages are inconsistent and one or both needs to change.",
+      },
+      {
+        type: "heading",
+        text: "Who to contact first and the timing between approaches",
+      },
+      {
+        type: "paragraph",
+        text: "Contact the technical stakeholder first in most cases. They are more likely to engage with cold outreach because the problem you are solving is more immediately visible to them. They are also more likely to be actively evaluating vendors or at least aware that the problem exists. If the technical stakeholder responds positively, you have a base from which to involve the economic buyer — either by asking for an introduction or by running a parallel approach with something natural to reference.",
+      },
+      {
+        type: "paragraph",
+        text: "If the technical stakeholder does not respond after a full sequence, beginning outreach to the economic buyer is a reasonable next step. Keep a gap of at least one full sequence duration — typically two to three weeks — between tracks unless you have a specific reason to compress the timing. Running simultaneous outreach to multiple stakeholders at the same company without any existing contact creates a risk of appearing disorganised, as though you are sending to everyone and hoping someone responds.",
+      },
+      {
+        type: "heading",
+        text: "Managing the risk of outreach collision",
+      },
+      {
+        type: "paragraph",
+        text: "The main concern in dual-track outreach is that two people at the same company receive your messages on the same day and compare notes. If your messages are consistent in claim, this is not a crisis — both people know you reached out, both know roughly what you are selling, and that is not necessarily a bad starting position. The risk becomes a problem only if your messages are inconsistent, if the tone difference is jarring, or if the two people interpret the outreach as a sign of poor targeting discipline.",
+      },
+      {
+        type: "paragraph",
+        text: "The practical mitigation is a gap of several days between messages to contacts at the same account, consistent core messaging across both tracks, and an honest response if either contact raises the dual approach. Saying that you reached out to both contacts because you weren't sure who the right person to start the conversation with is a defensible answer that most buyers will accept — it reads as considered rather than scattergun, provided both messages were personalised to each role.",
+      },
+      {
+        type: "heading",
+        text: "What to do when only one track responds",
+      },
+      {
+        type: "paragraph",
+        text: "If the technical user responds but the economic buyer does not, run the sale through the technical user and invest in enabling them to present internally. Give them clear language for the business case, not just product details. If the economic buyer responds but the technical user does not, be cautious: a purchase driven by an economic buyer who has not had the product validated by the team who will use it is a retention risk and sometimes a close risk too. Find a way to involve the operational stakeholder early — either through the economic buyer's introduction, or through a renewed approach that references the conversation already underway. The goal of dual-track outbound is not to create two simultaneous sales processes. It is to ensure that when one track goes cold, you are not starting from zero.",
+      },
+    ],
+  },
+  {
     slug: "b2b-multi-vendor-evaluation-active-shortlist-strategy",
     category: "Sales Development",
     title: "How to Win a Competitive B2B Vendor Evaluation Once You're on the Shortlist",

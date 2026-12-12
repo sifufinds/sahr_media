@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "b2b-outbound-dual-track-technical-economic-buyer",
   "b2b-multi-vendor-evaluation-active-shortlist-strategy",
   "b2b-cold-outreach-uk-energy-utilities-saas-construction",
   "b2b-cold-outreach-uk-education-sector-universities-saas",
