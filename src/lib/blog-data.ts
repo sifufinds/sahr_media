@@ -27,6 +27,111 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-annual-report-investor-presentation-cold-outreach",
+    category: "Sales Development",
+    title: "Using Annual Reports and Investor Presentations to Write Better B2B Cold Outreach",
+    excerpt:
+      "Annual reports and investor presentations are written by senior leadership to explain the business's current priorities, challenges, and direction. Most SDRs never read them. The ones who do write noticeably sharper first lines.",
+    readTime: "7 min read",
+    date: "12 Dec 2026",
+    color: "#10B981",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most SDR research stops at a LinkedIn profile, the company website, and a quick scan of recent news. This leaves a category of publicly available strategic documents almost entirely unused. For UK companies that file with Companies House, publish results on the London Stock Exchange, or maintain investor relations pages, the annual report or investor presentation often contains more direct information about business priorities than any other source an SDR has access to.",
+      },
+      {
+        type: "heading",
+        text: "What annual reports and investor presentations actually contain",
+      },
+      {
+        type: "paragraph",
+        text: "These documents exist because companies must explain their current position to shareholders, investors, or lenders. That obligation creates something rare in the context of outbound research: an executive team explaining, in their own words, what they are focused on, where they are struggling, and where they intend to invest. For a SaaS SDR targeting a 400-person logistics company, the annual report might show that the CEO explicitly named operational efficiency as the company's core challenge for the coming year. For a construction business SDR targeting a commercial developer, the investor presentation might detail three planned development sites — a direct signal of the kind of growth that creates demand for new contractor and supplier relationships.",
+      },
+      {
+        type: "paragraph",
+        text: "The strategic language these documents use is worth paying close attention to. When an executive team consistently writes about 'process standardisation,' 'reducing manual overhead,' or 'data-driven decision making,' those are the frames through which they interpret new solutions. Using the same language in a cold message signals that you understand how they think about their business — without saying anything as blunt as 'I see you care about efficiency.' Mirroring a prospect's own language is one of the most reliable ways to make a first message feel relevant rather than generic.",
+      },
+      {
+        type: "heading",
+        text: "Where to find these documents",
+      },
+      {
+        type: "list",
+        items: [
+          "Companies House: All UK limited companies above a certain size file annual accounts here. For many larger businesses, full annual reports are attached as documents and are freely downloadable at beta.companieshouse.gov.uk without an account.",
+          "Investor relations pages: Any publicly listed UK company — on the LSE main market or AIM — maintains an investor relations section on its corporate website containing annual reports, half-year results, and investor presentations. These are often the most detailed sources for strategic priorities.",
+          "Capital markets day presentations: Larger companies publish these when updating institutional investors. They tend to contain more forward-looking strategic content than the standard annual report.",
+          "RNS filings: Regulatory news service filings from listed companies are available via the London Stock Exchange website and third-party platforms. They surface announced priorities, deal wins, acquisitions, and leadership changes — all usable as outreach triggers.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "For private companies that don't publish investor presentations, Companies House annual accounts are still worth checking. The accounts won't contain strategic narrative, but they do show revenue trajectory, headcount direction, and in some cases capital expenditure commitments — all of which can support a sharper first line than 'I noticed your company does X.'",
+      },
+      {
+        type: "heading",
+        text: "Extracting outreach angles from what you find",
+      },
+      {
+        type: "paragraph",
+        text: "The goal when reading a strategic document is not to absorb every piece of information but to identify specific points of relevance to your offering. Work through the document looking for three things: a stated priority that your product or service directly addresses; a cited challenge that your offering is designed to solve; or an announced initiative that creates a natural context for your outreach. You need one of the three — a first line built on any one of these is sharper than a first line built on generic assumptions about the company's sector.",
+      },
+      {
+        type: "callout",
+        text: "The practical test for a document-sourced first line: could you write this same message to any company in this sector, or does it only work for this specific company? If the former, the research hasn't been used well enough.",
+      },
+      {
+        type: "heading",
+        text: "Translating a research finding into a cold outreach first line",
+      },
+      {
+        type: "paragraph",
+        text: "The most direct application is using a document finding to write an observation-based opening. If a commercial developer's annual results mention they are expanding into two new regional markets, and you sell a construction project management platform, a first line like 'Saw from your 2025 results that you're moving into the North West and Scotland this year — when that kind of expansion happens, coordinating across sites is usually where project delivery strain shows up first' is specific, accurate, and immediately relevant. The company didn't announce this on LinkedIn. You read the document.",
+      },
+      {
+        type: "paragraph",
+        text: "The first line doesn't need to quote the document directly or reference it by name. The goal is to demonstrate an understanding of the business's specific situation that most cold messages don't reach. Referencing the document explicitly can work — 'I was reading your 2025 annual report and noticed...' — but it isn't necessary. What matters is the specificity of the observation, not the citation. Some SDRs find that referencing the source makes the message feel more credible. Others find it makes the message feel slightly formal. Test both and see what your audience responds to.",
+      },
+      {
+        type: "heading",
+        text: "The right level of specificity — and the wrong level",
+      },
+      {
+        type: "paragraph",
+        text: "Using strategic document research well means landing at a level of detail that signals genuine understanding without making the message feel like a data audit. A first line that accurately reflects the company's stated strategic direction without citing page numbers reads as considered judgment from someone who did their homework. A first line that cites a figure from page 34 of the report will read as either very impressive or mildly unsettling, depending on the reader. Err toward demonstrating understanding over demonstrating thoroughness.",
+      },
+      {
+        type: "paragraph",
+        text: "One thing to avoid: building outreach around financial distress signals you found in the accounts — revenue declines, margin compression, significant writedowns. Even when these represent a genuine opportunity for a cost reduction or efficiency offering, cold messages that reference a company's financial difficulty are perceived as opportunistic rather than helpful. Build from growth signals, strategic initiatives, and stated priorities. These create a context where the buyer can engage positively rather than feeling exposed.",
+      },
+      {
+        type: "heading",
+        text: "When this level of research is worth the time",
+      },
+      {
+        type: "paragraph",
+        text: "Annual report research takes time — typically 20 to 40 minutes per account to find the right document, read the relevant sections, and extract a usable first line. At that rate, it is not a tactic for the full prospect list. It makes sense for the top tier of an account list: named accounts where a meeting would materially move a quarter, accounts where a personalised approach is the difference between a reply and silence, accounts you have failed to reach through multiple standard sequences. For a 500-company prospect list, applying this research approach to the top 30 to 50 accounts and running targeted but lighter sequences for the rest is a reasonable allocation of time.",
+      },
+      {
+        type: "paragraph",
+        text: "For UK businesses, the combination of Companies House filings, LinkedIn for executive names and org structure, and investor relations pages where they exist gives a research depth that is rarely available for targets in other markets. Many US companies of equivalent size publish far less structured public information. That asymmetry is worth using — it creates a genuine opportunity for UK-focused outbound teams to write first lines that most SDRs operating at scale simply cannot match.",
+      },
+      {
+        type: "heading",
+        text: "Building the habit into the account research workflow",
+      },
+      {
+        type: "paragraph",
+        text: "The practical way to embed this into outbound workflow is to include a Companies House or investor relations check as a standard step in account qualification, alongside LinkedIn and website research. This doesn't mean reading every document in full at the qualification stage — a quick scan of the most recent annual report summary and any recent investor presentations takes five to ten minutes and is usually enough to surface whether there is a usable angle. If there is, that account moves to the top tier for deeper research. If the documents are sparse or the company doesn't file publicly, the standard research path applies.",
+      },
+      {
+        type: "paragraph",
+        text: "SDRs who build this habit tend to notice two things over time. First, their first lines become harder to replicate by competitors who are using the same data sources as everyone else. Second, their response rates from senior contacts improve disproportionately — because senior decision-makers, who have read their own annual reports, notice immediately when someone else has too.",
+      },
+    ],
+  },
+  {
     slug: "b2b-outbound-dual-track-technical-economic-buyer",
     category: "Sales Development",
     title: "Running Dual-Track Outbound: Reaching Technical Users and Economic Buyers in the Same Account",
