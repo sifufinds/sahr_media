@@ -27,6 +27,131 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-cold-outreach-interim-fractional-executive-buyer",
+    category: "Sales Development",
+    title: "Cold Outreach to Interim and Fractional Executives: Reaching the Buyer With a Mandate and a Deadline",
+    excerpt:
+      "Interim and fractional executives behave differently from permanent hires. They have a specific mandate, a compressed timeline, and often more willingness to buy quickly. Most SDR teams miss this by treating them exactly like any other senior prospect.",
+    readTime: "8 min read",
+    date: "13 Dec 2026",
+    color: "#8B5CF6",
+    content: [
+      {
+        type: "paragraph",
+        text: "Interim executives occupy a distinct position in the B2B buyer landscape. They arrive with a defined mandate, a compressed timeline, and no inherited loyalty to the incumbent vendor stack. Yet most outbound SDR teams approach them exactly as they would a permanent hire — same messaging, same CTA, same expectations about sales cycle length. That mismatch costs meetings. Understanding what actually drives an interim buyer's decisions — and adjusting your approach accordingly — is one of the more reliable ways to improve response rates from a prospect type that is often both more accessible and more motivated than the average senior executive.",
+      },
+      {
+        type: "heading",
+        text: "What defines an interim or fractional executive",
+      },
+      {
+        type: "paragraph",
+        text: "An interim executive is typically brought in to cover a specific need: a permanent departure, a business transformation programme, a turnaround, or a period of rapid growth that the existing team cannot absorb. They usually operate on contracts of three to twelve months. A fractional executive is a part-time variant — a CMO who works two days a week, a CFO who covers three companies simultaneously — common in earlier-stage businesses that need leadership capability without a full-time hire.",
+      },
+      {
+        type: "paragraph",
+        text: "What they share: both types are mandate-driven. They accepted the engagement to solve a defined problem, and their own professional reputation depends on making visible progress against it. That shapes how they buy, what they buy, and how urgently they move. The assumption embedded in most standard B2B outreach — that a senior executive has a long planning horizon and will evaluate options over several quarters — does not apply here.",
+      },
+      {
+        type: "heading",
+        text: "The interim executive's buying mindset",
+      },
+      {
+        type: "paragraph",
+        text: "Permanent executives often defer purchasing decisions because there is no urgency forcing a resolution. The business is running, the case for change needs to be built over time, and a twelve-month procurement cycle is tolerable. Interim executives are different. The case for change is usually already established — that is why they were brought in. Their appetite for solutions is determined by whether a tool or service directly addresses their mandate. Three aspects of interim buying behaviour that most SDR messaging fails to account for:",
+      },
+      {
+        type: "list",
+        items: [
+          "Speed over completeness. An interim executive will not wait six months for an implementation. If a solution cannot be live and showing results within their engagement window, it will not be bought. This makes quick time-to-value a more important signal than feature depth or long-term roadmap. For SaaS sellers, this is an advantage — but only if you lead with it.",
+          "Low tolerance for internal friction. Because their mandate is specific and their time is limited, interims tend to avoid purchases that require significant cross-departmental stakeholder alignment before anything starts. If your solution needs sign-off from procurement, IT, and finance before the contract can move, an interim buyer will often judge that it cannot be delivered within their window — even if the solution itself is excellent.",
+          "Independence from incumbent relationships. Permanent executives often have years of history with existing vendors — commercial relationships, internal sponsors, inertia built up through renewals. An interim arrives with none of that. They are evaluating what actually works, not what has always been used. For a new or disruptive solution competing against an entrenched incumbent, this is a genuinely meaningful difference.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Finding interim executives in UK companies",
+      },
+      {
+        type: "paragraph",
+        text: "LinkedIn is the primary source. Titles with 'Interim', 'Acting', or 'Fractional' are common conventions — Interim CFO, Acting Head of Operations, Fractional CTO. Beyond direct title search, the signals are behavioural: a senior executive with a start date at a company within the last 90 days who shows a pattern of short tenures across different companies is likely in an interim or fractional capacity even if the title does not say so explicitly. Worth checking against LinkedIn activity — interims often post about their new engagement when they start.",
+      },
+      {
+        type: "paragraph",
+        text: "LinkedIn Sales Navigator filters are effective here. Setting a lead filter for senior titles (Director and above) with a tenure of under six months at their current company surfaces a large proportion of interim hires alongside new permanent appointments. The practical sorting step is to visit the profiles that surface and check whether the pattern fits: short current tenure, varied company history, possible 'Interim' or 'Acting' in the title. This is not a highly scalable automated process — it requires a human judgment call on each profile — but for a tier-one target account list it takes less time than it appears.",
+      },
+      {
+        type: "paragraph",
+        text: "UK Companies House is a secondary source worth using. When you see a director appointment for a company in your ICP that shows a start date within the last few months, that signal is worth checking against LinkedIn. The combination of a recent Companies House appointment and a LinkedIn profile that shows a pattern consistent with interim work is a strong enough signal to treat the account as a priority for outreach.",
+      },
+      {
+        type: "heading",
+        text: "How to frame cold outreach to an interim buyer",
+      },
+      {
+        type: "paragraph",
+        text: "The opening line should reflect their context, not yours. An interim FD who joined a mid-market manufacturer eight weeks ago is not thinking about vendor relationships in the abstract — they are thinking about what the board asked them to fix. If your product addresses a typical interim FD mandate (tightening financial controls, improving cash visibility, reducing reporting overhead), the most relevant first line you can write is one that shows you understand what their current 90 days probably looks like.",
+      },
+      {
+        type: "callout",
+        text: "This does not require extensive research beyond the fact that they are interim. Referencing that you saw they recently joined a company in an interim capacity — and naming a pressure that is common for that mandate — is usually sufficient to make the message feel relevant. The specificity of the context matters more than granular research into the individual company.",
+      },
+      {
+        type: "list",
+        heading: "Three principles for interim executive messaging:",
+        items: [
+          "Headline the speed. Reference how quickly your solution can be live and showing results. If implementation typically takes a week, say so. If clients in similar roles usually see measurable impact within 30 days, lead with it. This signals that you understand they are not buying for the long term.",
+          "Match the mandate. If you can infer from LinkedIn, Companies House announcements, or sector knowledge what problem the company likely brought this executive in to solve, build your first line around that. An interim Operations Director at a business that recently acquired a competitor is almost certainly managing integration complexity. An interim HR Director at a company that announced a restructure is managing workforce transition. These are publicly visible signals that can sharpen your outreach without any proprietary data.",
+          "Use a low-commitment ask. 'Would it be worth fifteen minutes to see how we have approached this in similar briefs?' is a better CTA for an interim executive than 'Can we find time for a full demo?' They are time-constrained and highly selective about what they engage with. A short, specific first conversation is more accessible than the opening of a formal evaluation process.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "What to avoid",
+      },
+      {
+        type: "paragraph",
+        text: "Do not pitch long-term partnership value to an interim executive. For a permanent CFO, 'a strategic partner for the next phase of your finance transformation' might be a compelling frame. For an interim CFO who will have finished their engagement before that phase concludes, it is irrelevant at best and tone-deaf at worst. Every reference to multi-year outcomes or long-term relationships signals that you have not registered who you are talking to.",
+      },
+      {
+        type: "paragraph",
+        text: "Avoid leading with company history or heritage. Permanent buyers sometimes find reassurance in the fact that your company has been trading for fifteen years. Interim buyers are indifferent — they want to know whether this solves the specific problem they were hired to fix, and they want to know it quickly. The heritage section of your message is occupying space that the mandate framing should use instead.",
+      },
+      {
+        type: "paragraph",
+        text: "Do not assume they are a less important buyer because their role is temporary. Interim executives frequently have full authority within their remit. The mandate they carry often comes with direct board sponsorship, which means their buying decisions can move faster than those of permanent executives navigating normal approval processes. Treating them as a less significant prospect because they are not on a permanent contract is a common and costly mistake.",
+      },
+      {
+        type: "heading",
+        text: "Timing the approach",
+      },
+      {
+        type: "paragraph",
+        text: "The best window to reach an interim executive is usually within the first six to ten weeks of their engagement. This is when they are actively assessing the current state, identifying gaps, and building the plan for their mandate. Decisions made in this window tend to stick — they become part of the interim's programme of work rather than an addition to it. A solution that makes it into the plan in week three has a fundamentally different status from one that is introduced in week twenty.",
+      },
+      {
+        type: "paragraph",
+        text: "After that window narrows, the same executive may still be a valid prospect, but they are increasingly locked into the approach they have already committed to. If their engagement is in its final few months, purchasing decisions become progressively harder to close before their contract ends, and their successor's buying preferences are unknown. For target accounts in your ICP, monitoring for recent senior appointments and reaching out promptly when an interim or new executive appears is a more reliable approach than waiting for the account to fit a standard trigger.",
+      },
+      {
+        type: "heading",
+        text: "Fractional executives in earlier-stage businesses",
+      },
+      {
+        type: "paragraph",
+        text: "Fractional executives behave somewhat differently from interims because they typically work with earlier-stage or smaller businesses where they are often both the decision-maker and the person who will use the solution day-to-day. A fractional CMO at a 40-person SaaS company is evaluating tools, running their own outreach channels, and reporting directly to the founder — there is no committee and no procurement process to navigate.",
+      },
+      {
+        type: "paragraph",
+        text: "For SaaS tools especially, fractional executives are often faster-moving buyers than their enterprise counterparts. They have fewer approval layers, clearer personal accountability for results, and in most cases a founder who trusts their judgment entirely. The outreach approach shifts slightly: rather than mandate-driven framing, the most effective approach is role-driven and practical. What is the specific thing this fractional CMO, CFO, or CTO needs to solve right now, and can you name it in the first line? The same underlying principle applies — lead with their context, not your product — but the context here is their functional role and the stage of the business rather than a specific transformation mandate.",
+      },
+      {
+        type: "paragraph",
+        text: "Interim and fractional executives are not a small or niche category. The UK mid-market uses them extensively, and the growth of fractional executive models in earlier-stage businesses has expanded the addressable pool significantly. For outbound teams targeting these buyers, the adjustment needed is primarily attitudinal: stop treating them as slightly less stable permanent hires and start treating them as a distinct buyer type with specific priorities, different time horizons, and often cleaner decision-making authority than their permanent counterparts. For the SDR who learns to identify and reach this group effectively, it is one of the more reliable sources of faster-moving pipeline in a market where most conversations move slowly.",
+      },
+    ],
+  },
+  {
     slug: "b2b-annual-report-investor-presentation-cold-outreach",
     category: "Sales Development",
     title: "Using Annual Reports and Investor Presentations to Write Better B2B Cold Outreach",
