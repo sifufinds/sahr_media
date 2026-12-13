@@ -27,6 +27,108 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-sdr-email-open-rates-broken-metric",
+    category: "Sales Development",
+    title: "Why Email Open Rates Are No Longer a Reliable Signal in B2B Outreach",
+    excerpt:
+      "Open rates appear prominently in every sequencing tool and feature in most SDR performance reviews. The problem: the underlying data has been systematically distorted by infrastructure changes that most outbound teams have not accounted for.",
+    readTime: "7 min read",
+    date: "13 Dec 2026",
+    color: "#6366F1",
+    content: [
+      {
+        type: "paragraph",
+        text: "Every sequencing tool puts open rate somewhere prominent. It is in the dashboard summary, the per-sequence breakdown, the email step analytics. SDR managers use it to judge subject line performance, evaluate send timing, and assess whether a sequence is healthy or dying. The underlying assumption is that an email marked as opened was read by a person. That assumption has not been reliable for some time, and in B2B outreach specifically, the gap between reported open rates and actual human attention is now wide enough that optimising for this metric produces misleading conclusions.",
+      },
+      {
+        type: "heading",
+        text: "What changed: the infrastructure shift that broke open tracking",
+      },
+      {
+        type: "paragraph",
+        text: "Email open tracking works by embedding a tiny invisible image in the email body. When the email is loaded, the image is fetched from the sender's server, and that fetch is recorded as an open. This mechanism worked tolerably well for most of its history, but two developments have fundamentally undermined its accuracy in B2B contexts. The first was Apple Mail Privacy Protection, introduced in iOS 15 and macOS Monterey in 2021. This feature pre-fetches email content — including tracking images — before the user reads the message, and routes that pre-fetch through Apple's proxy servers. The result is that every email delivered to an Apple Mail user registers as opened, regardless of whether the recipient ever looked at it.",
+      },
+      {
+        type: "paragraph",
+        text: "The second, and arguably more significant for B2B outreach, is enterprise email security infrastructure. Tools like Proofpoint, Mimecast, and Microsoft Defender for Office 365 scan incoming emails for threats. Part of this scanning process involves pre-fetching links and, depending on configuration, loading image content to check for malicious code. This scanning happens automatically, server-side, before the email reaches the recipient. When your sending platform sees a tracking pixel load from an IP address belonging to Proofpoint or Microsoft, it records an open — even if the actual recipient never touched the message.",
+      },
+      {
+        type: "heading",
+        text: "Why this problem is worse in B2B than in consumer email",
+      },
+      {
+        type: "paragraph",
+        text: "Consumer email users tend to have personal devices with personal email clients. Enterprise security gateway layers are less prevalent in that context. The open tracking distortion exists in consumer email too — Apple Mail is used across both contexts — but enterprise B2B outreach is uniquely affected because the prospects you are reaching are, by definition, people at mid-market and enterprise companies with IT security infrastructure. A CFO at a 500-person company is almost certainly receiving email through a corporate gateway with active threat scanning. A head of IT procurement is especially likely to have aggressive email security configured. The more enterprise the account, the less your open data reflects reality.",
+      },
+      {
+        type: "callout",
+        text: "A reported open rate of 65% from a sequence targeting enterprise IT buyers is almost certainly not telling you that two thirds of your prospects read your email. It is telling you that two thirds of the emails reached an infrastructure layer that pre-fetched your tracking pixel. The human attention rate may be a fraction of that figure.",
+      },
+      {
+        type: "heading",
+        text: "What open rates were originally meant to measure",
+      },
+      {
+        type: "paragraph",
+        text: "Open rates were used as a proxy for three things: subject line performance, optimal send timing, and list health. Each remains a valid thing to measure. The problem is that open rates can no longer reliably measure any of them. A subject line test that uses open rate as its outcome variable is now comparing noise against noise. A timing test that judges Tuesday morning against Thursday afternoon by opens is measuring when corporate security scanners run, not when executives actually read email. A list health check that uses opens to identify active addresses is picking up automated fetches rather than live engagement.",
+      },
+      {
+        type: "paragraph",
+        text: "Understanding what open rates were meant to do makes it easier to identify what to replace them with. The underlying questions — does this subject line work, is this send time better than that one, is this list stale — are still worth answering. The instrument that was measuring them is broken. The goal is to find metrics that answer the same questions more accurately.",
+      },
+      {
+        type: "heading",
+        text: "The metrics that give you reliable signal instead",
+      },
+      {
+        type: "paragraph",
+        text: "Reply rate is the foundational metric to build a B2B outbound programme around. A reply requires a human to have read the message and chosen to respond. It cannot be generated by a security scanner or a privacy proxy. It is a clean signal of genuine engagement. For cold outreach, reply rate should be tracked at the sequence level — total replies divided by emails sent — and at the step level, which touch in the sequence is generating the response. The sequence-level figure tells you whether the cadence as a whole is working. The step-level figure tells you where in the sequence engagement is concentrated, and where the sequence stops earning responses.",
+      },
+      {
+        type: "list",
+        heading: "Metrics to prioritise over open rate in B2B outbound:",
+        items: [
+          "Total reply rate: all replies divided by emails sent — includes out-of-office responses and unsubscribe requests, so useful for sequence health but should not be read in isolation",
+          "Positive reply rate: replies that show genuine interest or request more information, divided by emails sent — the most direct measure of messaging effectiveness for cold email",
+          "Meeting conversion rate from sequence: meetings booked divided by prospects enrolled in a sequence — the most downstream email metric and the most useful for evaluating a full cadence end-to-end",
+          "Reply rate by sequence step: breaks down where in a cadence replies are being generated — a programme where the majority of replies come from step one suggests later steps need revision or the sequence is too long",
+          "Connected call conversation rate: for phone steps in a multichannel sequence, calls where a substantive conversation occurred — a cleaner signal than dials completed",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Subject line testing without open rates",
+      },
+      {
+        type: "paragraph",
+        text: "Subject line testing is where the loss of reliable open data has the most practical impact. The conventional approach was to run two versions of a subject line, compare open rates, and declare a winner. That approach now produces results that are substantially noise. The alternative is to use reply rate as the downstream outcome variable for subject line tests. This is more accurate but requires more data: open rates accumulate quickly because automated fetches happen within minutes of delivery, while reply rates are human-generated and accumulate more slowly. A properly powered subject line test using reply rate as the outcome needs more sends per variant and more time to reach a confident conclusion.",
+      },
+      {
+        type: "paragraph",
+        text: "For teams sending at lower volumes — which is most SDR programmes targeting a defined ICP — the practical limit is judgment rather than statistical testing. Apply the principles that make subject lines work in personal communication: brevity, apparent personal origin, specificity to the recipient or their context. A subject line that reads as though a real person wrote it for this specific recipient consistently outperforms one that reads as a broadcast. That principle does not require a controlled test to apply, and it is not affected by whatever the open rate dashboard reports.",
+      },
+      {
+        type: "heading",
+        text: "Practical changes to make to your reporting",
+      },
+      {
+        type: "list",
+        heading: "What to change in how your team reviews outbound performance:",
+        items: [
+          "Remove open rate as a headline metric in weekly and monthly performance reviews — replace it with positive reply rate and meetings booked per 100 prospects enrolled",
+          "If your platform shows a sequence health score based on open rates, treat it as directional at best and do not use it to make decisions about pausing or modifying sequences",
+          "When reviewing individual SDR performance, focus on reply-to-send ratio and meeting conversion rate rather than open rates — high opens combined with low replies signals a messaging problem that open rates are obscuring rather than revealing",
+          "For subject line evaluation, review qualitatively against the principles of effective cold outreach, or use reply rate if volume supports a meaningful test — do not interpret open rate differences between subject line variants as performance signals",
+          "When reporting outbound performance to leadership, build the narrative around pipeline metrics — meetings booked, meeting-to-opportunity conversion, pipeline value created — with reply rate as the supporting engagement signal",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The underlying outbound activity has not changed. Cold email is still the same practice it was before tracking infrastructure became unreliable. What has changed is the measurement layer. Teams that have not updated their measurement approach are making sequencing decisions, subject line decisions, and hiring decisions based on data that reflects the behaviour of mail servers and privacy proxies more than it reflects the behaviour of their prospects. Replacing open rate with reply rate as the primary email engagement signal is a small operational change that removes a significant source of misdirection from the programme.",
+      },
+    ],
+  },
+  {
     slug: "b2b-cold-email-formatting-plain-text-outreach",
     category: "Sales Development",
     title: "Cold Email Formatting: Why Plain Text Outperforms HTML in B2B Outreach",
