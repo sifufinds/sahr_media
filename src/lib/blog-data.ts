@@ -27,6 +27,115 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-new-leadership-hire-outbound-trigger",
+    category: "Sales Development",
+    title: "New Leadership Hires as a B2B Outbound Trigger: Reaching Buyers in Their First 90 Days",
+    excerpt:
+      "When a target account brings in a new VP or C-suite leader from outside, it creates a defined window where old vendor relationships are being reviewed and new initiatives are easier to sell. Most SDR teams miss this signal entirely.",
+    readTime: "7 min read",
+    date: "14 Dec 2026",
+    color: "#10B981",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most B2B outbound triggers are either too weak to act on reliably — a prospect visited your pricing page, someone in procurement is now a second-degree connection — or they surface too late, after a buying process has already started without you. New external leadership hires sit at the other end of the signal quality spectrum. When a target account appoints a new VP of Operations, a new CFO, or a new Chief Revenue Officer from outside the organisation, the conditions for a first conversation are better than at almost any other point in that account's lifecycle. The challenge is that most SDR teams either miss the signal, notice it too late, or approach it with the wrong message.",
+      },
+      {
+        type: "heading",
+        text: "Why external leadership hires create buying windows",
+      },
+      {
+        type: "paragraph",
+        text: "A newly appointed leader at VP or C-suite level arrives with consistent pressures: understand what they have inherited, and demonstrate to their own leadership that they were the right hire. These two pressures combine to create a natural review cycle. Existing vendor contracts get assessed with fresh eyes rather than institutional inertia. Technology that has been in place for years is evaluated on its merits rather than on the switching cost that kept it in place. Teams that tolerated underperforming tools because change is uncomfortable are suddenly being asked by a new manager whether the current setup is actually the best option. This review cycle happens at virtually every company when leadership turns over, and it typically closes within three to four months as the new leader settles into their position and their preferences become the new institutional default.",
+      },
+      {
+        type: "paragraph",
+        text: "The other structural factor is loyalty — or the absence of it. A long-serving VP may have personally championed the incumbent vendor, staked their credibility on a previous purchase decision, or simply built a working relationship over years that makes them reluctant to switch. The incoming hire has none of that history. They have no sunk cost in the relationship, no political exposure from moving away from it, and often a positive motivation to put their own stamp on the technology and vendor choices in their domain.",
+      },
+      {
+        type: "heading",
+        text: "How to track new leadership hires at target accounts",
+      },
+      {
+        type: "paragraph",
+        text: "LinkedIn is the most reliable source for this signal at scale. When someone adds a new role to their profile, it surfaces in the feeds of their connections. The limitation is that most SDR teams follow individuals rather than accounts, which means they only see this event when someone they already know makes a move. The more systematic approach is account-centric tracking: LinkedIn Sales Navigator allows saved account alerts that surface new hires at Director level and above. Configuring these alerts on your defined target account list means the signal comes to you rather than requiring a manual search.",
+      },
+      {
+        type: "list",
+        heading: "Sources for tracking new leadership appointments at target accounts:",
+        items: [
+          "LinkedIn Sales Navigator account alerts: saved account alerts filtered for new hires at Director level and above — the most reliable source for most B2B SDR teams targeting UK mid-market and enterprise",
+          "Company press releases and newsrooms: organisations frequently announce C-suite appointments through PR before LinkedIn profiles are updated — newsroom RSS feeds or media monitoring tools can surface these earlier",
+          "Job boards: when a company is advertising for a VP or director-level role, the eventual hire will appear on LinkedIn roughly 60 to 90 days after the job closes — tracking open senior roles at target accounts gives advance notice of an incoming signal",
+          "Companies House filings: for director-level appointments at UK-registered companies, Companies House records the appointment date — a free, official source that is underused by most outbound teams",
+          "Industry trade press: construction, SaaS, and professional services publications regularly cover significant leadership appointments, often with more context than a LinkedIn announcement",
+        ],
+      },
+      {
+        type: "heading",
+        text: "When to reach out within the 90-day window",
+      },
+      {
+        type: "paragraph",
+        text: "The first 90 days is the window, but the optimal timing within it depends on who you are reaching and what you sell. In the first two to three weeks, a new leader is typically in listening mode: absorbing information, meeting internal stakeholders, and not yet in a position to initiate significant changes. Outreach in week one risks landing when they are overwhelmed and not yet empowered to act. The practical sweet spot is weeks four through ten — past the initial induction period, before they have locked in their first annual plan and before institutional preferences have formed around their position.",
+      },
+      {
+        type: "callout",
+        text: "Outreach in the first three weeks after a hire announcement is often too early. The new leader is still forming views and has not assessed what they have inherited. Weeks four to ten — once they are past orientation but before their first planning cycle closes — is when a first message is most likely to get a considered response.",
+      },
+      {
+        type: "paragraph",
+        text: "The other consideration is where the new hire sits in the buying committee for your product. A new VP of Sales is a direct economic buyer for revenue intelligence, sequencing, or CRM tools. The same person is a potential champion but not the buyer for HR software. Understanding this determines whether to reach the new hire directly or to use their appointment as context for outreach to other stakeholders in the same organisation — their direct reports, their peers, the CFO who now has a new VP coming to them with requests.",
+      },
+      {
+        type: "heading",
+        text: "Messaging for new leadership outreach: what works and what misfires",
+      },
+      {
+        type: "paragraph",
+        text: "The most common mistake in this trigger sequence is assuming that because someone is new, they must be dissatisfied with everything their predecessor chose. Many incoming leaders inherit functional setups and are not looking to disrupt working systems. The stronger framing is to treat the hire as your reason for timing the outreach, not as your premise for the message. The goal is a first conversation about what they are trying to accomplish in the role — not a pitch that starts from the assumption that they are unhappy.",
+      },
+      {
+        type: "list",
+        heading: "Messaging principles for new leadership trigger sequences:",
+        items: [
+          "Use the new role as your reason for timing, not as an assumption about their situation: 'I reached out specifically because you've recently joined' is honest framing that most recipients accept — 'you're probably reviewing everything your predecessor set up' reads as presumptuous",
+          "Anchor to what people in their role and industry typically try to accomplish rather than making claims about their specific company: this avoids the risk of being demonstrably wrong about assumptions you cannot verify from the outside",
+          "Do not lead with dissatisfaction: frame around outcomes and what good looks like in the role, not around problems you are assuming they have inherited",
+          "Keep the initial ask proportionate: a brief conversation rather than a demo or formal evaluation — a leader who does not yet know their own priorities is unlikely to commit to an evaluation process in their first month",
+          "Plain text, one-to-one format: a cold message to a new VP should read like a message from one professional to another, not a campaign email with branded templates and an unsubscribe footer",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Applying this trigger in construction sector outbound",
+      },
+      {
+        type: "paragraph",
+        text: "In the construction sector, the most actionable version of this signal is appointments in commercial and operational leadership — a new Commercial Director, Operations Director, or Head of Estimating at a main contractor, developer, or specialist subcontractor. These appointments often coincide with a business entering a growth phase, winning a significant new contract, or receiving a mandate to modernise processes after a period of underinvestment. Construction businesses also tend to maintain longer vendor relationships than SaaS-native companies, partly because of integration complexity and partly because of procurement culture. That makes the new leadership trigger especially powerful: it is often the primary mechanism through which organisations that have used legacy systems for years become genuinely open to change.",
+      },
+      {
+        type: "heading",
+        text: "Building this trigger into your outbound workflow",
+      },
+      {
+        type: "list",
+        heading: "Practical steps to systematise new leadership hire tracking:",
+        items: [
+          "Configure saved account alerts in Sales Navigator for all tier-one target accounts, filtered for Director level and above — review these weekly rather than waiting for the signal to surface organically",
+          "Build a dedicated sequence template for new leadership contacts rather than enrolling them in the standard first-touch cadence — the context is specific and the message should reflect it",
+          "Record the hire date as a custom field in your CRM so you can filter for accounts where a new leader arrived in the past 90 days — this prevents the trigger from expiring unnoticed when no one followed it up",
+          "When a new leader joins an account that already has an active open opportunity, brief the AE immediately — the internal dynamics of that deal may have shifted significantly, and treating it as unchanged is a common miss",
+          "After 90 days from the appointment, retire the trigger and move the contact into the standard nurture workflow — the structural advantage of the new hire window diminishes past that point",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "New leadership hires are one of the more reliable buying signal types in B2B outbound not because they guarantee a sale but because they reliably increase the probability of a productive first conversation. The conditions — a mandate to review what has been inherited, absence of loyalty to the incumbent, and pressure to demonstrate impact — do not last indefinitely. They compress into a window of roughly three months, and the SDR teams that build a systematic process to identify and act on this signal within that window consistently find it to be one of their better-performing sequence triggers. The signal is public, the data is largely free, and the outreach mechanics are the same as any other cold contact. The only difference is timing.",
+      },
+    ],
+  },
+  {
     slug: "b2b-sdr-email-open-rates-broken-metric",
     category: "Sales Development",
     title: "Why Email Open Rates Are No Longer a Reliable Signal in B2B Outreach",
