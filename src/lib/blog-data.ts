@@ -27,6 +27,111 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-outbound-incumbent-vendor-exit-forced-vendor-change",
+    category: "Sales Development",
+    title: "When Your Prospect's Vendor Leaves the Market: Prospecting Into Forced Vendor Changes",
+    excerpt:
+      "When a competitor shuts down, gets acquired, or discontinues a product, the accounts they served face a mandatory buying event — often with a hard timeline. Most SDR teams miss this signal entirely because they're watching for buying intent in their own account list, not events happening to competitors' customers.",
+    readTime: "8 min read",
+    date: "14 Dec 2026",
+    color: "#8B5CF6",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most outbound prospecting is built around identifying buyers who might eventually be ready to consider a change. The mental model is persuasion: convincing a prospect who is not actively looking that your solution is worth their attention. Forced vendor changes operate on completely different logic. When a prospect's current vendor shuts down, is acquired and has their product discontinued, or announces end-of-life for a product the prospect relies on, the buyer is not being persuaded to consider a change — they are facing a mandatory one. The question is not whether they will switch, but to whom and by when. For outbound teams with a credible solution in that category, this is one of the highest-quality buying triggers available. The challenge is finding the signal fast enough to act on it.",
+      },
+      {
+        type: "heading",
+        text: "What counts as a forced vendor change",
+      },
+      {
+        type: "paragraph",
+        text: "Not all competitor disruption creates the same urgency. The events that generate genuine forced change share a common characteristic: they create a hard deadline the buyer cannot ignore, usually tied to contract expiry, data export windows, or the operational risk of running on discontinued software. The clearest examples are a vendor entering administration or ceasing operations entirely; a product acquisition where the acquirer has announced discontinuation of the acquired product; and an announced end-of-life date with a time-limited migration window.",
+      },
+      {
+        type: "list",
+        items: [
+          "Vendor insolvency or ceasing operations: the highest-urgency scenario — existing customers often have weeks or months to find an alternative, and the buying timeline is compressed regardless of internal procurement preferences or approval cycles",
+          "Acquisition followed by product discontinuation: common in SaaS where a larger platform acquires a point solution and merges or replaces it; the acquiring company's existing customers are already sorted, but the acquired product's customer base now has a live event and no equivalent path forward",
+          "End-of-life announcements: vendors increasingly announce sunset dates one to two years in advance, which creates a slower-moving but entirely predictable window; accounts will typically start evaluation processes well ahead of the deadline to allow for implementation and migration",
+          "Material pricing or contract changes at renewal: a substantial price increase or a change in terms that breaks the commercial arrangement can function as a quasi-forced change — not an emergency, but a genuine trigger that opens the door to competitive alternatives in a way that passive dissatisfaction does not",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Why the window is narrower than it looks",
+      },
+      {
+        type: "paragraph",
+        text: "The buying timeline in a forced vendor change is not as long as it may appear from the outside. When a vendor ceases operations, accounts are simultaneously managing data export, internal communications, and an RFP or evaluation process. The procurement window can run to six months but the first thirty to sixty days are when most vendors get shortlisted — the buyer is in acute mode, moving fast, and willing to take meetings they would not otherwise take. For end-of-life announcements, the timeline is longer but accounts will often shortlist early to give themselves implementation runway. Outreach that arrives three months before an announced end date frequently finds the decision already made.",
+      },
+      {
+        type: "paragraph",
+        text: "The other timing constraint is internal political cover. A forced change provides the economic buyer with a defensible reason to move quickly that bypasses the usual budget cycle, procurement committee, and change-management objections. This window of reduced internal friction closes as the urgency of the trigger fades. An account reached in the first month after an announcement is in a different buying posture than the same account reached four months later, when they have either already committed to a vendor or resigned themselves to running on the discontinued product longer than planned.",
+      },
+      {
+        type: "heading",
+        text: "Finding the affected accounts",
+      },
+      {
+        type: "paragraph",
+        text: "The first operational challenge is identifying which specific accounts were customers of the vendor that exited. This is not always straightforward, particularly for a competitor that did not publish a customer list. Several sources work in combination: the vendor's own public communications; review platforms where affected users post reactions; LinkedIn activity from the competitor's customers and former staff; and your own existing pipeline, where the competitor may have come up in discovery calls or competitive responses.",
+      },
+      {
+        type: "list",
+        items: [
+          "Monitor competitor news proactively: set Google alerts for competitor company names, sign up for industry newsletters that cover the relevant sector, and follow the competitor's LinkedIn page — announcements often appear there before formal press coverage",
+          "Check public review platforms: following a discontinuation announcement, users of the affected product often post on G2, Capterra, and relevant Reddit or Slack communities, naming their company or sector; this can surface a list of affected accounts faster than any data vendor",
+          "Cross-reference your own pipeline: any prospect that mentioned the exiting vendor in a discovery call, qualification conversation, or competitive response is a priority target — you already have a relationship and a named reference point",
+          "Look at the vendor's published case studies and customer page: many SaaS vendors publish customer logos and case studies; if the exiting vendor had a public case study library, that is a direct list of target accounts",
+          "Identify the competitor's integration partners and resellers: companies that actively sold or implemented the competitor's product often have detailed knowledge of the affected customer base and may be open to referral conversations, particularly if they are themselves evaluating their next partnership",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Messaging that works — and what to avoid",
+      },
+      {
+        type: "paragraph",
+        text: "The instinct in many SDR teams is to position outbound into forced vendor change as a displacement campaign — essentially the same approach as competitive displacement, with the competitor's exit as the proof point. This rarely works as well as the opportunity warrants. Messaging that leads with 'I heard that [vendor] is shutting down and wanted to reach out' reads as opportunistic; the prospect has probably received several similar messages in the same week. More effective messaging frames the outreach around the operational problem the prospect is now facing, without emphasising the competitor's failure.",
+      },
+      {
+        type: "paragraph",
+        text: "The specificity of migration experience matters more in this context than in a typical first outreach. A prospect facing a forced change is not evaluating vendors abstractly — they have a live project with a real deadline and are acutely aware of the operational risks of choosing a vendor who cannot deliver a clean migration. Any signal that your team has experience with this category, or with replacing the specific product in question, should be in the first message. If you have migrated accounts from the same platform, name it explicitly. If you have not, focus on the operational credibility your team brings to implementations under time pressure rather than making a claim you cannot immediately back up.",
+      },
+      {
+        type: "callout",
+        text: "The error most outbound teams make in a forced vendor change scenario is waiting for a complete list before starting outreach. By the time you have identified every affected account, confirmed contact data, and built a tailored sequence, the window for the fastest-moving accounts may have closed. Run outreach in parallel with list-building: start with the accounts you can identify quickly and with high confidence, and expand the list as more accounts surface. Speed to the first conversation matters more here than it does in a standard pipeline cycle.",
+      },
+      {
+        type: "heading",
+        text: "Qualification still applies",
+      },
+      {
+        type: "paragraph",
+        text: "The urgency of a forced vendor change can create pressure to pursue every affected account regardless of fit. This generates the same waste as low-quality outbound in any other context — meetings that consume AE time and produce no qualified pipeline. The ICP filter still applies. An account that was using the exiting vendor but operates outside your target segment, below your minimum viable deal size, or in a geography you do not currently serve is not a good opportunity simply because they have an open buying window. Screen for ICP before prioritising outreach effort, even when speed matters. The goal is to reach the right accounts quickly, not to reach all accounts at any quality.",
+      },
+      {
+        type: "heading",
+        text: "Structuring the campaign",
+      },
+      {
+        type: "list",
+        items: [
+          "Build the target account list quickly using the sources above, then apply your standard ICP filter before building contact records — a focused list of thirty high-fit accounts will generate better pipeline than three hundred accounts reached with generic copy",
+          "Contact the economic buyer and the operational user simultaneously where possible: in a forced vendor change, the operational user is often more urgent and more accessible than the economic buyer, and a strong operational case frequently drives the commercial conversation upward",
+          "Use a shorter sequence than your standard cadence: in a forced vendor change, a six-to-eight-touch sequence over six weeks is likely too slow; a three-to-four-touch sequence with higher urgency over two to three weeks is more appropriate — the buyer is moving faster than a normal outbound timeline allows for",
+          "If you can arrange a reference call or a live migration demonstration quickly, offer it in the first or second message: nothing removes switching risk faster than a buyer speaking directly with someone who has already completed the same migration",
+          "Track the wind-down timeline and build your follow-up calendar around it: accounts enter active evaluation at predictable points relative to the announced date, and revisiting non-responsive accounts at the ninety-day and sixty-day marks before the wind-down date often generates replies from accounts that ignored initial outreach",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Forced vendor changes are not a constant feature of most markets — they tend to cluster when a category consolidates, a new platform absorbs a cohort of point solutions, or a vendor loses viability after a funding round fails to close. When they occur, they represent some of the most motivated buyers an SDR team will encounter: accounts that have already decided to switch, are moving on a defined timeline, and are actively taking meetings. The SDR teams that capture this pipeline are those with monitoring in place before the event, the ability to move from signal to outreach within days rather than weeks, and messaging framed around the buyer's operational urgency rather than the competitor's exit.",
+      },
+    ],
+  },
+  {
     slug: "b2b-outbound-capacity-planning-sdr-headcount",
     category: "Sales Development",
     title: "Outbound Capacity Planning: How to Work Backwards From a Revenue Target to SDR Headcount",
