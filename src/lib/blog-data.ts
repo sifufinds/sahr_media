@@ -27,6 +27,110 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-outbound-capacity-planning-sdr-headcount",
+    category: "Sales Development",
+    title: "Outbound Capacity Planning: How to Work Backwards From a Revenue Target to SDR Headcount",
+    excerpt:
+      "Most SDR headcount decisions are made by feel rather than funnel math. The result is either an under-resourced team that cannot generate sufficient pipeline, or a team large enough to burn budget before the conversion benchmarks exist to justify it. A simple capacity model fixes both.",
+    readTime: "7 min read",
+    date: "14 Dec 2026",
+    color: "#DC2626",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most decisions about SDR headcount come down to what a business can afford rather than what the pipeline target actually requires. A sales leader proposes two SDRs because they can get budget approved for two. A founder hires their first SDR because they have read that SDR teams are what B2B companies do at a certain revenue stage. The number is rarely derived from first principles. The consequence is a persistent mismatch between the outbound programme's capacity and the revenue target it is supposed to contribute to — a mismatch that only becomes visible once the quarter closes short.",
+      },
+      {
+        type: "heading",
+        text: "Start at the revenue target, not the headcount",
+      },
+      {
+        type: "paragraph",
+        text: "The logic runs in one direction: from a revenue target, you can derive the pipeline you need; from pipeline needed, you can derive the meetings required; from meetings required, you can derive the outbound activity required; and from activity required, you can determine how many SDRs it takes to generate that activity at a sustainable pace. Working in the opposite direction — hiring a number of SDRs and hoping they produce enough pipeline to hit a target — leaves the relationship between headcount and revenue entirely implicit. The model does not need to be precise to be useful. Even rough conversion benchmarks applied consistently will reveal whether the headcount decision makes mathematical sense before you have committed to it.",
+      },
+      {
+        type: "heading",
+        text: "The five conversion rates that connect SDR activity to revenue",
+      },
+      {
+        type: "paragraph",
+        text: "The model rests on five rates, each of which converts one stage of the funnel into the next. Getting reasonable estimates for all five is the most important and most commonly underinvested step.",
+      },
+      {
+        type: "list",
+        items: [
+          "Outbound-to-booked-meeting rate: how many outbound prospects, reached across the full sequence, convert to a first booked meeting — this combines email, phone, and LinkedIn activity into a single first-stage rate; for UK B2B SaaS and construction outreach, this varies considerably depending on list quality, offer clarity, and message quality, but tracking it at sequence level gives you a defensible per-sequence average",
+          "Booked-meeting-to-qualified-opportunity (SQL) rate: of meetings held, how many meet your SQL definition and get accepted by the AE team; this rate is a direct measure of outbound lead quality and the most common source of friction between SDR and AE teams when it deteriorates",
+          "SQL-to-proposal rate: of qualified opportunities that enter the pipeline, how many progress to a formal proposal, presentation, or commercial discussion; this stage varies significantly by deal type, product complexity, and buying committee size",
+          "Proposal-to-closed-won rate: the proportion of proposals that convert to closed revenue; this is the stage most visible to leadership and the least directly influenced by outbound activity",
+          "Average contract value: the mean first-year revenue from a closed deal generated through outbound; in practice this may differ from the overall company average if outbound skews toward particular segments or deal sizes",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Each of these rates compounds. If your outbound-to-meeting rate is 2% and your meeting-to-SQL rate is 60%, then for every 100 prospects reached, you generate 1.2 qualified opportunities. If your SQL-to-won rate is 25% and your ACV is £15,000, those 100 prospects generate £4,500 of expected revenue. The model converts an activity target into an expected revenue contribution — and in the other direction, converts a revenue target into an activity requirement.",
+      },
+      {
+        type: "heading",
+        text: "Estimating individual SDR capacity",
+      },
+      {
+        type: "paragraph",
+        text: "SDR capacity is easier to estimate than it appears. A representative working a standard five-day week, managing an active outbound cadence across email, phone, and LinkedIn, can typically sustain a load of 150 to 250 active prospects in their sequence at any point without sequence quality degrading. The rate at which new prospects are added each week determines throughput. The constraint is usually time for personalisation and phone work, not the technical limit of the sequencing tool.",
+      },
+      {
+        type: "paragraph",
+        text: "What matters for capacity planning is not the absolute maximum — the number of contacts an SDR could theoretically touch at speed — but the sustainable rate that produces consistent meeting-quality outcomes. An SDR booking six qualified meetings a month by rushing through shallow sequences is not generating the same pipeline quality as an SDR booking five meetings a month through more considered outreach. Pipeline volume and pipeline quality are both part of the capacity calculation.",
+      },
+      {
+        type: "callout",
+        text: "Ramp time is the most commonly missed variable in SDR capacity planning. A newly hired SDR working through their first three months typically operates at a fraction of their eventual output — building their list, learning the product, testing sequences, and developing call confidence. Build headcount plans on ramp-adjusted capacity, not theoretical output at full productivity, or you will consistently underestimate how long it takes to reach your pipeline target.",
+      },
+      {
+        type: "heading",
+        text: "Working the model backwards from a revenue target",
+      },
+      {
+        type: "paragraph",
+        text: "To illustrate how the model operates, consider a business targeting £600,000 of new closed revenue from outbound in a 12-month period. If the average contract value from outbound is £20,000, the business needs 30 closed deals. If the proposal-to-won rate is 30%, it needs 100 proposals. If the SQL-to-proposal rate is 50%, it needs 200 SQLs. If the meeting-to-SQL rate is 60%, it needs approximately 333 booked meetings over the year — roughly 28 per month. If a fully ramped SDR working a focused outbound programme can generate six to eight qualified meetings per month, the team needs four to five fully ramped SDRs to hit the target.",
+      },
+      {
+        type: "paragraph",
+        text: "None of these figures are drawn from benchmarks — they are chosen to show the structure of the model. The specific numbers for your business will reflect your product, your market, your outreach quality, and your SQL definition. The useful output is not a precise headcount figure but a framework that makes the relationship between SDR activity and revenue explicit, so that decisions about hiring, resourcing, and target-setting are grounded in the same logic rather than arrived at separately.",
+      },
+      {
+        type: "heading",
+        text: "What the model reveals when the numbers do not work",
+      },
+      {
+        type: "paragraph",
+        text: "The most useful output of a capacity model is not the case where everything lines up. It is the case where it does not. If the model tells you that hitting your pipeline target requires eight fully ramped SDRs and you can resource two, the gap is not a planning error — it is an honest signal that one of three things needs to change: the revenue target attributed to outbound, the conversion rates (which means investing in targeting, messaging, and qualification quality before scaling headcount), or the outbound strategy itself (which might mean focusing on a tighter segment where conversion rates are more favourable, rather than broad-market outreach at scale).",
+      },
+      {
+        type: "paragraph",
+        text: "Many outbound programmes fall short not because execution is poor but because the target was set without reference to what the team's capacity could realistically generate. The capacity model, used before a hire or at the start of a planning cycle, creates a shared understanding between sales leadership, finance, and the outbound team about what the numbers require and what is achievable.",
+      },
+      {
+        type: "heading",
+        text: "Applying this in practice",
+      },
+      {
+        type: "list",
+        items: [
+          "Build the model before you hire, not after: a capacity model created before the first SDR hire tells you whether one SDR can plausibly hit the target or whether you need two from day one — this prevents the common situation of hiring one person, missing target, and attributing the miss to execution rather than to under-resourcing",
+          "Use your own pipeline data, not industry benchmarks: average conversion rates will not reflect your specific product, market, and outreach quality; run your own historical data through the model, even if it covers only a small number of closed deals",
+          "Update the model quarterly: conversion rates shift as your ICP tightens, your message improves, and your team develops; a model built at the start of the year will be meaningfully out of date by mid-year if you have been actively optimising",
+          "Share the model with the SDR team: SDRs who understand the funnel math of their own programme have a clearer frame for why meeting quality matters, why the SQL definition exists, and how their individual output connects to the business's revenue target",
+          "Use it to have more honest conversations about targets: if leadership sets a pipeline target that the model says requires three SDRs and the business has one, the model gives the sales leader evidence for a resourcing conversation rather than a performance conversation",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Outbound capacity planning is not a finance exercise — it is a tool for making the implicit logic of a programme explicit. The model does not predict outcomes, but it does expose the gap between what you are asking an outbound team to produce and what the team can realistically generate at its current size and conversion rates. For businesses planning to build or scale an outbound motion, running this calculation before committing to headcount is considerably cheaper than discovering the mismatch in quarter three.",
+      },
+    ],
+  },
+  {
     slug: "b2b-new-leadership-hire-outbound-trigger",
     category: "Sales Development",
     title: "New Leadership Hires as a B2B Outbound Trigger: Reaching Buyers in Their First 90 Days",
