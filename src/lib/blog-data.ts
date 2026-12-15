@@ -27,6 +27,102 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-platform-implementation-buying-signal-new-system-adoption-prospecting",
+    category: "SaaS Lead Generation",
+    title: "Platform Implementation as a B2B Buying Signal: Prospecting Into New System Adoptions",
+    excerpt:
+      "When a company goes live on a new ERP, CRM, or operational platform, they typically enter a window of heightened adjacent buying activity. The implementation opens gaps, exposes missing capabilities, and creates budget momentum for tools that extend the new system — but most SDR teams miss this signal entirely.",
+    readTime: "7 min read",
+    date: "15 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "When a company implements a new core platform — a CRM, ERP, HR system, or operational suite — the go-live date is not the end of the buying event. It is frequently the beginning of one. Implementations surface gaps, create integration requirements, and generate internal momentum for adjacent tools that extend or complement the new system. For SaaS companies selling solutions that sit alongside major platforms, a competitor's new customer is not necessarily a wasted prospect; that account is now in an expansion mindset with live operational context, new platform data flowing, and IT investment already approved. The challenge for SDR teams is finding the signal early enough and arriving with messaging that reflects what the prospect is actually working through — not generic outreach that treats the implementation as background noise.",
+      },
+      {
+        type: "heading",
+        text: "Why a new implementation creates adjacent buying pressure",
+      },
+      {
+        type: "paragraph",
+        text: "Large platform implementations rarely solve every problem they were intended to address in one go. A company moving to Salesforce for the first time, or replacing a legacy ERP with a modern cloud alternative, typically lands on a phased rollout where core functionality is live but adjacent workflows remain on spreadsheets, legacy tools, or manual processes. The new platform creates a clear view of what it does not cover. The procurement appetite that funded the core implementation is frequently still active — teams with approved IT budgets and a live systems project are more receptive to adjacent spending than accounts running stable legacy environments with no active change underway.",
+      },
+      {
+        type: "paragraph",
+        text: "There is also an internal credibility factor. The team that just successfully implemented a new platform has demonstrated to leadership that they can manage technology projects. This creates a window where proposing the next logical extension — an integration, a data layer, a workflow tool, an analytics capability — arrives when internal champions are at their highest credibility and most able to drive additional purchasing through a known procurement channel.",
+      },
+      {
+        type: "heading",
+        text: "The implementations worth tracking",
+      },
+      {
+        type: "list",
+        items: [
+          "CRM implementation (Salesforce, HubSpot, Pipedrive, etc.): a company going live on a CRM for the first time creates demand for sales enablement tools, revenue intelligence, conversation intelligence, and CPQ; a company replacing an existing CRM creates similar adjacent demand plus data migration and cleansing requirements",
+          "ERP implementation (SAP, NetSuite, Sage Intacct, etc.): typically exposes gaps in procurement, inventory, or financial reporting that the ERP covers partially; creates demand for more specialised tools in those adjacent areas, particularly for mid-market companies where the ERP is a step up from manual processes",
+          "HR platform implementation (Workday, BambooHR, Personio, etc.): opens up demand for onboarding tools, learning management, performance management, and workforce analytics that the core HR platform does not fully address",
+          "Marketing automation implementation (Marketo, HubSpot Marketing, Pardot, etc.): creates adjacent demand for content management, SEO tooling, attribution analytics, and account-based engagement tools",
+          "Construction management platform implementation (Procore, Autodesk Construction Cloud, etc.): among construction companies, going live on a project management platform typically exposes gaps in estimating, procurement, BIM coordination, or financial reporting that the core platform does not cover",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Finding the signal",
+      },
+      {
+        type: "paragraph",
+        text: "Platform implementations leave a trail of publicly visible signals. The most reliable are LinkedIn posts from implementation teams, IT and change management professionals, and the platforms themselves — many vendors publish case studies and customer announcements that name the company and go-live date. Partner and implementation consultancy posts are another consistent source: Salesforce consultancies, SAP implementation partners, and NetSuite resellers regularly publish project completion announcements on LinkedIn. Job postings are also informative: a company advertising for a 'Salesforce Administrator' or 'SAP Super User' is mid-implementation or just past go-live.",
+      },
+      {
+        type: "list",
+        items: [
+          "Monitor vendor partnership networks: major platforms publish partner-sourced implementation announcements and customer spotlights; for Salesforce, SAP, Oracle, Workday and others, the partner ecosystem is large and active on LinkedIn",
+          "Track implementation job postings: job titles that indicate a live implementation include CRM administrator, ERP project manager, platform super user, integration engineer, and system configuration analyst — these postings either signal an ongoing implementation or an immediate post-go-live period",
+          "Follow platform-specific keywords: LinkedIn searches for terms like '[platform name] go live', '[platform name] implementation complete', and '[platform name] rollout' surface announcements from companies that have recently completed projects",
+          "Use technographic data providers: tools like Bombora, BuiltWith, and G2 track software adoption at company level; a company that recently added a new platform to their stack is identifiable through these sources, though the lag between adoption and data update varies",
+          "Cross-reference your existing pipeline: accounts where discovery surfaced a recently deployed platform are worth revisiting with messaging that acknowledges the implementation context",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Timing the outreach",
+      },
+      {
+        type: "paragraph",
+        text: "The window is not unlimited. Outreach that arrives mid-implementation — before go-live — typically lands with a team under project stress who do not have time to evaluate adjacent tools. Post-go-live outreach in the first thirty to sixty days finds the team in stabilisation mode, managing teething issues and user adoption, and similarly unlikely to initiate a parallel purchasing process. The productive window is typically three to six months after go-live: the initial disruption has settled, the platform's gaps are now visible from live data, and the team has the operational bandwidth to look at what comes next. For implementations with public go-live announcements, this timing is easy to plan for. For implementations discovered through job postings or partner announcements without a clear date, outreach calibrated to the posting date as an approximate proxy is a reasonable starting point.",
+      },
+      {
+        type: "callout",
+        text: "The common mistake is treating a platform implementation signal the same way as a forced vendor change signal — with urgency and a compressed sequence. The buying timeline after an implementation is typically longer and more internally driven. A three-to-six-month window benefits from a considered sequence that acknowledges the implementation, asks a specific question about the adjacent gap, and follows up consistently over eight to twelve weeks — not a two-week sprint to reach every account before the signal fades.",
+      },
+      {
+        type: "heading",
+        text: "Messaging that acknowledges the context",
+      },
+      {
+        type: "paragraph",
+        text: "Generic outreach that happens to land after a prospect's platform go-live is a missed opportunity. The difference between a cold email that arrives in the same week as the implementation announcement and one that explicitly acknowledges the implementation is significant in terms of relevance. Acknowledgement does not need to be elaborate — referencing the platform by name, noting that you work with companies at a similar stage, and asking a specific question about one gap the platform typically exposes is enough to signal that the outreach is relevant to their current situation rather than a volume-driven blast.",
+      },
+      {
+        type: "paragraph",
+        text: "What to avoid: messaging that frames the new platform negatively ('we know [platform] doesn't cover X well') reads as critical of a decision the prospect has just made and defended internally. It may also be factually inaccurate — the gap you are assuming may not exist for this specific account. More effective messaging assumes the implementation is going well and positions the outreach around what typically comes next in an organisation at this stage, leaving the prospect to identify whether it applies to their situation.",
+      },
+      {
+        type: "heading",
+        text: "Qualifying the opportunity",
+      },
+      {
+        type: "paragraph",
+        text: "Not every platform implementation creates a relevant buying signal for your solution. The implementation context adds specific qualification filters on top of your standard ICP criteria. The first is adjacency: does your solution genuinely complement the platform the prospect just implemented, or is the connection a stretch? Outreach that claims relevance to an implementation without a credible functional connection will not hold up in a first conversation. The second is timing within the account's buying cycle: even if the gap you address is real, the account may have already evaluated your category before the implementation, may be addressing it through the new platform's native roadmap, or may have a freeze on new IT spend while the implementation is absorbed. These are signals to surface in discovery rather than obstacles to assume in advance.",
+      },
+      {
+        type: "paragraph",
+        text: "Platform implementation as a prospecting signal works best when combined with a systematic monitoring process rather than treated as an ad hoc observation. For SaaS companies that sell into one or two major platform ecosystems, building a lightweight process to track go-live announcements from the partner ecosystem, relevant job postings, and technographic update feeds creates a consistent stream of timing-ready prospects. The signal is available; most outbound teams simply do not have a process to capture it before it ages out of relevance.",
+      },
+    ],
+  },
+  {
     slug: "b2b-outbound-incumbent-vendor-exit-forced-vendor-change",
     category: "Sales Development",
     title: "When Your Prospect's Vendor Leaves the Market: Prospecting Into Forced Vendor Changes",
