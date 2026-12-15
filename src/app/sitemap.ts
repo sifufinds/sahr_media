@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "b2b-headcount-growth-scaling-company-buying-signal-saas",
   "b2b-platform-implementation-buying-signal-new-system-adoption-prospecting",
   "b2b-outbound-incumbent-vendor-exit-forced-vendor-change",
   "b2b-outbound-capacity-planning-sdr-headcount",
