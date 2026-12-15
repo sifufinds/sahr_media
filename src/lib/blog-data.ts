@@ -27,6 +27,102 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-outbound-personalisation-tiers-research-volume",
+    category: "Sales Development",
+    title: "Personalisation Tiers for B2B Outbound: Matching Research Depth to Account Priority",
+    excerpt:
+      "Every SDR team faces the same tension: deep personalisation improves reply rates but doesn't scale; templated outreach scales but rarely converts. A tiered approach resolves this by matching the depth of research to the commercial priority of each account — rather than applying the same effort level to every prospect on the list.",
+    readTime: "8 min read",
+    date: "15 Dec 2026",
+    color: "#8B5CF6",
+    content: [
+      {
+        type: "paragraph",
+        text: "Every SDR team eventually confronts the same operational tension: the reps with the best reply rates tend to spend a lot of time researching each account before they write, while the reps with the highest contact volumes tend to send more templated, less tailored outreach. Neither extreme produces consistently good results at scale. Deep personalisation per account is not economically viable across a list of three hundred companies. Generic outreach applied universally rarely produces reply rates that justify the cost of running an outbound programme. A tiered approach to personalisation resolves this by matching the depth of research and tailoring to the commercial value of each account — rather than applying uniform effort across the full list.",
+      },
+      {
+        type: "heading",
+        text: "Why uniform personalisation creates resource waste",
+      },
+      {
+        type: "paragraph",
+        text: "When teams apply the same level of research to every account on their list, they typically end up with one of two failure modes. The first is calibrating to the lower end: templated, lightly personalised outreach that works well enough for warm accounts but underperforms against high-value targets where the decision-maker receives high volumes of outbound and filters aggressively. The second is calibrating to the upper end: requiring every SDR to invest 20–30 minutes of research per account before writing, which is defensible for a list of twenty strategic accounts and entirely unsustainable for a list of two hundred. The tiering model starts from the premise that not every account represents the same commercial opportunity, and that effort allocation should follow the same logic as pipeline prioritisation.",
+      },
+      {
+        type: "heading",
+        text: "The three-tier model",
+      },
+      {
+        type: "list",
+        items: [
+          "Tier 1 — Strategic accounts: a small number of named accounts with specific, strong commercial signals and high potential contract value. These receive deep bespoke research, individually crafted outreach, multi-threading, and direct SDR and AE attention. The list is typically 20 to 50 accounts per SDR and is updated regularly as signals develop.",
+          "Tier 2 — Strong ICP fit: companies that meet ICP criteria clearly and show some active signal — growth, platform change, leadership hire, sector event — but are not at the level of strategic focus. These receive segment-level personalisation tailored to their company type, role, sector, and the specific signal that triggered the approach, but not individually researched per company.",
+          "Tier 3 — Broad list: companies that meet basic ICP criteria but have no specific active signal. These receive template-driven outreach with industry and role relevance, but no company-specific research beyond confirming the account fits the target segment.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Tier 1: what deep research looks like in practice",
+      },
+      {
+        type: "paragraph",
+        text: "For a Tier 1 account, the research investment ahead of first outreach is proportionate to the commercial opportunity. The SDR should understand not just the company's sector and size but their specific operational context: recent news, public initiatives, any visible statements from the target decision-maker, the technology platforms they use, and the precise operational problem the SDR's solution would address in that company's context. LinkedIn activity from the target individual is worth checking — a VP of Revenue Operations who has been posting about CRM migration frustrations in the past three months is a qualitatively different prospect from one with no visible activity. The first message for a Tier 1 account should contain a reference that could only plausibly have been written for that specific company, not one that has the structural appearance of personalisation with generic content swapped in.",
+      },
+      {
+        type: "paragraph",
+        text: "The practical constraint on Tier 1 is time. Thirty to forty-five minutes of research before writing the first message is reasonable for an account where a closed deal would represent a significant contract value. For an account where the average deal size is small, the same investment is not economically justified. The tier assignment should reflect this calculation directly, not be driven by the SDR's interest in the account.",
+      },
+      {
+        type: "heading",
+        text: "Tier 2: segment-level personalisation",
+      },
+      {
+        type: "paragraph",
+        text: "Most of a typical outbound list sits at Tier 2: companies that clearly match the ICP, possibly with a recent trigger, but not at the level of strategic focus. Personalisation for Tier 2 operates at the segment level rather than the individual company level. The SDR writes sequences for each meaningful segment — the construction company going through digital transformation, the SaaS company scaling past fifty employees, the finance director at a mid-market professional services firm — and applies them to the accounts that fit, with enough variability in the opening line to avoid obvious templating. A well-written segment message reads as tailored without requiring per-company research for each of the accounts in that segment. The trigger that placed the account in the segment is referenced directly, which provides the relevance signal without requiring full account research.",
+      },
+      {
+        type: "heading",
+        text: "Tier 3: template-driven with industry and role hooks",
+      },
+      {
+        type: "paragraph",
+        text: "Tier 3 is not a licence to send low-quality outreach. It is a recognition that some accounts belong in a more efficient motion until they show a reason to escalate. Template-driven outreach for Tier 3 should still be industry-specific, role-appropriate, and address a recognisable problem for that ICP segment. What it should not contain is false personalisation — opening lines that use a prospect's company name and job title in a way that is structurally personalised but substantively generic. Sophisticated buyers recognise this pattern immediately, and it erodes credibility more than a direct, well-written templated email does. A Tier 3 message can clearly state that the SDR works with similar companies on a specific problem without pretending to have company-specific insight it does not have.",
+      },
+      {
+        type: "heading",
+        text: "Assigning accounts to tiers",
+      },
+      {
+        type: "paragraph",
+        text: "Tier assignment is primarily a function of commercial potential and active signal. The criteria for Tier 1 should be explicit: accounts that meet a minimum contract value threshold, have a named contact at the right seniority, and show at least one active signal — growth trajectory, platform change, hiring pattern, or a public statement from the target individual. Tier 2 is for accounts that meet ICP criteria clearly and carry some signal, even a weaker one, that makes the approach timely. Tier 3 is the default: accounts that fit the ICP but have not yet produced a reason to escalate the research investment.",
+      },
+      {
+        type: "paragraph",
+        text: "The important operational principle is that tier assignment is not permanent. A Tier 3 account that publishes a relevant job advert this week should move to Tier 2. A Tier 2 account where the target decision-maker posts publicly about the specific problem being solved should move to Tier 1 immediately. The account list is a live document, and tier assignments should shift as signals develop. Static tier lists become stale quickly and lose the efficiency advantage the model is designed to deliver.",
+      },
+      {
+        type: "callout",
+        text: "The most common mistake in implementing a tiered model is spending the first month debating where tier boundaries sit rather than testing them in the field. The definitions should be directional, not rigid. The practical test is simple: does the SDR have a compelling, specific reason to invest high-research outreach in this account right now? That answer should take thirty seconds, not thirty minutes.",
+      },
+      {
+        type: "heading",
+        text: "Time-boxing research at each tier",
+      },
+      {
+        type: "paragraph",
+        text: "Explicit time limits on research at each tier prevent the most common failure mode: SDRs over-researching Tier 2 and Tier 3 accounts and effectively running every account at Tier 1 depth, which collapses the volume advantage the lower tiers are designed to provide. A practical allocation: Tier 1 accounts receive up to 30–45 minutes of research before first outreach, with a written summary kept as a CRM note against the account. Tier 2 accounts receive 5–10 minutes of trigger verification — confirming the signal is real, finding the right individual's LinkedIn profile, checking for obvious context from recent activity. Tier 3 accounts receive a segment match check only: does this account genuinely fit the segment this sequence was written for? If yes, enrol.",
+      },
+      {
+        type: "heading",
+        text: "Measuring whether the tiers are working",
+      },
+      {
+        type: "paragraph",
+        text: "The metric to track at each tier is reply rate relative to the effort invested, not reply rate in isolation. A Tier 1 programme that produces a strong reply rate on a small list of strategic accounts is working. A Tier 3 programme producing a lower reply rate across a significantly larger list can also be working, depending on what conversion looks like downstream from that tier. The tiers fail when effort and results are misaligned: when Tier 2 effort produces Tier 3 results, the segment targeting or sequence content needs review; when Tier 1 effort produces Tier 2 results, the account selection criteria need tightening. The tiered model is not only an efficiency tool — it is a diagnostic framework that makes it easier to identify where in the outbound programme the return on effort is weakest.",
+      },
+    ],
+  },
+  {
     slug: "b2b-headcount-growth-scaling-company-buying-signal-saas",
     category: "SaaS Lead Generation",
     title: "Headcount Milestones as B2B Buying Signals: Prospecting Into Scaling Teams",
