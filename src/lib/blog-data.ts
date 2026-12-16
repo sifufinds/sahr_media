@@ -27,6 +27,82 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-sdr-manager-first-90-days",
+    category: "Sales Development",
+    title: "The SDR Manager's First 90 Days: Diagnosing Before You Disrupt",
+    excerpt:
+      "Starting as an SDR manager — whether promoted internally or hired from outside — the biggest mistake is making changes before you understand what's actually driving results. The first 90 days should be weighted heavily toward listening, diagnosis, and baseline-setting.",
+    readTime: "8 min read",
+    date: "16 Dec 2026",
+    color: "#2563EB",
+    content: [
+      {
+        type: "paragraph",
+        text: "Starting as an SDR manager — whether you've been promoted internally or hired from outside the team — creates an immediate temptation to demonstrate competence by making changes. New playbooks, restructured cadences, different metrics, revised quotas. The instinct is understandable: you're in the role to improve results, and improvement looks like change. The problem is that most changes made in the first thirty days of a new SDR management role are based on incomplete information. You haven't yet seen a full month of outbound data, you don't know which reps are underperforming due to process problems versus personal capability gaps, and you don't have a clear picture of what's already working. The managers who cause the least disruption and generate the fastest genuine improvement typically follow a specific sequence: understand, diagnose, then act.",
+      },
+      {
+        type: "heading",
+        text: "The first two weeks: listen before you lead",
+      },
+      {
+        type: "paragraph",
+        text: "The most valuable activity in weeks one and two is information gathering, not change-making. This means reviewing at minimum three months of outbound data — reply rates, meeting-booked rates, show rates, pipeline conversion — by rep, by channel, and by persona or segment if the data exists. It means listening to call recordings from every rep on the team, not just the ones flagged as underperforming. And it means sitting in on existing 1:1s before you run your own, to understand what conversations have already been had and which reps have ongoing coaching threads you're inheriting. Many new SDR managers arrive and immediately build their own 1:1 structure, inadvertently signalling to the team that everything the previous manager did is being discarded. If the previous manager was doing competent work, that's a trust cost you don't need to pay.",
+      },
+      {
+        type: "heading",
+        text: "Reading the data before you trust it",
+      },
+      {
+        type: "paragraph",
+        text: "SDR teams often carry data quality problems that distort the picture. Meeting-booked numbers may include meetings that never showed. Pipeline numbers may include deals marked as qualified that the AE team has already disqualified. Reply rate data may not distinguish between positive replies, objections, and out-of-office responses. Before drawing conclusions from the data you inherit, it's worth auditing a sample: take twenty or thirty of the meetings booked in the previous quarter and trace what happened to each one through the pipeline. This will tell you far more about the actual quality of the outbound motion than the headline KPIs. If a team reports a healthy meeting-booked rate but most of those meetings are turning into dead pipeline, the problem isn't volume — it's qualification, messaging, or persona targeting. These require entirely different interventions.",
+      },
+      {
+        type: "heading",
+        text: "Identifying the real performance distribution",
+      },
+      {
+        type: "paragraph",
+        text: "In most SDR teams of four or more reps, there is a performance distribution that is wider than it appears from team averages. The team average meeting-booked rate may look acceptable while one rep is hitting twice quota and two are consistently below it. When this pattern exists and hasn't been addressed, the first question is whether the underperformance is a capability issue, a process issue, a territory or list issue, or a motivation issue — and these call for entirely different responses. A rep who is below target because their territory has been assigned a list of non-ICP accounts needs a better list, not coaching on call skills. A rep who is below target because they're struggling to qualify doesn't need a new list; they need structured coaching on discovery questions. Conflating these failure modes, which many new managers do when moving quickly, produces interventions that don't address the actual problem.",
+      },
+      {
+        type: "callout",
+        text: "The rep who appears to be your strongest performer in month one is not necessarily your strongest performer overall. High meeting-booked rate can reflect territory advantage, inherited warm relationships, or a willingness to book meetings that aren't properly qualified. The show rate is worth at least as much attention as the booked rate.",
+      },
+      {
+        type: "heading",
+        text: "Setting expectations upward before you set them downward",
+      },
+      {
+        type: "paragraph",
+        text: "Before you adjust quotas, restructure cadences, or launch any process change, it's worth having an explicit conversation with your direct manager — typically a Head of Sales or CRO — about what success looks like in the first ninety days and what the existing programme's historical performance has been. New SDR managers are often placed under implicit pressure to show improvement quickly, which can lead to changes in what gets counted as a meeting-booked or what constitutes a qualified opportunity. Redefining the metric to show better numbers is not an improvement in results. If the previous programme was producing ten meetings per rep per month, that's the baseline you're accountable to unless you have a credible plan to change the inputs — not just tighten the definitions.",
+      },
+      {
+        type: "heading",
+        text: "Building your coaching rhythm from week three onwards",
+      },
+      {
+        type: "paragraph",
+        text: "By week three you should have a data picture, a diagnosis of the rep-level performance distribution, and enough context to run 1:1s usefully. The most effective structure for a weekly 1:1 with an SDR is built around the pipeline data rather than a general conversation. That means reviewing each rep's active accounts, noting which companies have been approached and what the response profile looks like, and asking specific questions about individual accounts where the rep has stalled. The mistake most new managers make at this stage is using the 1:1 for general motivational conversations and pipeline updates but not for specific outbound coaching. Reviewing a rep's sequence performance in the meeting itself — opening the tool, looking at the actual copy sent, and discussing what's working — is more useful than a discussion about reply rates in the abstract.",
+      },
+      {
+        type: "heading",
+        text: "Your relationship with the AE team",
+      },
+      {
+        type: "paragraph",
+        text: "The SDR-AE handoff is often the highest-friction point in a B2B outbound programme, and it's usually where accountability is least clearly defined. As a new SDR manager, one of the most important early conversations is with the AEs who receive SDR-sourced pipeline. You want to understand their honest assessment of the quality of meetings they're currently receiving, what they typically find when they arrive at an SDR-sourced first call, and whether there are patterns of under-qualification or persona mismatch. AEs will often have direct observations that aren't visible in the pipeline data — for instance, that prospects frequently show up to discovery calls having agreed to a meeting but with no genuine problem or budget context. That intelligence shapes what you coach the SDRs on in terms of qualification before they book, and building this relationship early avoids the dynamic where the two teams are operating with different quality standards and each believes the other is the source of the pipeline problem.",
+      },
+      {
+        type: "heading",
+        text: "What to leave alone in the first 90 days",
+      },
+      {
+        type: "paragraph",
+        text: "The best new SDR managers are often notable for what they don't change. If a cadence is producing results, don't restructure it because it's not how you would have designed it. If a rep has a personal prospecting style that differs from your playbook but delivers meetings, don't standardise it out of the programme. The 90-day window is for understanding, not for imposing. Changes should be made in response to clear diagnostic conclusions — a cadence that's producing poor show rates, a persona that's generating meetings that never progress to pipeline, a rep who is persistently below target despite adequate coaching. Those are the interventions that move results. Structural changes made because the new manager wants their mark on the programme without a clear performance rationale are the ones that damage team morale without producing improvement.",
+      },
+    ],
+  },
+  {
     slug: "b2b-industry-award-shortlist-recognition-prospecting-signal",
     category: "Sales Development",
     title: "Industry Award Shortlists as B2B Prospecting Signals: Reaching Buyers at a Moment of Momentum",
