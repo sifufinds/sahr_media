@@ -27,6 +27,103 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-linkedin-prospect-activity-signals-outreach",
+    category: "Sales Development",
+    title: "What a Prospect's LinkedIn Activity Tells You Before You Make Contact",
+    excerpt:
+      "Most SDRs treat LinkedIn as a database — job titles, company size, connections — and nothing more. A prospect's recent content activity is one of the most underused signals in B2B outbound: it tells you what they're focused on right now, and whether the timing makes sense.",
+    readTime: "8 min read",
+    date: "16 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most SDRs use LinkedIn the way they use a contact database — find the job title, verify the person is still at the company, copy the name into the sequence. That's a defensible minimum, but it misses a substantial source of information. The same platform that holds a prospect's job history also holds a real-time record of what they're thinking about, what problems they're publicly engaging with, and what vendors or ideas they're currently exploring. That signal — a prospect's content activity — is largely ignored in most outbound programmes. Using it well doesn't require a new tool or additional headcount; it requires a change in what SDRs look at when they open a prospect's profile.",
+      },
+      {
+        type: "heading",
+        text: "Static data versus dynamic signals",
+      },
+      {
+        type: "paragraph",
+        text: "Profile data is static. A VP of Operations at a construction software company has the same job title whether they're currently evaluating their tech stack or entirely satisfied with what they use. That data tells you who the person is; it tells you nothing about what they're currently dealing with. Dynamic data — what they've posted, commented on, shared, or reacted to in the past few weeks — tells you what's top of mind right now, which is the information that actually determines how relevant your outreach will be when it arrives.",
+      },
+      {
+        type: "paragraph",
+        text: "The distinction matters because relevance and timing are both variables in whether a cold message converts. A message perfectly targeted to a prospect's role and company size but landing at a moment when that prospect is entirely occupied with something unrelated to your solution will get a different response than the same message arriving when the problem you solve is actively on their radar. LinkedIn activity is one of the few publicly available ways to gauge which situation you're in before you make contact.",
+      },
+      {
+        type: "heading",
+        text: "What different types of LinkedIn activity tell you",
+      },
+      {
+        type: "list",
+        items: [
+          "Original posts: a prospect who has published content about a specific challenge — struggling with pipeline visibility, frustrated with procurement delays, thinking about moving away from a particular system — has essentially published their buying context. The post names the problem, and in many cases the platform, process, or structure causing it. This is the most direct signal the platform offers and should be the first thing an SDR checks when researching a tier-1 account.",
+          "Comments on others' content: a prospect who leaves substantive comments on posts about a category your product addresses is signalling that the category is live in their thinking, even if they haven't published about it themselves. Comments tend to be more candid than original posts — people say more directly what they think in a reply than in something broadcast under their own name.",
+          "Sharing vendor or analyst content: when a prospect shares a Gartner report, a vendor whitepaper, or an industry analyst post, they're signalling that they're in research mode about that category. For many senior buyers, this is as close as LinkedIn activity gets to a visible buying signal.",
+          "No recent activity: a profile where the last interaction was eight months ago tells you LinkedIn isn't a live part of how that person currently operates. That's relevant context for which channel to prioritise — but it's not a reason to remove them from your list. Many excellent prospects, particularly at C-suite level in sectors like construction, rarely post.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Using activity to time your outreach",
+      },
+      {
+        type: "paragraph",
+        text: "When a prospect has been publicly engaging with a topic directly relevant to what you sell, the ideal moment to reach out is while that activity is still fresh — in the week or two immediately following the post or comment, before the topic has moved out of their immediate focus. Reaching out several weeks later with a reference to the post still works, but the conversation has moved on and the reference can feel like you've been sitting on the signal without acting.",
+      },
+      {
+        type: "paragraph",
+        text: "The more practical use of timing isn't reacting to individual posts as they go out — that's difficult to maintain at scale — but incorporating recent activity as a research step when deciding which prospects to work in a given week. An SDR reviewing their account list and finding that two prospects have been engaging with content about contract management software in the past fortnight has better information than one working from a static alphabetical list. Those two prospects should be prioritised in the current week's outreach block.",
+      },
+      {
+        type: "heading",
+        text: "How to reference activity without it feeling like surveillance",
+      },
+      {
+        type: "paragraph",
+        text: "There's a meaningful difference between referencing content a prospect has publicly broadcast and referencing activity they've passively generated. If a prospect wrote a post about a challenge, they wrote it for an audience — referencing it in cold outreach is exactly the kind of response they were inviting. If you open an email with 'I noticed you liked a post about change management last Tuesday,' you've referenced something the prospect didn't broadcast and created the impression that you've been watching their feed rather than engaging with their thinking.",
+      },
+      {
+        type: "paragraph",
+        text: "The rule is simple: reference what they published or actively commented on, not what they silently reacted to or viewed. And reference it because it connects directly to what you're offering, not just to show you did research. An opening like 'You wrote recently about the friction your team is seeing in handoffs between project delivery and commercial — we work with construction operations teams on exactly that problem' is specific, relevant, and treats the prospect as the author of a point worth engaging with. The same research expressed as 'I saw your recent LinkedIn activity' reads as automated monitoring rather than considered outreach.",
+      },
+      {
+        type: "heading",
+        text: "Integrating activity checks into the SDR research workflow",
+      },
+      {
+        type: "paragraph",
+        text: "For most teams, the practical integration point is during pre-sequence research for tier-1 accounts. Before adding a named contact to an active outreach sequence, a two-minute check of their LinkedIn profile — specifically the activity tab, not just their headline and job history — should be a standard step. The question to answer: has this person posted, commented, or shared anything in the past 30 days that's relevant to what we're selling? If yes, that information should be noted in the CRM alongside the contact record and factored into which message variant gets used for the first touch.",
+      },
+      {
+        type: "paragraph",
+        text: "This isn't an additional research step in the sense of adding significant time; it's a redirect of time already spent reviewing profiles. The CRM note doesn't need to be detailed — 'posted about CRM migration frustrations, October, relevant' is enough to inform the first message and remind the SDR when they follow up two weeks later.",
+      },
+      {
+        type: "heading",
+        text: "Sector and seniority patterns worth knowing",
+      },
+      {
+        type: "paragraph",
+        text: "LinkedIn activity is not evenly distributed across B2B buyers. Marketing leaders, founders, revenue leaders, and people who have built personal brands in their sectors tend to post regularly and engage publicly. Finance directors, operations leads, procurement managers, and many technical buyers in regulated sectors are often essentially silent on the platform, even when actively evaluating vendors. Understanding this means calibrating how much weight to give the absence of activity. In sectors where your typical buyer has little public LinkedIn presence, the lack of recent posts tells you nothing about buying intent — it tells you that LinkedIn isn't their channel.",
+      },
+      {
+        type: "paragraph",
+        text: "Seniority also affects what kind of activity to expect. Senior executives who do post tend to write about strategy, leadership, or the direction of their sector rather than specific operational problems. Head-level and middle management buyers often post more directly about the work itself — platform challenges, team problems, process frustrations. Both are useful, but they point toward different entry angles for outreach.",
+      },
+      {
+        type: "callout",
+        text: "The highest-value LinkedIn activity you'll find is a prospect who has publicly described a problem your solution addresses — written in their own words, published under their own account. That's not a warm lead in the inbound sense; they haven't indicated interest in your product. But they've told you the problem you solve is real and current in their world. That changes the first message from 'you might have this problem' to 'you've described this problem' — a meaningfully different starting point.",
+      },
+      {
+        type: "paragraph",
+        text: "LinkedIn activity signals are one input among several in a well-structured account research process. They don't replace understanding a prospect's sector, company context, and ICP fit — but layered on top of those fundamentals, they add a timing and relevance dimension that static profile data can't provide. SDRs who build a habit of checking recent activity before first contact end up with outreach that lands at better moments and starts from a more specific point than those who treat the profile purely as a static record.",
+      },
+    ],
+  },
+  {
     slug: "b2b-sdr-manager-first-90-days",
     category: "Sales Development",
     title: "The SDR Manager's First 90 Days: Diagnosing Before You Disrupt",
