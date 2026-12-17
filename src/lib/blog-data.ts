@@ -27,6 +27,102 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-sdr-abm-outreach-coordination-account-based",
+    category: "Sales Development",
+    title: "Aligning SDR Outreach With an ABM Programme: The Coordination Problem Most Teams Get Wrong",
+    excerpt:
+      "Running account-based marketing and outbound SDR sequences in parallel at the same target accounts is common. Running them in a way that actually reinforces each other is much rarer — the coordination problem isn't strategic, it's operational.",
+    readTime: "8 min read",
+    date: "17 Dec 2026",
+    color: "#6366F1",
+    content: [
+      {
+        type: "paragraph",
+        text: "Account-based marketing programmes and outbound SDR teams often exist in the same organisation without meaningfully coordinating their activity. Marketing builds a target account list, runs paid ads and sponsored LinkedIn campaigns against it, creates content designed for the buying committee at those accounts, and measures engagement in terms of web traffic and content downloads. The SDR team has a prospect list — sometimes the same accounts, sometimes not — runs cold email and call sequences, and measures success in booked meetings. Both teams are touching the same organisations. Neither team knows what the other is doing at any given account on any given week. This is the coordination problem that makes ABM underperform relative to its potential, and it's operational rather than strategic.",
+      },
+      {
+        type: "heading",
+        text: "What ABM actually asks of the SDR team",
+      },
+      {
+        type: "paragraph",
+        text: "Account-based marketing, properly run, changes two things for the SDR team. First, it narrows the account list: instead of a broad territory of hundreds of companies, the ABM programme defines a specific set of named target accounts — typically between fifty and two hundred — that both marketing and sales are aligned on. Second, it changes the research burden: because marketing has usually conducted account-level research as part of selecting and profiling those accounts, the SDR theoretically starts with richer context about each company than they would have with a standard cold account.",
+      },
+      {
+        type: "paragraph",
+        text: "In practice, neither of these benefits reaches the SDR in most programmes. The account list exists in a marketing spreadsheet or ABM platform that the SDR team doesn't have access to, or was shared once at a launch meeting and never updated. The account research was used to build the marketing creative and hasn't been packaged in a way that an SDR can use to write a first message. The result is that SDRs are running standard cold sequences against accounts that marketing considers 'activated', without the extra context and without coordinating the timing of their outreach with the marketing touchpoints happening in the background.",
+      },
+      {
+        type: "heading",
+        text: "The timing problem",
+      },
+      {
+        type: "paragraph",
+        text: "The clearest operational failure in ABM programmes is a mismatch in timing. Marketing runs a campaign at a target account — a sequence of LinkedIn ads, perhaps a direct mail piece, an invite to a hosted event — and considers the account activated after a week or two of ad exposure. The SDR, unaware that any of this is happening, reaches out to the same account mid-campaign with a cold sequence that makes no reference to the marketing activity and treats the prospect as if no prior contact has been made. The prospect, who may have seen the company's ads three times that week, receives a cold email from someone at the same company with a different message and no visible connection to anything they've already been shown.",
+      },
+      {
+        type: "paragraph",
+        text: "The reverse failure is equally common. An SDR books a meeting at a target account two weeks before marketing was planning to run a major campaign at that company. Marketing proceeds with the campaign anyway — now targeting an account that already has an active deal in the pipeline — creating noise around a relationship that the SDR team is trying to advance carefully. Neither team did anything wrong in isolation; they simply didn't know what the other was planning.",
+      },
+      {
+        type: "heading",
+        text: "What the SDR team needs from marketing",
+      },
+      {
+        type: "list",
+        heading: "For ABM coordination to work, the SDR team needs four things from marketing:",
+        items: [
+          "A current, shared account list with activation dates: which accounts are being targeted, when marketing activity starts at each account, and what the campaign involves (ad exposure, direct mail, event invite, content syndication). This doesn't need to be detailed — a simple shared document updated weekly is enough.",
+          "The offer or message marketing is using: if marketing is promoting a specific piece of content, an event, or a point of view, the SDR's first outreach should be aware of it, even if the SDR isn't directly referencing the ad. A cold email that contradicts or ignores the marketing message creates a fragmented impression.",
+          "Account intelligence collected during targeting: account selection often involves research into the buying committee structure, technology stack, recent news, or stated strategic priorities. This research should be shared with the SDR, not kept in the marketing platform. Even a brief account profile — three to five bullet points — gives the SDR a materially better starting point than a standard cold research process.",
+          "A signal when an account engages with marketing content: if a named contact at a target account downloads a piece of content, registers for a webinar, or visits a specific product page, the SDR should be notified and should treat this as a priority outreach trigger. This is the inbound signal that an ABM programme is designed to generate.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "What marketing needs from the SDR team",
+      },
+      {
+        type: "list",
+        heading: "The information flow runs in both directions:",
+        items: [
+          "Whether outreach has already been made at an account, and what response (if any) was received — marketing should know before activating a campaign whether the account has already engaged or explicitly rejected contact",
+          "What objections or signals are coming up in live conversations — if SDRs are consistently hearing that a particular account has just signed a competitor contract, that account should come off the active ABM list rather than consuming further campaign spend",
+          "Which contacts within an account are responsive and which are not — this shapes which personas marketing should target with its ads and event invites",
+          "Whether an account should remain on the target list at all — SDRs often develop intelligence about an account's actual buying readiness or fit that isn't captured in the initial account selection criteria",
+        ],
+      },
+      {
+        type: "callout",
+        text: "The failure mode that's hardest to fix is when marketing considers ABM to be a marketing programme and the SDR considers outbound to be a sales programme. Both teams are making impressions on the same fifty accounts. Without coordination, they're often making contradictory ones — and the prospect experience is a company that appears to be talking to itself.",
+      },
+      {
+        type: "heading",
+        text: "The account review meeting most teams skip",
+      },
+      {
+        type: "paragraph",
+        text: "The simplest structural fix for ABM coordination is a regular account review meeting — monthly, thirty minutes, covering the top twenty or thirty accounts currently in the programme. Marketing brings campaign status and engagement data. The SDR team brings conversation data and pipeline status. If there are AEs actively working any of the accounts, they attend too. The output is a shared view of where each account sits across both marketing and sales touchpoints, and a decision on the appropriate next action for each.",
+      },
+      {
+        type: "paragraph",
+        text: "These meetings frequently surface misalignments that would otherwise run for weeks undetected: an account that marketing has been spending budget on that the SDR team has already established has no buying timeline; an account that the SDR has qualified and is advancing that marketing isn't supporting with any campaign activity; a contact within an account who has responded positively to the SDR who marketing has been targeting with executive-level content when they're actually a mid-level manager. The meeting itself is not the solution — it's the forcing function that makes the two teams share information that neither would otherwise think to pass across.",
+      },
+      {
+        type: "heading",
+        text: "Building the working model in practice",
+      },
+      {
+        type: "paragraph",
+        text: "For teams running ABM for the first time alongside an existing outbound SDR motion, the practical starting point is a shared document rather than a new tool. A simple spreadsheet with the target account list, the current marketing campaign status per account, the SDR's most recent outreach status, and the next planned action from each side costs nothing to set up and immediately makes the coordination problem visible. Teams discover, often in the first week, that they have been running duplicated or contradictory activity at a meaningful proportion of their target accounts.",
+      },
+      {
+        type: "paragraph",
+        text: "The SDR team's first-touch message at an ABM account should differ from a cold sequence at a non-ABM account even if the prospect hasn't engaged with any marketing content yet. The account has been researched and selected as a strategic target — that justifies a more account-specific first message, more time invested in the opening line, and a more targeted connection between the SDR's outreach and something specific to that company. The SDR isn't personalising because a tactic told them to; they're personalising because the account genuinely warrants the extra research and because marketing has already committed budget to it. That alignment between effort and priority is what distinguishes an ABM programme that works from one that is merely well-funded.",
+      },
+    ],
+  },
+  {
     slug: "b2b-linkedin-prospect-activity-signals-outreach",
     category: "Sales Development",
     title: "What a Prospect's LinkedIn Activity Tells You Before You Make Contact",
