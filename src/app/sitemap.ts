@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "b2b-cold-outreach-timing-day-hour-sequence-send-time",
   "b2b-trade-body-association-membership-prospecting",
   "b2b-sdr-abm-outreach-coordination-account-based",
   "b2b-linkedin-prospect-activity-signals-outreach",

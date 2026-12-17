@@ -27,6 +27,107 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-cold-outreach-timing-day-hour-sequence-send-time",
+    category: "Sales Development",
+    title: "Cold Outreach Timing: Why Day and Hour Matter Less Than You Think",
+    excerpt:
+      "Most SDR teams optimise send times before they've fixed message quality, targeting, or trigger logic. The conventional Tuesday-Thursday advice is not wrong — but it's the last variable worth optimising, not the first.",
+    readTime: "7 min read",
+    date: "17 Dec 2026",
+    color: "#F59E0B",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most SDR teams receive the same timing advice: send cold emails Tuesday to Thursday, aim for the 9-10am or 4-5pm windows, avoid Mondays because people are catching up and Fridays because they're mentally checked out. This guidance has been repeated so many times that it has become orthodoxy, shared in onboarding decks and LinkedIn posts without much examination. The underlying principle — that buyers are more receptive at certain points in their week — is not wrong. But the emphasis on day and hour as the primary timing variable understates more important factors and leads many SDR teams to over-index on scheduling optimisation at the expense of variables that matter considerably more.",
+      },
+      {
+        type: "heading",
+        text: "What the conventional timing advice is actually based on",
+      },
+      {
+        type: "paragraph",
+        text: "The day-and-hour recommendations circulating in sales communities come largely from aggregated send-time analysis across large email platforms. When you look at millions of cold or sales emails, certain days and time windows show higher average open and reply rates. That correlation is real. What is less often examined is what else varies alongside those windows. If Tuesday and Thursday mornings show higher reply rates in aggregate, it may partly be because those are the windows when more experienced SDRs choose to send — meaning those windows contain emails that are, on average, better than the ones sent at other times. It may also be because Tuesday-Thursday morning is simply when most sales emails go out, so buyers are primed to engage with them. The aggregate data tells you what most teams do, not what works best for your specific programme.",
+      },
+      {
+        type: "paragraph",
+        text: "Day-of-week analysis also collapses across industries, geographies, roles, and company types in ways that make the aggregate a poor guide for a specific outbound programme. A construction site manager's day looks nothing like a SaaS VP of Sales'. A buyer in Edinburgh operates on a different schedule than one in London. Hybrid and remote workers handle their email differently at different points in the week than fully office-based professionals do. The aggregate timing advice applies to an average that may not describe your buyers at all.",
+      },
+      {
+        type: "heading",
+        text: "The timing variables that actually move reply rates",
+      },
+      {
+        type: "paragraph",
+        text: "If day and hour are second-order variables, what matters more? The clearest timing driver is relevance timing: sending when there is a reason to send. A cold email that arrives within days of a prospect's company being awarded a major contract, announcing a new hire, or publishing a strategic report is structurally better placed than the same email sent on a Tuesday morning for no particular reason. The email sent after a trigger event has a contextual anchor — the sender can reference something real and current — which makes the message more credible, more specific, and harder to dismiss as generic outreach. This is timing in its most meaningful form: not the clock, but the circumstance.",
+      },
+      {
+        type: "paragraph",
+        text: "The second variable is sequence timing: how quickly you follow up after first contact and how the channel mix is distributed across the sequence. A prospect who receives an email, then a LinkedIn connection request two days later, then a follow-up email four days after that is experiencing a coherent, spaced-out outreach programme that feels like a real person is behind it. The same number of touches crammed into 48 hours feels like a tool running a cadence. The question of whether the first email goes out at 9am on Tuesday or 11am on Wednesday is far less important than the spacing between touches and the variation in channel and message across them.",
+      },
+      {
+        type: "callout",
+        text: "The SDR team's job is not to send emails at the statistically optimal moment — it's to send the right message when a prospect is most likely to have a reason to care. Those are different problems, and only one of them gets better by adjusting the send window.",
+      },
+      {
+        type: "heading",
+        text: "When timing genuinely does matter",
+      },
+      {
+        type: "paragraph",
+        text: "There are specific situations where day and hour matter more than the aggregate advice suggests. Outbound to construction buyers who are on-site — project managers, site directors, quantity surveyors active on a project — typically sees better phone engagement early in the morning or late afternoon rather than midday when site meetings are running. Cold calls to SaaS executives and VP-level buyers often land better at the edges of the working day, before 9am or after 5pm, when calendar pressure is lighter and there is more willingness to have an unplanned conversation. These are buyer-specific patterns worth learning, not calendar rules applied universally.",
+      },
+      {
+        type: "paragraph",
+        text: "Time zone is a more important variable than day of week for teams prospecting across geographies. A UK SDR emailing two buyers in British cities at the same local time is unremarkable, but adding North American or European accounts into the same send block is a genuine error. Most email tools allow timezone-aware send scheduling, and failing to use it creates a situation where a carefully written email arrives in a buyer's inbox at 2am local time and sits under twelve hours of overnight mail by the time they open their laptop. The email itself hasn't changed, but its competitive position in the inbox has.",
+      },
+      {
+        type: "heading",
+        text: "The case for A/B testing your own programme's timing",
+      },
+      {
+        type: "paragraph",
+        text: "If your outbound programme sends enough volume to generate statistical confidence — typically several hundred emails per week in similar message variants to similar audiences — it is worth running structured send-time tests. The methodology is simple: take a consistent audience segment and consistent message, vary only the send day and time window, and measure reply rates across cohorts over six to eight weeks. What you will almost certainly find is that the timing differences are smaller than expected, and that message quality, targeting precision, and sequence design explain far more of the reply rate variance.",
+      },
+      {
+        type: "paragraph",
+        text: "The more instructive test is to vary the trigger condition rather than the clock time. Take the same message to two groups: one contacted immediately after a defined trigger event, and one contacted with no specific trigger at the same point in the sales week. The difference in response rate between triggered and non-triggered outreach is typically more pronounced than any difference between Tuesday and Thursday sends, and far more actionable. It tells you that your programme needs better trigger identification, not better send-time optimisation.",
+      },
+      {
+        type: "heading",
+        text: "Practical defaults for SDR teams",
+      },
+      {
+        type: "paragraph",
+        text: "For most B2B outbound programmes, a sensible default is to send within the buyer's business hours at whatever time the message is ready, while avoiding obvious low-engagement windows: late Friday afternoons, national holidays, and the first working morning after a bank holiday weekend. Beyond that, the energy spent debating Tuesday versus Wednesday is better directed at improving the first line of the email, sharpening the ICP, or building a richer trigger event process. If your reply rate is low, the cause is almost never that your sends are going out at 11am instead of 9:30am.",
+      },
+      {
+        type: "paragraph",
+        text: "The exception worth noting is the follow-up call. If a cold email receives a reply — even a negative one — the speed of your phone follow-up matters significantly. Research the reply, understand what it is telling you, and call within the same working day if it suggests any form of interest or question. The window between a prospect showing any engagement signal and that signal going cold is short. Here, timing does matter — but it is about responding to inbound signal quickly, not about optimising when you send the first message.",
+      },
+      {
+        type: "heading",
+        text: "What actually drives reply rates in cold outreach",
+      },
+      {
+        type: "list",
+        heading: "In descending order of impact, the variables that determine whether a cold outreach programme generates replies:",
+        items: [
+          "Message relevance: how specifically the message connects to something the prospect cares about right now — a real problem, a real goal, a real constraint",
+          "Trigger timing: whether there is a real event or signal that creates a natural reason to reach out at that moment",
+          "ICP fit: whether the prospect genuinely matches the problem your solution solves, defined with enough precision that the message lands as specific rather than generic",
+          "Subject line clarity: whether the subject line sets honest expectations about what the email contains, without false urgency or vague intrigue",
+          "Call to action: whether the ask is proportionate to the relationship stage and easy to act on without commitment",
+          "Sequence design: how follow-up messages build on rather than repeat the first contact, and how channels are mixed across the sequence",
+          "Send timing: day, hour, and time zone — real in their effect, but smaller in impact than the variables above, and worth optimising only after the others are solid",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Cold outreach that is relevant, well-timed to a trigger, targeted at the right ICP, and structured with a reasonable ask will generate replies on a Thursday and on a Monday. Cold outreach that is generic, untriggered, and poorly targeted will not be rescued by an optimal send window. The order of optimisation matters. Most programmes would benefit far more from one round of serious ICP refinement or trigger event mapping than from a month of send-time A/B testing.",
+      },
+    ],
+  },
+  {
     slug: "b2b-trade-body-association-membership-prospecting",
     category: "Sales Development",
     title: "UK Professional Body Directories as a B2B Prospecting Source: The Member Lists Most SDRs Never Check",
