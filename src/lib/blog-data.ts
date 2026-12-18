@@ -27,6 +27,140 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-out-of-office-auto-reply-outbound-intelligence",
+    category: "Sales Development",
+    title: "Out-of-Office and Auto-Replies: The Outbound Intelligence Most SDRs Delete",
+    excerpt:
+      "Auto-replies are not noise. They tell you who is away, who has left, who covers for them and which mailboxes nobody reads. Here is how to sort them, act on each type and stop wasting touches.",
+    readTime: "7 min read",
+    date: "18 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "Every outbound sequence produces automated replies: out-of-office messages, 'I have left the company' notices, ticketing system acknowledgements and generic-mailbox bounces. Most SDRs and most sequencing tools treat them as clutter. They get filtered, deleted or lumped into the reply count, where they flatter the numbers and tell you nothing. That is a mistake, because auto-replies are one of the few places where a prospect's organisation talks back without any effort on your part.",
+      },
+      {
+        type: "paragraph",
+        text: "This post sets out a simple way to classify auto-replies, what to do with each type, and how to configure your process so the information reaches the right place instead of sitting in an unread folder.",
+      },
+      {
+        type: "heading",
+        text: "The five types of automated reply",
+      },
+      {
+        type: "paragraph",
+        text: "Not every auto-reply means the same thing, and the correct action differs for each. Sort them into five groups before you decide what to do.",
+      },
+      {
+        type: "list",
+        heading: "Classify every automated response:",
+        items: [
+          "Short-term absence: the contact is on holiday, at a conference or on short leave and gives a return date. The contact is valid; only the timing is wrong.",
+          "Long-term absence: parental leave, sabbatical or extended sick leave, usually with a named cover. The contact is valid but unlikely to act for months.",
+          "Departure: 'I no longer work at [company]', often with a replacement contact or a general address. The contact is dead, but the account is not.",
+          "Delegation or redirect: the reply names a colleague, a team or a shared mailbox to contact instead. This is the closest an auto-reply gets to a referral.",
+          "System acknowledgement: a ticket number, a 'we will respond within X days' notice or a gateway notice. This signals a shared inbox, which is rarely where a buying decision starts.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Why your sequencing tool is probably getting this wrong",
+      },
+      {
+        type: "paragraph",
+        text: "Most sequencing platforms can detect an out-of-office reply and pause the sequence. Many do not distinguish between the five types above, and some count any inbound message as a reply and stop the contact's sequence entirely. That creates two opposite problems. A contact on a week's holiday gets dropped from the cadence and is never contacted again. A contact who left the company stays in the sequence and keeps receiving emails that bounce or are forwarded to a successor who has no context.",
+      },
+      {
+        type: "paragraph",
+        text: "Check how your own tool handles this. Look at what happens to the contact record, whether the reply is counted in your reply rate, and whether the return date is captured anywhere. If auto-replies are inflating your reply rate, your reporting is wrong before you even start. This is a close relative of the problem with relying on open rates: a number that is easy to collect but does not reflect a person engaging with your message.",
+      },
+      {
+        type: "heading",
+        text: "What to do with each type",
+      },
+      {
+        type: "paragraph",
+        text: "Short-term absence is the simplest. Record the return date, pause the contact, and restart the sequence for a day or two after they are back. Do not send the next touch the morning they return, because that is when their inbox is at its worst. Midweek of their first week back tends to work better than Monday. If the sequence is already near the end, consider adding a single fresh touch rather than resuming at the point where you stopped, since the earlier messages will be buried under whatever accumulated while they were away.",
+      },
+      {
+        type: "paragraph",
+        text: "Long-term absence needs a different approach. Do not wait for the contact. Note the named cover, check whether they hold the relevant responsibility during the absence, and treat them as a separate prospect with their own sequence. Tag the original contact for a re-engagement date after the expected return, and keep the account active in the meantime.",
+      },
+      {
+        type: "paragraph",
+        text: "Departure replies are underused. A contact who has left is a signal that the role may be open or newly filled, which is one of the stronger reasons to approach an account. A new person in a role is often reviewing suppliers and processes, as covered in our post on new leadership hires as an outbound trigger. Find the replacement on LinkedIn or Companies House filings, remove the old contact from the list, and use the change itself as the context for the new approach. If the person who left has moved to another company, they may also be a prospect there, with a warm history of having heard from you.",
+      },
+      {
+        type: "callout",
+        text: "A departure notice is not a failed email. It is a free signal that an account has a vacancy or a new owner, and that your contact data is out of date.",
+      },
+      {
+        type: "heading",
+        text: "Treat redirects as referrals, carefully",
+      },
+      {
+        type: "paragraph",
+        text: "When an auto-reply names a colleague, it is tempting to email that person and say 'your colleague suggested I contact you'. Do not. The automated message was written for everyone who emails that address, not as a recommendation of you, and implying otherwise is the kind of small dishonesty buyers notice. Say instead that you were trying to reach the original contact about a specific problem and saw that the named colleague covers that area. That is true, it explains why you are writing, and it gives the new contact a reason to read.",
+      },
+      {
+        type: "paragraph",
+        text: "Check relevance before you send. A delegate named for urgent matters during a holiday often handles day-to-day operations and may not own the decision you want to influence. A redirect to a team or a generic mailbox is rarely worth following up directly. Use it as a clue to the right team name, then go to LinkedIn to find a named person.",
+      },
+      {
+        type: "heading",
+        text: "Shared mailboxes and system acknowledgements",
+      },
+      {
+        type: "paragraph",
+        text: "If you receive a ticketing acknowledgement or a gateway notice, the address you wrote to is a shared inbox. Messages sent there are read by whoever works the queue, and a cold sales email is usually closed as irrelevant. Treat this as a data quality problem, not a prospect response. Remove the address from your list, find a named individual, and review where the address came from. If your enrichment source regularly supplies generic addresses, fix that at source. This overlaps with the wider issue of contact data decay in outbound lists, where small errors compound over time.",
+      },
+      {
+        type: "heading",
+        text: "Build the process so it actually runs",
+      },
+      {
+        type: "paragraph",
+        text: "None of this works if it depends on an SDR reading every automated message by hand. Build a small routine around it and decide who owns each step.",
+      },
+      {
+        type: "list",
+        heading: "A workable routine:",
+        items: [
+          "Separate auto-replies from human replies in your reporting, so the reply rate only counts real responses.",
+          "Add a CRM field or tag for auto-reply type, return date and named cover, so the information is searchable and not buried in an email thread.",
+          "Review auto-replies once a day in a fixed block, not as they arrive, and assign each one a next action.",
+          "Schedule restarts and re-engagement dates as tasks in the CRM, with an owner, so they do not rely on memory.",
+          "Feed departures and bounces back to whoever maintains the list, so the same stale record is not reused next quarter.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If you run high volumes, some of this can be automated with rules in your sequencing tool or inbox, such as tagging messages containing return dates or the phrase 'no longer with'. Keep a human check on the redirects and departures, because the wording varies and a wrong automated action is worse than a delayed one.",
+      },
+      {
+        type: "heading",
+        text: "A note on timing around holiday periods",
+      },
+      {
+        type: "paragraph",
+        text: "Auto-replies cluster around school holidays, the Christmas and New Year shutdown and bank holiday weeks. If you notice a spike, resist the urge to keep sending through it. Messages sent into an absent inbox are rarely read in order when the person returns. Use the quiet weeks to clean the list, process the auto-replies you have collected and prepare restart dates, so the first week back is a focused one.",
+      },
+      {
+        type: "heading",
+        text: "What to measure",
+      },
+      {
+        type: "paragraph",
+        text: "Track a few simple numbers over time: the share of sent emails that produce an auto-reply, the split by type, and how many departure or redirect replies led to a new contact being added. You do not need external benchmarks. Your own trend is what matters. A rising proportion of departure notices points to ageing data. A high share of system acknowledgements points to a list built from generic addresses. A steady flow of redirects that never convert suggests the people named are not the buyers you want.",
+      },
+      {
+        type: "paragraph",
+        text: "Handled properly, the automated replies you currently delete will tell you which contacts to pause, which to replace, which accounts have changed and where your data is weakest. It costs a few minutes a day and makes every later touch more accurate.",
+      },
+    ],
+  },
+  {
     slug: "b2b-lead-routing-rules-round-robin-territory-account-ownership",
     category: "Sales Development",
     title: "Lead Routing Rules: How to Assign Leads Without Losing Pipeline",
