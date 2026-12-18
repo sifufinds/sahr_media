@@ -27,6 +27,117 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-direct-mail-physical-touches-outbound-sequences",
+    category: "Sales Development",
+    title: "Direct Mail in B2B Outbound: When a Physical Touch Earns Its Cost",
+    excerpt:
+      "Email, phone and LinkedIn are crowded; a physical touch is not. But postage, production and rep time add up fast. Here is how to decide which accounts justify a mailed touch, what to send, and where it belongs in the sequence.",
+    readTime: "7 min read",
+    date: "18 Dec 2026",
+    color: "#8B5CF6",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most outbound programmes run on three channels: email, phone and LinkedIn. Every SDR your prospect has ever ignored used the same three. A physical item arriving on a desk or at a reception is different simply because it is rare. That rarity is the whole case for direct mail in B2B, and it is also the trap: a rare channel stops being rare the moment everyone sends the same branded notebook with a templated note.",
+      },
+      {
+        type: "paragraph",
+        text: "This post is about using physical touches as a deliberate, limited part of an outbound sequence. It covers which accounts justify the cost, what to send, where in the cadence it belongs, and how to measure whether it did anything. It contains no benchmarks, because published response-rate figures for direct mail vary widely by vendor and method, and your own data will be more useful than anyone's average.",
+      },
+      {
+        type: "heading",
+        text: "Start with the economics, not the gift",
+      },
+      {
+        type: "paragraph",
+        text: "A mailed touch has a real unit cost: the item, packaging, postage or courier, the time to write and send it, and often a handling or fulfilment fee. Compare that with the cost of an email, which is close to zero. If you send physical items to a broad list, you will spend your budget on contacts who would have ignored an email and will ignore a parcel too.",
+      },
+      {
+        type: "paragraph",
+        text: "Work backwards from the value of a won account. If a typical first-year contract is worth several thousand pounds and your meeting-to-close rate is known, you can calculate roughly what one booked meeting is worth. A mailed touch is justified only if the account is valuable enough, and the probability of a meeting improves enough, that the extra spend is comfortably below that figure. For low-value accounts, that sum rarely works. For named strategic accounts, it often does.",
+      },
+      {
+        type: "heading",
+        text: "Which accounts qualify",
+      },
+      {
+        type: "list",
+        heading: "Use a physical touch only when most of these are true:",
+        items: [
+          "The account is in your top tier: high contract value, strong ICP fit, and a buying committee you have identified by name.",
+          "Digital channels have been tried and have produced nothing. A mailed item works best as a pattern interrupt after several unanswered emails and calls, not as a first touch.",
+          "You have a verified delivery route. A contact who works hybrid may never see a parcel sent to a head office. Confirm where they actually work, or send to a reachable address with their name and role clearly shown.",
+          "There is a specific reason to reach this person now: a trigger such as a new leadership hire, a funding round, a contract win or a platform change. A parcel with no reason attached is just a gift.",
+          "You can follow it up within days. An item that arrives with no coordinated email or call behind it wastes most of its value.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "What to send",
+      },
+      {
+        type: "paragraph",
+        text: "The item matters less than its relevance. A generic branded gift tells the recipient you ran a campaign. An item connected to something you know about them tells them you did your research. Paper works well in B2B because it is cheap, easy to deliver and can carry actual content.",
+      },
+      {
+        type: "list",
+        heading: "Options that tend to hold up:",
+        items: [
+          "A short, personally written note referencing a specific fact about their business, with a clear and modest ask. Handwritten is better than printed if you can sustain the volume.",
+          "A one-page printed insight about their sector or a problem they own, such as a simple annotated diagram of how teams like theirs handle a process, rather than a brochure.",
+          "A small item tied to their world. For a construction contractor, that might be something practical for site or office use; for a SaaS marketing lead, something relating to a campaign they ran. Avoid anything that looks like a promotional giveaway.",
+          "A printed version of a piece you have already emailed, with a handwritten line on top. It acknowledges the earlier touches rather than pretending they did not happen.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Avoid anything that could read as an inducement. Many UK organisations, particularly in the public sector, housing, healthcare and large corporates, have gifts and hospitality policies, and some procurement and compliance teams will refuse or report items of more than token value. If you are targeting those sectors, keep the item inexpensive and informational, and check the buyer's published policy where one exists.",
+      },
+      {
+        type: "heading",
+        text: "Where it fits in the sequence",
+      },
+      {
+        type: "paragraph",
+        text: "Place the physical touch in the middle of a sequence, after the contact has seen your name a few times but before you decide to stop. By then, recognition does some of the work for you. A typical shape is: two or three emails and a LinkedIn connection request, then a call attempt, then the mailed item timed to arrive on a known day, then an email and a call two to three days after the expected delivery.",
+      },
+      {
+        type: "paragraph",
+        text: "The follow-up is where the value is realised. A short email that says you sent something and asks a single question gives the prospect an easy way to respond. Do not ask whether they received it; ask the question the item was designed to prompt. If you track delivery, use it to time the follow-up, not to claim the item was opened.",
+      },
+      {
+        type: "heading",
+        text: "Keep it compliant",
+      },
+      {
+        type: "paragraph",
+        text: "Sending to a named individual at their business address is still processing personal data, so UK GDPR applies even though PECR's rules on electronic marketing do not govern post in the same way. Use a legitimate interest basis you have actually assessed, source addresses from legitimate places, honour any request to stop receiving mail and record it. For sole traders and partnerships, where the business address may also be a home address, be more cautious. This is general guidance rather than legal advice; if you plan a sizeable mailing, check it with someone qualified.",
+      },
+      {
+        type: "heading",
+        text: "How to tell whether it worked",
+      },
+      {
+        type: "paragraph",
+        text: "Direct mail is easy to credit and hard to prove. A meeting booked a week after a parcel might have come from the email that followed it. To get a usable answer, keep a simple control: for a group of similar top-tier accounts, run the same sequence with and without the physical touch, and compare meetings booked and opportunities created over a fixed window. The sample will be small, so treat the result as directional and repeat it before you scale spend.",
+      },
+      {
+        type: "list",
+        heading: "Record these for every mailed account:",
+        items: [
+          "The date sent, the expected delivery date and the item type.",
+          "The follow-up email and call dates relative to delivery.",
+          "Whether a reply, meeting or opportunity followed within a fixed window you set in advance, such as 21 days.",
+          "The all-in cost per account, so you can calculate cost per meeting and compare it with your other channels.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "Treat a physical touch as a scarce, targeted tool for named accounts you cannot reach by other means. Tie it to a real trigger, keep the item relevant and modest, follow up within days, and measure it against a control group. If it does not beat your digital-only sequence on cost per meeting, stop sending it.",
+      },
+    ],
+  },
+  {
     slug: "b2b-out-of-office-auto-reply-outbound-intelligence",
     category: "Sales Development",
     title: "Out-of-Office and Auto-Replies: The Outbound Intelligence Most SDRs Delete",
