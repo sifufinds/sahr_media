@@ -27,6 +27,125 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-lead-routing-rules-round-robin-territory-account-ownership",
+    category: "Sales Development",
+    title: "Lead Routing Rules: How to Assign Leads Without Losing Pipeline",
+    excerpt:
+      "Most teams set up round robin once and never revisit it. Here is how routing models differ, where each one breaks, and how to build ownership, timing and fallback rules that stop leads falling between reps.",
+    readTime: "6 min read",
+    date: "18 Dec 2026",
+    color: "#6366F1",
+    content: [
+      {
+        type: "paragraph",
+        text: "Lead routing is the rule set that decides which rep gets which lead. Most teams set it up once, usually as a round robin because it feels fair, and never look at it again. Then reps complain that their leads are poor, pipeline from certain segments goes quiet, and nobody can say why. Routing is rarely the first thing a sales leader suspects, but it quietly shapes who talks to which buyer, how fast they respond, and whether anyone feels accountable for the outcome.",
+      },
+      {
+        type: "paragraph",
+        text: "This post covers the main routing models, what each one breaks, and a practical way to choose rules that fit a small-to-mid-sized B2B outbound and inbound motion.",
+      },
+      {
+        type: "heading",
+        text: "What routing is actually deciding",
+      },
+      {
+        type: "paragraph",
+        text: "A routing rule answers three questions at once. Who owns this lead? How quickly must they act? And what happens if they do not? Most teams only think about the first. The second and third are where pipeline leaks, because a lead assigned to a rep who is on holiday, overloaded, or simply uninterested is effectively unassigned, but it looks owned in the CRM.",
+      },
+      {
+        type: "paragraph",
+        text: "It also helps to separate two kinds of leads, because they need different logic. Inbound leads arrive without warning and lose value fast, so routing for them is mainly about speed and fit. Outbound accounts are chosen by you in advance, so routing for them is mainly about coverage, ownership and avoiding two reps contacting the same buyer.",
+      },
+      {
+        type: "heading",
+        text: "The four common routing models",
+      },
+      {
+        type: "list",
+        heading: "Pick the model that matches the problem you actually have:",
+        items: [
+          "Round robin: leads are dealt out in turn. It is simple and perceived as fair, but it ignores rep skill, segment knowledge, and current workload. A rep with a full queue gets the same next lead as a rep with an empty one.",
+          "Territory or segment based: leads go to the rep who owns the region, industry, or company size band. It builds deep knowledge of a segment and gives clean ownership, but it creates uneven volume. One territory can be flooded while another is starved.",
+          "Skills or role based: leads are matched to the rep best suited, for example someone who has sold into construction contractors for the construction-sector leads. It improves conversations, but it needs reliable data on the lead to work, and it concentrates risk in a few people.",
+          "Account based: every contact at a named account routes to the account's owner. This is the only model that reliably prevents two reps emailing the same buying committee, and it is the natural fit for ABM and named-account outbound.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Most workable setups combine them. A typical pattern is account-based routing for named accounts first, then territory or segment rules for everything else, with round robin used only as the final tiebreaker inside a segment.",
+      },
+      {
+        type: "heading",
+        text: "Where round robin goes wrong",
+      },
+      {
+        type: "paragraph",
+        text: "Round robin fails in three predictable ways. First, it treats all leads as equal when they are not. A senior buyer from a target account and a student downloading a template are not the same, yet they can land with the same rep in the same order. Second, it hides performance differences: if one rep converts leads well and another does not, round robin spreads the leads evenly and makes the gap look like a lead quality problem. Third, it punishes responsiveness. The rep who works their queue promptly gets no reward, and the rep who sits on leads gets no consequence.",
+      },
+      {
+        type: "paragraph",
+        text: "If you keep round robin, add guardrails: a cap on open leads per rep, an availability toggle for holidays and sickness, and a weighting so higher-fit leads go to the reps best placed to work them.",
+      },
+      {
+        type: "heading",
+        text: "Set response expectations and a fallback",
+      },
+      {
+        type: "paragraph",
+        text: "A rule that assigns a lead without a clock is only half a rule. For each lead type, define a time to first action and a fallback owner. For inbound demo requests that might be measured in minutes. For a lower-intent content download it might be a working day. If the first rep has not logged an attempt by then, the lead should automatically reassign or alert a manager.",
+      },
+      {
+        type: "list",
+        heading: "A minimal fallback design:",
+        items: [
+          "A first-touch deadline per lead type, visible to the rep on the record.",
+          "An automatic alert to the rep and their manager when the deadline passes with no logged activity.",
+          "Reassignment to a pool or second rep after a second deadline, with the original rep notified.",
+          "A rule that reassigned leads keep their full activity history, so the new owner does not start cold.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "The goal of a fallback is not to punish reps. It is to make sure a lead never sits in the gap between assignment and action, which is where most routed leads quietly die.",
+      },
+      {
+        type: "heading",
+        text: "Avoid the duplicate and conflict problems",
+      },
+      {
+        type: "paragraph",
+        text: "Routing breaks down fastest when the same company enters the system through more than one door. A prospect fills in a form while an SDR is mid-sequence with their colleague. If routing treats these as separate leads, two reps can end up contacting the same account, and the buyer notices. Matching on company domain rather than just contact email, and routing new contacts to the existing account owner, solves most of this.",
+      },
+      {
+        type: "paragraph",
+        text: "You also need a clear rule for who wins when an inbound lead arrives at an account an SDR is already working. A common approach is that the account owner keeps the lead, with the inbound activity flagged as a strong signal to act on. Whatever you choose, write it down, because disputes over ownership cost more morale than almost any other sales operations issue, especially when commission or quota credit depends on it.",
+      },
+      {
+        type: "heading",
+        text: "A practical way to choose your rules",
+      },
+      {
+        type: "paragraph",
+        text: "Start from the failure you can see. If speed is the issue, prioritise availability checks and fallbacks. If conversations are weak in a specific sector, move to segment or skills routing for that sector. If buyers complain about duplicate contact, fix account-level matching before anything else.",
+      },
+      {
+        type: "list",
+        heading: "A simple review process:",
+        items: [
+          "List your lead sources and note how each is currently assigned.",
+          "Sample a few weeks of leads and check how long each took to get a first touch, and whether any were never touched at all.",
+          "Compare conversion by rep and by segment, paying attention to whether differences track rep skill or lead mix.",
+          "Change one rule at a time and review after a full cycle, so you can see what the change did.",
+          "Put the rules in a single shared document and revisit it whenever headcount, territories, or target segments change.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Routing is not glamorous, but it is one of the few levers that affects every lead you generate. Spending an afternoon making ownership, timing and fallbacks explicit is usually cheaper than buying more leads to compensate for the ones you lose in assignment.",
+      },
+    ],
+  },
+  {
     slug: "b2b-cold-outreach-timing-day-hour-sequence-send-time",
     category: "Sales Development",
     title: "Cold Outreach Timing: Why Day and Hour Matter Less Than You Think",
