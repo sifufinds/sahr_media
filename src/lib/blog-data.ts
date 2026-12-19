@@ -27,6 +27,124 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-no-decision-losses-status-quo-competitor",
+    category: "B2B Growth",
+    title: "Your Biggest Competitor Is 'No Decision': How to Beat the Status Quo",
+    excerpt:
+      "Many stalled deals are not lost to a rival vendor. They die because the buyer does nothing. Here is how to spot status-quo risk early, build a cost-of-inaction case, and give buyers a safe, small first step.",
+    readTime: "7 min read",
+    date: "19 Dec 2026",
+    color: "#DC2626",
+    content: [
+      {
+        type: "paragraph",
+        text: "Win-loss reviews tend to focus on named competitors: who beat us, on price or on features. But ask any sales leader to look honestly at their stalled pipeline and a different pattern appears. The prospect was interested, the demo went well, the proposal was sent, and then nothing. No rival won. The buyer simply kept things as they were.",
+      },
+      {
+        type: "paragraph",
+        text: "This post is about treating 'no decision' as a competitor in its own right, with its own causes and its own counter-moves. It contains no benchmarks. Published figures on no-decision rates vary by source, segment and definition, so the useful exercise is to measure it in your own CRM, not to borrow someone else's number.",
+      },
+      {
+        type: "heading",
+        text: "Why buyers choose to do nothing",
+      },
+      {
+        type: "paragraph",
+        text: "Doing nothing feels safe. Changing a system, a supplier or a process creates visible risk for the person who sponsors it, while the cost of the current situation is spread across the business and rarely lands on one desk. Understanding which version of inertia you face tells you what to do about it.",
+      },
+      {
+        type: "list",
+        heading: "The common causes of a no-decision outcome:",
+        items: [
+          "The problem is real but not urgent. It hurts a little every week, so it never beats the things that hurt a lot this week.",
+          "The buying group disagrees. One person wants the change, another is neutral, a third owns the current process and quietly resists. Nobody wants to force the argument.",
+          "The cost of the current state is invisible. Nobody has put a number on the wasted hours, missed tenders or leaked leads, so the investment looks like pure spend.",
+          "The change looks too big. Implementation, migration, retraining and contract length make the first step feel like a commitment to the whole journey.",
+          "The champion lacks the means to sell internally. They believe in the idea but cannot explain it to finance or a director in a way that survives a short meeting.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Spot status-quo risk before the proposal",
+      },
+      {
+        type: "paragraph",
+        text: "By the time a deal goes quiet after a proposal, most of the damage is done. The warning signs appear in discovery. Reps who only listen for pain miss the more important question: what happens if this company does nothing for the next twelve months, and who would notice?",
+      },
+      {
+        type: "list",
+        heading: "Questions that expose inertia early:",
+        items: [
+          "What have you already tried to fix this, and why did it not stick?",
+          "When did this become a problem, and what has changed that makes it worth solving now?",
+          "If nothing changed over the next year, what would that cost, and who would feel it first?",
+          "Who else needs to be comfortable with this, and who might prefer to leave things alone?",
+          "Is there a date or event this has to be fixed by, such as a contract renewal, a bid deadline or a financial year-end?",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "An answer such as 'it has been like this for years and we cope' is a status-quo flag. So is a prospect who cannot name a consequence, a deadline or an owner. Record these in the CRM as a risk, not as a positive buying signal. A deal with strong interest and no compelling event should be forecast more cautiously than one with a smaller problem and a hard date.",
+      },
+      {
+        type: "heading",
+        text: "Build a cost-of-inaction case with their numbers",
+      },
+      {
+        type: "paragraph",
+        text: "Most proposals describe the return on buying. Fewer describe the cost of not buying, and that is the comparison the buyer is actually making. A cost-of-inaction case is built from the prospect's own inputs, gathered in discovery, not from industry averages you cannot verify.",
+      },
+      {
+        type: "paragraph",
+        text: "Keep the arithmetic simple enough that your champion can repeat it unaided. If a sales team spends a set number of hours a week on a manual task, multiply by a loaded hourly cost the prospect agrees with. If a construction firm misses a share of the tenders it is invited to because nobody has capacity to bid, estimate the value of one won tender and let them choose the share. Present ranges, label every assumption, and ask the prospect to correct the figures. Numbers they have corrected become numbers they believe.",
+      },
+      {
+        type: "paragraph",
+        text: "Do not exaggerate. A cost-of-inaction figure that a finance director finds implausible damages the whole proposal. A modest, defensible number beats a dramatic one every time.",
+      },
+      {
+        type: "heading",
+        text: "Make the first step small and reversible",
+      },
+      {
+        type: "paragraph",
+        text: "If the perceived risk is the barrier, reduce the risk, not the price. Offer a first step that is bounded in time, scope and commitment: a pilot with agreed success criteria, a single team or site rather than the whole business, a shorter initial term, or a paid diagnostic that produces a plan they can use whether or not they continue.",
+      },
+      {
+        type: "paragraph",
+        text: "Define success before the pilot starts and write it down: what will be measured, by whom, over what period, and what decision follows. A pilot without an agreed decision point is just a slower route to no decision. For a longer treatment of structuring these, see our post on pilots and proofs of concept.",
+      },
+      {
+        type: "heading",
+        text: "Equip the champion and widen the group",
+      },
+      {
+        type: "paragraph",
+        text: "Many no-decision outcomes happen in meetings you are not in. Your champion has to carry the case without you, so give them something short and reusable: a one-page summary of the problem in the company's own words, the cost of inaction, the proposed first step and the risks with their mitigations. Write it so a person who missed every call could follow it in two minutes.",
+      },
+      {
+        type: "paragraph",
+        text: "Then reduce your dependence on one person. Ask who else will be affected, and offer to speak with them directly. The sceptic who owns the current process is often easier to win by acknowledging what works today than by ignoring them. Deals that rely on a single enthusiast tend to fail quietly when that person is busy, moves role or loses an internal argument.",
+      },
+      {
+        type: "heading",
+        text: "Know when to stop chasing",
+      },
+      {
+        type: "paragraph",
+        text: "Some prospects will never decide, and a pipeline full of them gives a false sense of coverage. Set an explicit rule: if a deal has no agreed next step with a date, no identified compelling event and no response after a defined number of attempts, move it out of the active forecast and into a nurture track. Closing it as 'no decision' with a recorded reason is more useful than leaving it open for another quarter.",
+      },
+      {
+        type: "paragraph",
+        text: "Those recorded reasons are data. After a quarter, review the closed no-decision deals together. If most share a cause, such as no compelling event or a buying group that never met, fix the qualification step that let them in.",
+      },
+      {
+        type: "callout",
+        text: "Treat inertia as a competitor. Probe for status-quo risk in discovery, put a defensible cost on doing nothing using the prospect's own numbers, offer a small and reversible first step with agreed success criteria, and give your champion a case they can carry without you. Then disqualify honestly when none of it takes hold.",
+      },
+    ],
+  },
+  {
     slug: "b2b-direct-mail-physical-touches-outbound-sequences",
     category: "Sales Development",
     title: "Direct Mail in B2B Outbound: When a Physical Touch Earns Its Cost",
