@@ -27,6 +27,144 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-outbound-suppression-lists-do-not-contact-hygiene",
+    category: "Lead Qualification",
+    title: "Suppression Lists in B2B Outbound: Who You Should Never Contact Again",
+    excerpt:
+      "Most outbound teams spend their effort on who to contact and almost none on who to exclude. A working suppression list protects your reputation, your customers and your compliance position. Here is how to build and maintain one.",
+    readTime: "7 min read",
+    date: "19 Dec 2026",
+    color: "#059669",
+    content: [
+      {
+        type: "paragraph",
+        text: "Every outbound team has a target list. Far fewer have a deliberate list of people and companies they must not contact. The gap shows up in small, embarrassing ways: a sequence lands in the inbox of a customer who renewed last week, an SDR emails someone who asked to be removed in March, or two reps work the same account from different tools without knowing it.",
+      },
+      {
+        type: "paragraph",
+        text: "A suppression list is the fix. It is a maintained set of contacts, domains and companies that are excluded from all outbound, checked automatically before anything is sent. This post covers what belongs on it, where the data comes from, and how to make the check unavoidable rather than optional. It contains no benchmarks, because the value here is in the process, not in a borrowed number.",
+      },
+      {
+        type: "heading",
+        text: "What a suppression list is for",
+      },
+      {
+        type: "paragraph",
+        text: "It does three jobs. First, it protects relationships: current customers, open opportunities and partners should not receive cold outreach written for strangers. Second, it protects deliverability: repeatedly mailing addresses that bounce, complain or never engage damages your sending reputation for everyone else on the domain. Third, it protects you legally and reputationally, because people who object to marketing need that objection honoured reliably, not on a best-effort basis.",
+      },
+      {
+        type: "heading",
+        text: "The categories that belong on it",
+      },
+      {
+        type: "paragraph",
+        text: "Treat these as separate lists with different rules, because the reason for exclusion determines how long it lasts and who can override it.",
+      },
+      {
+        type: "list",
+        heading: "A practical set of suppression categories:",
+        items: [
+          "Opt-outs and objections: anyone who replied 'remove me', clicked unsubscribe, or told an SDR on a call not to contact them. These are permanent and should be suppressed at the email-address level and, where sensible, at the person level across all their addresses.",
+          "Current customers: excluded from cold sequences entirely. If you want to reach them about expansion, that is an account management or upsell motion with its own messaging.",
+          "Open opportunities and active conversations: anyone in a live deal or an active email thread. A cold step landing in the middle of a negotiation looks careless.",
+          "Hard bounces and invalid addresses: remove them promptly. Continuing to send to dead addresses is one of the quickest ways to harm sender reputation.",
+          "Spam complaints: where your tools report a complaint, treat it as a permanent opt-out.",
+          "Competitors, and companies you have decided not to sell to: for example, firms outside your ICP, sectors you cannot serve, or accounts with a known conflict.",
+          "Recently contacted contacts: a time-based cooling-off rule, so a person who has just finished a sequence, or has been contacted by a colleague, is not picked up again immediately.",
+          "Do-not-call and role-based addresses where policy requires it: for example generic mailboxes you have chosen not to target, or numbers registered on a screening service.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Person-level versus domain-level suppression",
+      },
+      {
+        type: "paragraph",
+        text: "The level at which you suppress matters. An individual who opts out should be blocked everywhere you hold them, including old imports and alternative addresses, not only the address they happened to reply from. A domain-level block is a heavier tool, appropriate when a company has told you to stop contacting anyone there, when they are a customer, or when they are a competitor.",
+      },
+      {
+        type: "paragraph",
+        text: "Be careful with domain blocks applied too broadly. Blocking a whole domain because one person objected removes colleagues who never asked to be excluded, and it can quietly shrink a good market. Default to person-level for objections, and use domain-level only for a clear company-wide reason, recorded alongside the decision.",
+      },
+      {
+        type: "heading",
+        text: "A note on UK compliance",
+      },
+      {
+        type: "paragraph",
+        text: "In the UK, the rules on electronic marketing sit in PECR alongside UK GDPR, and they distinguish between corporate subscribers and individual subscribers such as sole traders and some partnerships. Under UK GDPR, an individual has a right to object to direct marketing, and that objection must be honoured. A reliable suppression list is how you demonstrate that you act on it. We cover the wider rules in our guide to UK B2B cold outreach and GDPR/PECR compliance; this post is not legal advice, so take specific questions to your data protection lead or a solicitor.",
+      },
+      {
+        type: "heading",
+        text: "Where the suppression data comes from",
+      },
+      {
+        type: "paragraph",
+        text: "The list is only as good as its inputs, and those inputs live in several places that rarely talk to each other. Map them once, then connect them.",
+      },
+      {
+        type: "list",
+        heading: "The usual sources to consolidate:",
+        items: [
+          "Your CRM: customer status, open opportunities, closed-lost reasons that say 'do not contact', and any 'opted out' field.",
+          "Your sending tool: unsubscribes, bounces and complaint data for every domain and mailbox you use.",
+          "Reply handling: manual opt-outs buried in inbox threads, which are the ones most often missed. Someone must read replies and log the request the same day.",
+          "SDR call notes and LinkedIn conversations: a 'please don't contact me again' on a call or in a message counts exactly as much as an unsubscribe click.",
+          "Finance and account management: customers, partners and anyone on a contract hold that sales may not know about.",
+          "Previous agencies, tools and imported lists: old data that arrives with its own history of exclusions, which is easy to lose in a migration.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Make the check automatic",
+      },
+      {
+        type: "paragraph",
+        text: "A suppression list that depends on SDRs remembering to check it will fail on a busy Friday. Build the check into the workflow so that a suppressed contact cannot be enrolled in the first place.",
+      },
+      {
+        type: "list",
+        heading: "Ways to make suppression structural:",
+        items: [
+          "Use a single source of truth. One master suppression table, in the CRM or a shared sheet synced to it, that every sending tool reads from.",
+          "Check at enrolment, not just at send. A contact blocked at the point of adding them to a sequence never reaches a rep's queue.",
+          "Re-check before each step in long sequences. A prospect can become a customer or opt out between step one and step four.",
+          "Run a match on every new list import against the suppression list before it touches the CRM, using both email and a normalised company name or domain.",
+          "Give opt-outs a same-day processing rule, with a named owner. Do not let them wait for a weekly clean-up.",
+          "Limit who can remove someone from the list. Reps should be able to add freely and remove only with a recorded reason and an approver.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Maintain it, and audit it",
+      },
+      {
+        type: "paragraph",
+        text: "Suppression data decays and drifts like any other data. People change jobs, companies are acquired, and a customer who churned two years ago may now be a legitimate prospect again. Decide in advance which categories are permanent and which expire. Opt-outs and complaints should not expire. Customer status, open-opportunity status and cooling-off periods should update automatically as the underlying records change.",
+      },
+      {
+        type: "paragraph",
+        text: "Audit it quarterly with a simple test: take a sample of recent sends and check whether any went to someone who should have been suppressed. Take a sample of recent opt-out requests and trace each one to the list, confirming it was processed and how quickly. Any miss points to a broken input, a missing source or a manual step that needs automating.",
+      },
+      {
+        type: "paragraph",
+        text: "Keep the records proportionate. You need enough to honour the request, such as the address and the date and reason, without keeping more personal data than necessary. This is an area where holding the minimum is the safer position.",
+      },
+      {
+        type: "heading",
+        text: "Handle the exceptions deliberately",
+      },
+      {
+        type: "paragraph",
+        text: "Sometimes a legitimate business reason will tempt someone to override the list: a former customer is now at a new company, a bounced contact has a new address, or a long-ago opt-out would be useful to reverse. Set a rule for each. A person who objected to marketing should not be re-added because they changed employer. A bounced address should only be replaced with a verified new one for the same role, not guessed. If a prospect later contacts you themselves, that is an inbound conversation and is handled as such, not as permission to resume cold sequences.",
+      },
+      {
+        type: "callout",
+        text: "Outbound discipline is as much about who you leave out as who you target. Keep one master suppression list fed from your CRM, sending tools, inbox replies and call notes, check it at enrolment and before every step, process opt-outs the same day, and audit it each quarter. It is a small piece of operational hygiene that protects deliverability, customer relationships and your compliance position at once.",
+      },
+    ],
+  },
+  {
     slug: "b2b-no-decision-losses-status-quo-competitor",
     category: "B2B Growth",
     title: "Your Biggest Competitor Is 'No Decision': How to Beat the Status Quo",
