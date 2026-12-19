@@ -27,6 +27,145 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-saas-security-questionnaires-deal-stalls-sales-process",
+    category: "SaaS Lead Generation",
+    title: "Security Questionnaires in B2B SaaS Sales: How to Stop Them Stalling Your Deals",
+    excerpt:
+      "A security questionnaire can add weeks to a deal that looked ready to close. The teams that handle them well treat them as a sales process to plan for, not an admin task that appears at the last minute.",
+    readTime: "7 min read",
+    date: "19 Dec 2026",
+    color: "#6366F1",
+    content: [
+      {
+        type: "paragraph",
+        text: "The champion is keen, the commercial terms are agreed, and then an email arrives from the buyer's information security team with a spreadsheet attached. It has a few hundred questions about encryption, access control, sub-processors and incident response. Nobody on the sales side owns it, the engineers are busy, and the close date quietly moves to next quarter.",
+      },
+      {
+        type: "paragraph",
+        text: "This is one of the most predictable ways a SaaS deal stalls, and one of the least managed. This post sets out how to treat security review as a stage in your sales process: how to spot it early, how to prepare so you are not starting from scratch, and how to keep the deal moving while the review runs. It contains no benchmarks, because the fixes here are about process, not borrowed numbers.",
+      },
+      {
+        type: "heading",
+        text: "Why security review stalls deals",
+      },
+      {
+        type: "paragraph",
+        text: "The delay is rarely the questionnaire itself. It is what surrounds it. The questions have to be routed to people who understand the answers, those people have other priorities, and the answers then go to a reviewer on the buyer's side who has their own queue. Each handoff adds days, and none of it is visible in your CRM unless you make it visible.",
+      },
+      {
+        type: "paragraph",
+        text: "There is also a structural reason it lands late. The people who champion your product are usually the business users. The security reviewer is a separate stakeholder with the power to say no, often meeting your company for the first time at the end of the process. If you have only ever sold to the champion, the review can feel like an ambush even though the buyer's process has always included it.",
+      },
+      {
+        type: "heading",
+        text: "Find out about it in discovery, not at the end",
+      },
+      {
+        type: "paragraph",
+        text: "The simplest fix is to ask early. Security and procurement requirements should be part of your discovery and qualification questions, alongside budget, timeline and decision process. A deal where you do not know the buyer's review requirements is a deal with an unknown stage in it.",
+      },
+      {
+        type: "list",
+        heading: "Questions worth asking before the proposal stage:",
+        items: [
+          "Does your organisation run a formal security or vendor risk review for new software suppliers, and who owns it?",
+          "Does it use a standard questionnaire, a custom one, or a third-party assessment platform?",
+          "Will the review involve our certifications, a call with your security team, or evidence such as penetration test summaries?",
+          "Is there a data protection impact assessment, or a data processing agreement, that needs to be completed alongside it?",
+          "From your experience with previous suppliers, how long does this normally take from submission to sign-off?",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The last question is the useful one. Your champion has usually watched other vendors go through it, and their answer lets you put a realistic date on the stage rather than assuming it will be quick.",
+      },
+      {
+        type: "heading",
+        text: "Build the answer library before you need it",
+      },
+      {
+        type: "paragraph",
+        text: "Most questionnaires ask variations of the same questions. Teams that handle them well keep a maintained set of approved answers, so a new questionnaire is mostly a matching exercise rather than a research project. Who writes and approves the answers matters more than the tool you store them in.",
+      },
+      {
+        type: "list",
+        heading: "What a usable security pack contains:",
+        items: [
+          "Approved answers to the common questions on data hosting location, encryption, access controls, backup and recovery, and incident response, each with a named owner who reviews it on a schedule.",
+          "Current certification evidence, where you hold it: for example ISO 27001, SOC 2 reports or Cyber Essentials certification. Only claim what you hold, and state the scope accurately.",
+          "A summary of your most recent independent penetration test, in a form you are allowed to share, usually under NDA.",
+          "A current list of sub-processors and where they process data, plus your standard data processing agreement.",
+          "A short security overview document that a non-technical reviewer can read before the first call.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "Accuracy beats speed here. A questionnaire is a signed statement about your company. An answer that overstates your controls to save a day can become a contractual problem later, so route anything uncertain to the person who owns it rather than guessing.",
+      },
+      {
+        type: "heading",
+        text: "Assign an owner and run it as a project",
+      },
+      {
+        type: "paragraph",
+        text: "Someone on your side needs to own the questionnaire from the moment it arrives. In smaller companies that is often a founder or a head of engineering; in larger ones it may be a security or compliance lead supported by a sales engineer. The account executive should not be the one answering technical questions, but they should be the one tracking progress and keeping the buyer informed.",
+      },
+      {
+        type: "paragraph",
+        text: "Treat it like any other deal milestone. Acknowledge receipt the same day, state when you will return it, and put that date in your CRM as a next step. Return a complete first pass rather than drip-feeding partial answers, and flag in advance any question where your answer is a partial or a no, with an explanation of your compensating controls. Reviewers tend to trust a vendor that is candid about a gap more than one whose answers look too tidy.",
+      },
+      {
+        type: "heading",
+        text: "Keep the deal alive while the review runs",
+      },
+      {
+        type: "paragraph",
+        text: "Review time is often dead time for the commercial conversation, and deals lose momentum in it. Use the wait deliberately.",
+      },
+      {
+        type: "list",
+        heading: "Things to keep moving in parallel:",
+        items: [
+          "Commercials and contract drafting, so legal and procurement are not waiting on security and then starting from zero.",
+          "Implementation planning with the champion, so the deal has a credible go-live date to protect.",
+          "A direct introduction between your security owner and theirs. A short call often resolves questions that would take several email rounds.",
+          "Updating your champion on status each week, so they can chase the review internally on your behalf.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Use the same material in outbound",
+      },
+      {
+        type: "paragraph",
+        text: "A ready security pack is also a sales asset. When prospects in regulated or security-conscious sectors ask about compliance, being able to send a clear overview in the first exchange removes a common reason to delay a meeting. It also lets your SDRs and AEs answer the basic questions confidently rather than saying they will check with the team.",
+      },
+      {
+        type: "paragraph",
+        text: "Close the loop internally as well. Keep a note of which questions caused delays or lost deals, and feed them back to product and engineering. If one control keeps drawing a negative response from buyers, that is a roadmap input, not just a sales annoyance.",
+      },
+      {
+        type: "heading",
+        text: "A short checklist",
+      },
+      {
+        type: "list",
+        items: [
+          "Security and procurement requirements are asked about in discovery and recorded in the CRM.",
+          "An approved answer library exists, with named owners and a review schedule.",
+          "Certification claims match what you actually hold, with accurate scope.",
+          "One person owns each questionnaire from receipt to return, with a committed date.",
+          "Commercial and implementation work continues in parallel with the review.",
+          "Delays and recurring objections are fed back to product and engineering.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Security review will not disappear from SaaS sales, and the buyers who run it carefully are usually the ones worth winning. The teams that lose the least time to it are the ones that planned for the stage before the spreadsheet arrived.",
+      },
+    ],
+  },
+  {
     slug: "b2b-outbound-suppression-lists-do-not-contact-hygiene",
     category: "Lead Qualification",
     title: "Suppression Lists in B2B Outbound: Who You Should Never Contact Again",
