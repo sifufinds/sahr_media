@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "b2b-customer-reference-calls-late-stage-deals",
   "b2b-saas-security-questionnaires-deal-stalls-sales-process",
   "b2b-outbound-suppression-lists-do-not-contact-hygiene",
   "b2b-no-decision-losses-status-quo-competitor",

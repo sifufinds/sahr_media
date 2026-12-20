@@ -27,6 +27,178 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-customer-reference-calls-late-stage-deals",
+    category: "Sales Development",
+    title: "Customer Reference Calls in B2B Sales: How to Run Them Without Stalling the Deal",
+    excerpt:
+      "A request for a customer reference is a buying signal, but it is also a common place for deals to lose momentum. Here is how to choose, brief and time references so they help you close.",
+    readTime: "7 min read",
+    date: "20 Dec 2026",
+    color: "#10B981",
+    content: [
+      {
+        type: "paragraph",
+        text: "A buyer who has sat through your demos, read your proposal and cleared security review will often ask one more thing before signing: can we speak to a customer? It is a good sign. It means the deal is real and the buyer is trying to get comfortable, not looking for a reason to walk away.",
+      },
+      {
+        type: "paragraph",
+        text: "It is also a stage that most teams improvise. The AE scrambles for whichever customer is friendliest, sends a quick introduction, and hopes. Sometimes it works. Sometimes the reference is a poor match, the call goes sideways, or the request sits unanswered for two weeks while the deal cools. This post sets out how to run reference calls as a deliberate part of the sales process.",
+      },
+      {
+        type: "heading",
+        text: "What the buyer is actually trying to learn",
+      },
+      {
+        type: "paragraph",
+        text: "A reference call is not a repeat of your pitch. The buyer already has your claims. They want to test them with someone who has no incentive to sell, and they usually have a short list of worries they have not voiced to you.",
+      },
+      {
+        type: "list",
+        heading: "Questions buyers are usually trying to answer:",
+        items: [
+          "Does this work in a company like ours, with our size, systems and team?",
+          "Was implementation as smooth as the vendor described, and who did the work on the customer side?",
+          "What happens when something goes wrong, and how does the vendor behave?",
+          "Is the person using it day to day happy, or only the person who signed the contract?",
+          "What would the reference customer do differently if they bought again?",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Understanding this changes how you prepare. You are not trying to script a good review. You are trying to make sure the person on the other end can answer these questions honestly and that the honest answers are ones you can live with.",
+      },
+      {
+        type: "heading",
+        text: "Match the reference to the buyer, not to your best logo",
+      },
+      {
+        type: "paragraph",
+        text: "The most common mistake is offering your most impressive customer. A large, well-known account is flattering, but if the prospect is a 60-person firm with one operations lead, a reference from a business ten times their size answers none of their questions. They will quietly conclude that your product is built for someone else.",
+      },
+      {
+        type: "paragraph",
+        text: "Match on the things that shape the experience of using the product:",
+      },
+      {
+        type: "list",
+        items: [
+          "Company size and team structure, so the workload and staffing picture is comparable.",
+          "Sector, particularly where regulation or sector-specific systems affect implementation. In UK construction, for example, a contractor will want to hear from another contractor, not a software firm.",
+          "The use case and the integrations involved.",
+          "The role of the person on the call. A finance director wants to hear from a finance director.",
+          "How long they have been a customer. A reference with a year or more of usage can speak to life after the launch, which a recent customer cannot.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If you do not have a close match, say so. Offer the nearest one and tell the buyer where it differs. A buyer will forgive an imperfect match far more readily than they will forgive discovering it halfway through the call.",
+      },
+      {
+        type: "heading",
+        text: "Build a reference programme before you need it",
+      },
+      {
+        type: "paragraph",
+        text: "Asking a customer for a reference at the moment a deal needs one puts pressure on both sides. A better approach is to recruit references deliberately and keep a small, current bench.",
+      },
+      {
+        type: "list",
+        heading: "What a workable bench looks like:",
+        items: [
+          "A named owner, usually in customer success or the sales leader, who manages the list. References should not be left to individual reps to chase.",
+          "Customers who have said yes in advance, with a note of what they are happy to discuss and what is off limits.",
+          "A record of when each reference was last used. Overusing a single friendly customer is the quickest way to lose them.",
+          "Coverage across your main segments, so you are not choosing between a poor match and no reference at all.",
+          "A way of saying thank you that is proportionate and fits the customer's own policies. Some organisations, particularly in the public sector, cannot accept gifts, so check first.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The best time to ask is shortly after a customer has hit a clear milestone, such as a successful launch or a renewal. Their goodwill is highest and the story is fresh.",
+      },
+      {
+        type: "heading",
+        text: "Brief both sides without scripting the call",
+      },
+      {
+        type: "paragraph",
+        text: "Preparation is not coaching. If a reference sounds rehearsed, the buyer will discount everything they say. The aim is to remove avoidable friction, not to shape the answers.",
+      },
+      {
+        type: "paragraph",
+        text: "For the reference, explain who the prospect is, what they are trying to solve and what they are likely to ask. Tell them roughly how long it will take, and make it easy to say no if the timing is bad. Agree in advance what they are comfortable sharing about pricing, contract terms and any problems.",
+      },
+      {
+        type: "paragraph",
+        text: "For the buyer, send a short introduction covering who the reference is, why you chose them, and how to arrange the call. Let the two parties speak directly, without the AE on the line. A call with the vendor present is a demo with extra steps, and buyers know it.",
+      },
+      {
+        type: "callout",
+        text: "Do not sit in on the call. The temptation is strong, but a vendor on the line makes candour unlikely. Your job is to set it up well and then step back.",
+      },
+      {
+        type: "heading",
+        text: "Time the request so it does not stall the deal",
+      },
+      {
+        type: "paragraph",
+        text: "Reference calls are a classic source of dead time. Calendars are hard to align, the reference has a day job, and the buyer's urgency drops while they wait. Two habits help.",
+      },
+      {
+        type: "paragraph",
+        text: "First, ask about references earlier than the buyer does. In discovery or the evaluation stage, ask what the buyer will need to see to feel confident, and note whether a reference is on the list. If it is, you can line one up while the commercial work is going on, rather than starting the search when the buyer asks.",
+      },
+      {
+        type: "paragraph",
+        text: "Second, agree a date. Put the reference call in your mutual action plan alongside security review, legal and the commercial sign-off, with an owner and a target week. A reference request with no date attached tends to drift.",
+      },
+      {
+        type: "heading",
+        text: "When the reference call goes badly",
+      },
+      {
+        type: "paragraph",
+        text: "Occasionally a reference will raise a real problem: a slow implementation, a missing feature, a support failure. Handle it directly. Ask the buyer what they heard, acknowledge what is accurate, and explain what has changed since. If the issue was fixed, say how and when. If it has not been fixed, say so and explain what the buyer can expect.",
+      },
+      {
+        type: "paragraph",
+        text: "This is uncomfortable, but a buyer who raises a concern after a reference call is giving you a chance to address it. The deals that go quiet after a reference call are harder, because you cannot tell what was said. A short, direct follow-up the same day, asking how the call went, usually surfaces whatever the issue is.",
+      },
+      {
+        type: "paragraph",
+        text: "Also treat negative reference feedback as information. If several buyers hear the same reservation from different customers, the problem is real and belongs with product or customer success, not just with sales.",
+      },
+      {
+        type: "heading",
+        text: "Connecting references back to outbound",
+      },
+      {
+        type: "paragraph",
+        text: "The same reference bench feeds your top-of-funnel work. A reference customer in a given sector gives your SDRs something specific to say to similar prospects, with the customer's permission. It also shows you which segments you can credibly serve: if you struggle to find a reference for a segment, that is worth knowing before you spend outbound effort there.",
+      },
+      {
+        type: "heading",
+        text: "A short checklist",
+      },
+      {
+        type: "list",
+        items: [
+          "Ask in discovery what the buyer needs to see before they can sign, and note whether references are on the list.",
+          "Match the reference on size, sector, use case and role, not on brand name.",
+          "Keep a named owner and a current bench of customers who have already agreed.",
+          "Track usage so no single customer is overused.",
+          "Brief both parties briefly and let them speak without you on the call.",
+          "Put the call in the mutual action plan with a date.",
+          "Follow up the same day to find out how it went, and deal with any concerns openly.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A reference call is one of the few moments in a sale where the buyer hears from someone other than you. Treating it as a planned stage, rather than a favour you call in at the last minute, protects the deals you have already worked hard to earn.",
+      },
+    ],
+  },
+  {
     slug: "b2b-saas-security-questionnaires-deal-stalls-sales-process",
     category: "SaaS Lead Generation",
     title: "Security Questionnaires in B2B SaaS Sales: How to Stop Them Stalling Your Deals",
