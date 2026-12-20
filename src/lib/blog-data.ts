@@ -27,6 +27,162 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-product-qualified-leads-pql-trial-user-outreach",
+    category: "SaaS Lead Generation",
+    title: "Product-Qualified Leads: How to Turn Free Trial Users into Sales Conversations",
+    excerpt:
+      "A trial user has already spent time in your product, which makes them a stronger lead than any cold prospect. Here is how to define a PQL, route it, and follow up without making people feel watched.",
+    readTime: "8 min read",
+    date: "20 Dec 2026",
+    color: "#2563EB",
+    content: [
+      {
+        type: "paragraph",
+        text: "A prospect who signs up for your free trial has done something no cold email can make them do: they have spent their own time on your product. That is the strongest buying signal an outbound team will ever see. Yet in many SaaS companies the follow-up is either nothing, because the product is meant to sell itself, or an automated email sequence that reads exactly like every other onboarding drip.",
+      },
+      {
+        type: "paragraph",
+        text: "Product-qualified leads, usually shortened to PQLs, sit between self-serve and sales-led. They need a different kind of outreach from cold prospecting, and a different kind of discipline from inbound demo requests. This post sets out how to decide who gets a human touch, what that touch should say, and how to avoid the mistakes that make trial users feel watched.",
+      },
+      {
+        type: "heading",
+        text: "What a PQL is, and what it is not",
+      },
+      {
+        type: "paragraph",
+        text: "A product-qualified lead is a user who has shown, through how they use the product, that they are likely to get value and are plausibly worth a sales conversation. The definition belongs to your product, not to a template. For a reporting tool it might be connecting a data source and building a first dashboard. For a project management platform it might be inviting colleagues. The common thread is that the behaviour reflects real intent to use the product, not curiosity.",
+      },
+      {
+        type: "paragraph",
+        text: "A PQL is not simply anyone who signed up. Sign-ups include students, competitors, consultants kicking the tyres and people who never logged in again. Treating all of them as leads floods the SDR team with low-value conversations and teaches reps to ignore the product data altogether.",
+      },
+      {
+        type: "list",
+        heading: "Three stages that are easy to confuse:",
+        items: [
+          "A sign-up is an inbound lead. It tells you someone was curious.",
+          "An activated user is someone who reached the first moment of value in the product.",
+          "A PQL is an activated user who also fits your customer profile and shows signs that a conversation would help them, such as team growth, hitting a plan limit or repeated use of a feature that matters at larger scale.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Decide who gets a human touch",
+      },
+      {
+        type: "paragraph",
+        text: "Self-serve works because it is cheap. The moment a person gets involved, you are adding cost, so the rule for outreach should be explicit and based on two questions: does this account fit the type of customer we sell to at a value that justifies sales time, and is the usage pattern one that suggests a conversation will help?",
+      },
+      {
+        type: "paragraph",
+        text: "Fit comes from the same ICP work as the rest of your outbound. Company size, sector, role of the user and the stack they use can usually be read from the sign-up and from public sources. Usage comes from your product analytics. Combine the two so that a small, low-fit account with heavy usage and a large, high-fit account with light usage are both handled on purpose rather than by accident.",
+      },
+      {
+        type: "list",
+        heading: "A simple routing grid:",
+        items: [
+          "High fit, high usage: contact quickly, with a person, and treat it as a priority lead.",
+          "High fit, low usage: a considered outreach aimed at helping them reach first value, often through the onboarding route or a short call offer.",
+          "Low fit, high usage: let the product and automated lifecycle emails carry them, and review the pattern. If it keeps happening, your ICP may be too narrow.",
+          "Low fit, low usage: no sales time.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "Write the PQL definition down, agree it between sales, product and marketing, and review it every quarter against the deals it produced. A definition nobody revisits drifts away from reality quickly.",
+      },
+      {
+        type: "heading",
+        text: "Use the usage data without making it creepy",
+      },
+      {
+        type: "paragraph",
+        text: "Product data is a gift to a salesperson, and also an easy way to put a prospect off. A message that says you have noticed they logged in four times this week and exported a report on Tuesday feels like surveillance, even if the user technically agreed to your terms.",
+      },
+      {
+        type: "paragraph",
+        text: "The better approach is to use the data to choose the topic and the timing, not to recite it. If you can see that a team has invited several colleagues and is approaching the seat limit on the free plan, you do not need to say that. You can write about how teams at that stage usually handle permissions, reporting or admin, and offer to share what tends to work.",
+      },
+      {
+        type: "list",
+        heading: "Principles for the message:",
+        items: [
+          "Refer to the situation the usage implies, not the clicks that revealed it.",
+          "Lead with something useful to them, such as a setup suggestion, a template or an answer to a likely question.",
+          "Say who you are and why you are writing, in plain terms. A trial user knows they signed up; they will respond better to a direct note than to a pretence of coincidence.",
+          "Keep the ask small. A reply with a question, or an offer of a short call, is enough.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Be careful about what you collect and how you use it. In the UK, the rules on electronic marketing and on processing personal data apply to how you contact trial users, and the lawful basis for a sales message differs from that for a service message about their account. Check with whoever owns compliance at your company rather than assuming that a sign-up covers every kind of follow-up.",
+      },
+      {
+        type: "heading",
+        text: "Timing: the window is short",
+      },
+      {
+        type: "paragraph",
+        text: "Trial interest decays. The user who is working through your product today has a problem on their mind today. A message sent two weeks after they stopped logging in is no longer a helpful nudge; it is a cold email with a slightly warmer subject line.",
+      },
+      {
+        type: "paragraph",
+        text: "Set response expectations the same way you would for inbound demo requests. Define how quickly a PQL should be contacted after it meets the threshold, make an alert reach the owner in the tool they actually use, and measure whether it happens. If your reps see PQL notifications only in a weekly report, you have built a reporting process, not a sales motion.",
+      },
+      {
+        type: "paragraph",
+        text: "Equally, do not contact on the first day. Give the user room to explore, and trigger outreach from behaviour and from the trial calendar, for example when they hit the activation point or when the trial is nearing its end with no clear next step.",
+      },
+      {
+        type: "heading",
+        text: "Who does the outreach: SDR, AE or customer success",
+      },
+      {
+        type: "paragraph",
+        text: "There is no universal answer, but the choice should follow the size of the opportunity and the nature of the conversation. An SDR is well suited to qualifying, answering early questions and booking time with an AE for larger accounts. For smaller accounts, a sales-assist or customer success role may be better placed to help users succeed and handle the upgrade conversation directly, because the buying decision is made quickly by a single person.",
+      },
+      {
+        type: "paragraph",
+        text: "Whatever the model, agree who owns the account the moment a PQL is created. Product-led companies often end up with an SDR, an AE and a customer success manager all emailing the same trial user from different systems. The user does not experience that as attention. They experience it as a company that does not know who is talking to them.",
+      },
+      {
+        type: "heading",
+        text: "Measure it honestly",
+      },
+      {
+        type: "paragraph",
+        text: "The temptation is to measure PQL programmes by the volume of PQLs generated. That rewards a loose definition. A more useful set of questions is how many contacted PQLs convert to paid compared with those left to self-serve, whether sales contact speeds up conversion or only changes who gets the credit, and which usage signals actually predict a purchase.",
+      },
+      {
+        type: "paragraph",
+        text: "The comparison group matters. If you contact only the users who already look most likely to buy, a higher conversion rate tells you very little. Where practical, hold back a comparable slice of PQLs from outreach for a period so you can see what the human touch adds. If that is not possible, be cautious about the conclusions you draw.",
+      },
+      {
+        type: "list",
+        heading: "Metrics worth tracking:",
+        items: [
+          "Time from PQL creation to first human contact.",
+          "Share of PQLs contacted, and by whom.",
+          "Conversion to paid for contacted versus uncontacted PQLs, with the caveat above.",
+          "Which signals appear in accounts that convert and which only appear in accounts that do not.",
+          "Feedback from reps on PQL quality, fed back to whoever owns the definition.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Connecting PQLs to the rest of your outbound",
+      },
+      {
+        type: "paragraph",
+        text: "PQL outreach does not replace cold prospecting. It sits alongside it and feeds it. Trial sign-ups from a company you are already prospecting are a prompt to adjust the cadence, since a cold sequence that ignores a live trial is clumsy. Sign-ups from a target account you have never reached are a way in. And patterns in who trials and converts tell you what your real ICP looks like, which improves list building for everything else.",
+      },
+      {
+        type: "paragraph",
+        text: "If your team runs a product with a free tier or trial and treats it purely as a marketing channel, the first step is simple: define a PQL, route it to a named owner, and write a short, useful message that does not pretend the product data does not exist. That alone puts you ahead of most trial follow-up.",
+      },
+    ],
+  },
+  {
     slug: "b2b-customer-reference-calls-late-stage-deals",
     category: "Sales Development",
     title: "Customer Reference Calls in B2B Sales: How to Run Them Without Stalling the Deal",
