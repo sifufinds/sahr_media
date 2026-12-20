@@ -27,6 +27,154 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-self-reported-attribution-how-did-you-hear-about-us",
+    category: "B2B Growth",
+    title: "\"How Did You Hear About Us?\" Self-Reported Attribution for B2B Pipeline",
+    excerpt:
+      "Click-based attribution misses most of what actually moves a B2B buyer, including the outbound email they read last month. A simple self-reported field, handled properly, shows you which channels are really creating pipeline.",
+    readTime: "7 min read",
+    date: "20 Dec 2026",
+    color: "#8B5CF6",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most B2B teams can tell you which ad or landing page a lead came from. Far fewer can tell you what made that lead decide to look in the first place. A prospect reads a cold email, ignores it, hears your name from a colleague two weeks later, then searches for you and fills in a form. Your analytics will record that as organic search or direct traffic. Your outbound programme gets no credit, and the next budget review quietly shrinks it.",
+      },
+      {
+        type: "paragraph",
+        text: "This is the gap that self-reported attribution closes. It is a plain question, asked at the right moment, answered in the buyer's own words. It is not a replacement for tracking, but it fills in the part of the picture that tracking cannot see. This post covers where to ask, how to structure the question, and how to read the answers without fooling yourself.",
+      },
+      {
+        type: "heading",
+        text: "Why click-based attribution misleads in B2B",
+      },
+      {
+        type: "paragraph",
+        text: "Click tracking works best when the buying journey is short, individual and happens on screens you can instrument. B2B buying is usually the opposite. Several people are involved, much of the influence happens in conversations, private messages, communities and meetings, and the final click is often a branded search or a typed URL that says nothing about what came before.",
+      },
+      {
+        type: "list",
+        heading: "Common ways the tracked source ends up wrong:",
+        items: [
+          "A prospect responds to outbound, then books through your website. The booking is logged as direct or organic.",
+          "A colleague forwards your content in a chat or email. The person who eventually fills in the form was never tracked.",
+          "A podcast, newsletter or LinkedIn post builds familiarity, and the buyer later searches for your name. Search gets the credit.",
+          "A referral or a conversation at an event leads to a visit with no campaign parameters at all.",
+          "Privacy tools, consent choices and mobile-to-desktop switches break the trail even for journeys that began with a trackable click.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "None of this means tracking is useless. It means that if tracking is your only source of truth, the channels that work through conversation and reputation, which includes most outbound and referral activity, will always look weaker than they are.",
+      },
+      {
+        type: "heading",
+        text: "Where to ask the question",
+      },
+      {
+        type: "paragraph",
+        text: "The best place is the point where the buyer has just taken a clear step towards you and the memory of what prompted it is fresh. That means your contact or demo request form, and the first live conversation.",
+      },
+      {
+        type: "list",
+        heading: "The two places that matter most:",
+        items: [
+          "On the form: a field labelled something like \"How did you hear about us?\" as an open text box, placed after the essential fields. Required fields that annoy people lower completion, so keep it optional or very light if your volumes are small.",
+          "On the first call: the SDR or AE asks it out loud, early and casually. \"Before we dive in, what prompted you to get in touch now?\" Spoken answers are often richer than typed ones and tell you the trigger as well as the source.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Where you have both, record both. They frequently differ, and the difference is useful. A form that says \"Google\" followed by a call where the prospect says \"I'd had your email and a colleague mentioned you\" is a clear picture of how the journey really went.",
+      },
+      {
+        type: "heading",
+        text: "Open text beats a dropdown, with a catch",
+      },
+      {
+        type: "paragraph",
+        text: "A dropdown is easy to report on, but it only offers the answers you already thought of, and people pick whatever is nearest or first. Open text captures what buyers actually say: a person's name, a podcast, a post, a partner, an email subject line. Those details are often the most valuable thing you will learn all quarter.",
+      },
+      {
+        type: "paragraph",
+        text: "The catch is that open text needs cleaning. Someone has to read the answers and tag them. At small volumes this is a ten-minute weekly task. At larger volumes, tag with a consistent set of categories and keep the original wording in a separate field so nothing is lost in translation.",
+      },
+      {
+        type: "list",
+        heading: "A workable set of categories to tag against:",
+        items: [
+          "Outbound email, LinkedIn message or call from our team",
+          "Referral from a customer, partner or contact",
+          "Search, including branded search",
+          "Social content, newsletter or podcast",
+          "Event or community",
+          "Review site or directory",
+          "Other, or could not recall",
+        ],
+      },
+      {
+        type: "callout",
+        text: "Store the raw answer and the tag as two fields in your CRM. The tag drives your reporting. The raw text is what you read when you want to understand why.",
+      },
+      {
+        type: "heading",
+        text: "How to read the answers honestly",
+      },
+      {
+        type: "paragraph",
+        text: "Self-reported data has its own biases, and it pays to know them. Buyers forget. They credit the most recent or most memorable touch rather than the first. Some give a vague answer like \"online\" or \"Google\" because that is the easiest thing to say. And reporting a source does not always mean that source was the cause.",
+      },
+      {
+        type: "paragraph",
+        text: "For these reasons, treat self-reported attribution as a directional signal, not a ledger. A few habits help:",
+      },
+      {
+        type: "list",
+        items: [
+          "Compare it with tracked data rather than choosing one. Where the two disagree, look at the individual records. The disagreements are where the insight sits.",
+          "Pay attention to patterns across many leads, not single answers. One \"a friend told me\" means little. A steady stream of them tells you word of mouth is working.",
+          "Watch for answers that mention your outbound without being asked, such as a prospect quoting your email. That is strong evidence your outreach is doing more than its reply rate suggests.",
+          "Do not treat \"Google\" at face value. Ask a follow-up on the call: what were you searching for, and what made you search?",
+        ],
+      },
+      {
+        type: "heading",
+        text: "What it tells you about outbound specifically",
+      },
+      {
+        type: "paragraph",
+        text: "Outbound has an attribution problem that is easy to overlook. A cold sequence can create awareness in prospects who never reply. Months later, a number of them come in through other doors. If you measure outbound only by replies and meetings booked directly from sequences, you will undercount its contribution and may cut the activity that was seeding your pipeline.",
+      },
+      {
+        type: "paragraph",
+        text: "Self-reported answers let you test that. Look at the leads that arrived through inbound routes and see how many mention an email, a LinkedIn message or a call from your team. Check whether those leads came from accounts you had been prospecting. If they did, the outbound programme was influencing pipeline beyond its own direct replies, and your reporting should say so.",
+      },
+      {
+        type: "paragraph",
+        text: "This also protects you from the opposite mistake. If self-reported answers show that most of your best leads come from referrals and your outbound seldom gets a mention, that is a useful and uncomfortable finding, and it is better to learn it from your buyers than from a hunch.",
+      },
+      {
+        type: "heading",
+        text: "Putting it into practice",
+      },
+      {
+        type: "list",
+        heading: "A minimal setup you can run this month:",
+        items: [
+          "Add an optional open-text \"How did you hear about us?\" field to your contact and demo forms, and map it to a CRM field.",
+          "Add the spoken question to your first-call script and give reps a single place to log the answer.",
+          "Agree a short list of tag categories and have one person clean the answers weekly.",
+          "Once a quarter, review the tagged answers next to your tracked source data, and look specifically at where they disagree.",
+          "Use what you find to adjust budget decisions with care, and pair it with pipeline and revenue outcomes rather than lead counts alone.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The question costs nothing to ask, and the answers often change how a team thinks about where its pipeline comes from. It will not give you a perfect model of the buying journey, but it will correct the blind spots that click tracking leaves, and that is usually enough to make better decisions about outbound, content and referral investment.",
+      },
+    ],
+  },
+  {
     slug: "b2b-product-qualified-leads-pql-trial-user-outreach",
     category: "SaaS Lead Generation",
     title: "Product-Qualified Leads: How to Turn Free Trial Users into Sales Conversations",
