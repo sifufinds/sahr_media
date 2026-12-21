@@ -27,6 +27,151 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-weekly-pipeline-review-deal-inspection-meeting",
+    category: "Sales Development",
+    title: "The Weekly Pipeline Review: How to Inspect Deals Without Turning It Into an Interrogation",
+    excerpt:
+      "Most pipeline reviews are a read-aloud of the CRM that leaves everyone knowing the same things they knew before. Here is a structure that finds the deals at risk, changes what reps do that week, and does not feel like a trial.",
+    readTime: "8 min read",
+    date: "21 Dec 2026",
+    color: "#6366F1",
+    content: [
+      {
+        type: "paragraph",
+        text: "The weekly pipeline review is one of the most common meetings in B2B sales and one of the least useful. A manager shares the CRM, scrolls down the open opportunities, and asks each rep for an update. Reps say what they said last week with slightly different wording. Close dates are nudged back a fortnight. Forty-five minutes later, nobody has made a decision that changes the outcome of a single deal.",
+      },
+      {
+        type: "paragraph",
+        text: "The meeting fails because it is built as a status report rather than an inspection. Status is already in the CRM. The only reason to get people in a room is to test whether the status is true, and to decide what to do about the deals where it is not.",
+      },
+      {
+        type: "heading",
+        text: "What a pipeline review is actually for",
+      },
+      {
+        type: "paragraph",
+        text: "A useful review has three jobs. First, to check that the pipeline is an honest picture: that stages, dates and amounts reflect what the buyer has actually done. Second, to find deals at risk early enough to act. Third, to decide where the team's limited time goes this week. If a meeting does not produce at least one changed plan, one removed deal or one new action on a named opportunity, it was a briefing, not a review.",
+      },
+      {
+        type: "paragraph",
+        text: "This matters for outbound teams in particular. SDR-sourced opportunities are often the least understood deals in the pipeline, because the AE inherited them with a handoff note and little history. They are also the ones most likely to be sitting in a stage they have not really earned. If your stage definitions are loose, the review is where that shows up.",
+      },
+      {
+        type: "heading",
+        text: "Separate inspection from coaching",
+      },
+      {
+        type: "paragraph",
+        text: "The most common structural mistake is trying to do both in the same meeting. When a manager asks a probing question about a deal in front of the whole team, the rep hears an accusation and answers defensively. Reps learn quickly that honesty about a weak deal invites scrutiny, so they stop volunteering it. The pipeline then looks healthier than it is, right up to the point where the quarter ends.",
+      },
+      {
+        type: "list",
+        heading: "A split that tends to work better:",
+        items: [
+          "Team review (30 to 45 minutes, weekly): look at the pipeline as a whole, agree which deals get attention, and settle any decisions that need more than one person. Keep it about deals, not people.",
+          "One-to-one deal reviews (20 to 30 minutes per rep): go deep on two or three opportunities. This is where the harder questions belong, asked privately and with time to listen to the answer.",
+          "Written updates in advance: reps update the CRM before the meeting, not during it. The meeting starts from the data, not from reading it aloud.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Inspect evidence, not opinion",
+      },
+      {
+        type: "paragraph",
+        text: "A rep's confidence in a deal is a poor predictor of anything, because it is formed mostly by how pleasant the last conversation was. The questions that matter are about observable buyer behaviour: what has the buyer done, and when?",
+      },
+      {
+        type: "list",
+        heading: "Questions that surface evidence:",
+        items: [
+          "What was the last thing the buyer did, as opposed to said? A reply, a meeting accepted, a document shared, an introduction made.",
+          "When did we last speak to someone other than our main contact? A deal with one thread is fragile, as covered in our piece on multi-threading.",
+          "Has the buyer described what happens if they do nothing? If there is no cost to inaction, the deal is competing with the status quo, not with another vendor.",
+          "Who has the budget, and have we heard that from them directly rather than from a champion?",
+          "What is the next step, with a date, agreed by both sides? A next step the buyer has not agreed to is a hope, not a step.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "A useful test for any deal: if the rep went on holiday tomorrow, could a colleague pick it up from the CRM notes alone? If not, the record is not evidence of anything.",
+      },
+      {
+        type: "heading",
+        text: "Sort deals into three buckets before you discuss any of them",
+      },
+      {
+        type: "paragraph",
+        text: "Discussing every open opportunity at equal length is how reviews overrun and still miss the important ones. Before the meeting, the manager or RevOps lead can sort the pipeline into three groups using fields already in the CRM. This takes ten minutes and changes where the conversation goes.",
+      },
+      {
+        type: "list",
+        heading: "The three buckets:",
+        items: [
+          "Moving: recent buyer activity, a dated next step, more than one contact involved. Spend almost no time here beyond asking whether the rep needs anything.",
+          "Stalled: no buyer-driven activity for longer than your normal gap between steps, or a close date that has already been pushed more than once. This is where most of the meeting should go.",
+          "Unclear: the record is too thin to judge. The action is to fix the record before the next review, not to debate it.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The stalled bucket needs a decision for each deal, not a discussion. The options are usually limited: re-engage with a specific new angle, escalate to a more senior contact on either side, bring in a reference or technical resource, or remove the deal from the forecast. Removing a deal is a legitimate outcome. A pipeline that shrinks to an honest size is more useful than one that stays large and wrong. If you want a framework for deals that have gone quiet, our article on recovering stalled pipeline covers the re-engagement options in more detail.",
+      },
+      {
+        type: "heading",
+        text: "Watch for the patterns that signal a dishonest pipeline",
+      },
+      {
+        type: "paragraph",
+        text: "Some warning signs show up across the whole pipeline rather than in individual deals, and a team review is the right place to look for them.",
+      },
+      {
+        type: "list",
+        items: [
+          "Close dates that move forward by a standard interval each week, usually a month, without any change in buyer behaviour.",
+          "Deals sitting in the same stage for several times longer than your typical stage duration.",
+          "A cluster of opportunities created in the last week of a month or quarter with large values and no discovery notes.",
+          "Stage progression that happens in the CRM on the same day as a review, rather than on the day the buyer action occurred.",
+          "A single reply or meeting cited as the reason for advancing a deal two stages.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "None of these proves anything on its own. Together, they suggest that stage movement is being driven by the rep's wish to look healthy rather than by the buyer. The fix is rarely a reprimand. It is usually tighter exit criteria for each stage, written down, so that moving a deal forward requires a named buyer action. Our article on pipeline stage definitions and CRM exit criteria sets out how to build those.",
+      },
+      {
+        type: "heading",
+        text: "End every review with actions that have names and dates",
+      },
+      {
+        type: "paragraph",
+        text: "A review that ends with general agreement to push harder on a few deals will produce nothing. Close the meeting by reading back a short list: the deal, the action, the person responsible and the day it will be done. Start the next review by checking that list before looking at anything else. Over a few weeks this does more to build accountability than any amount of questioning, because it makes follow-through visible and ordinary.",
+      },
+      {
+        type: "paragraph",
+        text: "It also gives SDRs and AEs a reason to trust the process. When a rep flags a weak deal and the response is a practical offer of help, such as an introduction, a call from a senior colleague or a sharper question to ask, honesty becomes the sensible choice. When the response is pressure, the pipeline slowly fills with optimism, and the forecast follows it.",
+      },
+      {
+        type: "heading",
+        text: "A simple agenda to start from",
+      },
+      {
+        type: "list",
+        items: [
+          "Five minutes: pipeline changes since last week, covering new opportunities, deals closed won or lost, and deals removed.",
+          "Five minutes: review of last week's action list.",
+          "Twenty to thirty minutes: stalled deals, one decision each.",
+          "Five minutes: unclear records and who will fix them before next week.",
+          "Five minutes: read back the new action list.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Adjust the timings to your team size. The structure is what matters: evidence over opinion, decisions over updates, and private coaching kept separate from public inspection. A review run this way is shorter than the usual version, and it is the only kind that gives a sales leader a pipeline they can plan around.",
+      },
+    ],
+  },
+  {
     slug: "b2b-webinar-attendee-follow-up-sdr-outreach",
     category: "Sales Development",
     title: "Webinar Attendee Follow-Up: How SDRs Should Work a Registration List Without Burning It",
