@@ -27,6 +27,139 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-crm-duplicate-records-outbound-double-contact",
+    category: "Lead Qualification",
+    title: "Duplicate Records in Your CRM: How Double-Contacting Prospects Happens and How to Stop It",
+    excerpt:
+      "Two SDRs emailing the same buyer, a prospect sequenced after they became an opportunity, a customer receiving a cold intro. Most of it traces back to duplicate records. Here is how duplicates get created and the rules that keep them out.",
+    readTime: "7 min read",
+    date: "21 Dec 2026",
+    color: "#059669",
+    content: [
+      {
+        type: "paragraph",
+        text: "A prospect replies to an SDR's email with a polite note: someone from your company contacted them last week about the same thing. Another rep, another sequence, slightly different wording. The prospect is no longer evaluating your offer. They are evaluating whether your company has its house in order, and the answer on display is no.",
+      },
+      {
+        type: "paragraph",
+        text: "Double-contacting rarely comes from carelessness. It comes from the CRM holding two or three records for what is really one person or one company, so that every check the team runs, such as whether this contact is already in a sequence, whether the account has an open deal, or who owns it, passes on one record while the real history sits on another.",
+      },
+      {
+        type: "heading",
+        text: "How duplicates get created",
+      },
+      {
+        type: "paragraph",
+        text: "Duplicates are a process problem before they are a data problem. Cleaning them once changes nothing if the same routes keep producing new ones. In outbound teams the usual sources are:",
+      },
+      {
+        type: "list",
+        items: [
+          "List imports: a rep uploads a purchased or exported list, and the import matches only on exact email address. A prospect already in the CRM under a different address (a personal email, an old employer, a firstname.lastname versus initial.lastname format) arrives as a new person.",
+          "Multiple enrichment and sales tools writing to the CRM: each tool has its own idea of what counts as a match, and each can create records the others do not recognise.",
+          "Inbound forms: a buyer fills in a form with a personal or alternate email, and the form creates a new lead beside the existing contact the SDR has been working.",
+          "Company name variants: Acme Ltd, ACME Limited, Acme Group and acme.co.uk become four accounts, each with a different owner and a different slice of the history.",
+          "Subsidiaries and trading names: especially common in UK construction and professional services, where a group, its regional businesses and its trading names all appear as separate accounts.",
+          "Lead and contact objects: in some CRMs a lead and a contact can both exist for one person, and conversion does not always merge them.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "What duplicates actually cost an outbound team",
+      },
+      {
+        type: "paragraph",
+        text: "The visible cost is the embarrassing double email. The less visible costs matter more over time.",
+      },
+      {
+        type: "list",
+        items: [
+          "Suppression fails: an opt-out recorded on one record does not stop a sequence running on the other. That is a compliance issue as well as a reputational one, and our article on suppression lists covers why the do-not-contact record must be checked everywhere.",
+          "Ownership disputes: two reps believe they own the same account, and the argument costs more time than the account is worth. Our piece on lead routing rules explains the ownership logic that duplicates undermine.",
+          "Misleading reporting: if one buyer appears as three leads, lead volume, conversion rates and cost per meeting all look different from reality. Numbers become hard to trust, and then nobody uses them.",
+          "Lost context: the SDR who finds a contact with no history will pitch from scratch, even though a colleague had a detailed conversation with them months earlier on a separate record.",
+          "Wasted enrichment and tool spend: you pay again to enrich or sequence a contact you already hold.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Decide what counts as the same person and the same company",
+      },
+      {
+        type: "paragraph",
+        text: "Before buying a deduplication tool or running a merge, write down your matching rules. Without them, every merge is a judgement call, and different people will make different calls.",
+      },
+      {
+        type: "list",
+        heading: "Rules worth agreeing:",
+        items: [
+          "Contact match: the same person is identified by email address first, then by the combination of first name, last name and company domain. A match on name alone is never enough, because common names collide.",
+          "Account match: the company domain is the primary key. Company name is a fallback and always needs a human check, since names vary so widely.",
+          "Parent and child accounts: decide how groups, subsidiaries and trading names are represented, and which level owns the relationship. Pick one structure and apply it consistently.",
+          "Survivor record: when two records merge, which one wins? A sensible default is the record with the most activity history, with empty fields filled in from the other.",
+          "Conflicts: if two records disagree on a field such as job title, the more recently verified one wins, not the one that is more complete.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "Domain is a better matching key than company name, but not a perfect one. Freemail addresses, shared domains and recently acquired companies all break it, so treat a domain match as strong evidence, not proof.",
+      },
+      {
+        type: "heading",
+        text: "Put the check before the write, not after",
+      },
+      {
+        type: "paragraph",
+        text: "A monthly clean-up is a treadmill. The stronger approach is to stop duplicates entering at all, by checking at every point where records are created.",
+      },
+      {
+        type: "list",
+        items: [
+          "Imports: match against existing contacts and accounts by email and by domain before loading, and route near-matches to a review file rather than creating them automatically. Add the import source as a field so you can trace problems back.",
+          "Sequencing: before a contact is enrolled, check for an open opportunity on the account, an active sequence on any contact at the same company, and any do-not-contact flag. This check should happen at account level, not just contact level.",
+          "Forms and inbound: match on email and on domain at creation, and attach a new submission to the existing record as an activity rather than creating a new lead.",
+          "Integrations: make one system the source of truth for record creation, and configure other tools to update existing records instead of creating their own. Where a tool cannot do that, restrict its permission to create.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Handle the clean-up as a one-off project, then as a routine",
+      },
+      {
+        type: "paragraph",
+        text: "If you already have a messy database, start with accounts, not contacts. Merging accounts first collapses most contact-level confusion, because contacts then sit under the right company. Work from the highest-value segments outward: current customers, open opportunities, and your named target accounts. These are the records where a double contact does the most damage, and they are a small enough set to review by hand.",
+      },
+      {
+        type: "paragraph",
+        text: "Take a backup or export before any bulk merge, because merges are hard to reverse in most CRMs. Merge in small batches first and check the result, then scale up. Keep a log of what was merged and why, so that a disputed record can be traced.",
+      },
+      {
+        type: "paragraph",
+        text: "After the initial clean, make it routine. A short weekly review of newly created records flagged as possible duplicates takes minutes and keeps the problem from building up. Assign this to a named person, usually RevOps or the SDR manager, since a shared responsibility tends to end up as no one's job.",
+      },
+      {
+        type: "heading",
+        text: "Give reps a simple rule for the moments the system misses",
+      },
+      {
+        type: "paragraph",
+        text: "No process catches everything. Give SDRs a fast habit: before starting a sequence on a target company, search the account by domain and by company name, look at the activity history, and check whether anyone else has contacted the account in the past few months. It takes under a minute per account and is the last line of defence against the double email.",
+      },
+      {
+        type: "paragraph",
+        text: "Equally, give them a way to flag a suspected duplicate without having to fix it. A simple field or a Slack channel routed to whoever owns data quality means reps report what they find instead of working around it. Over time, the pattern of reports also tells you which source is producing most of your duplicates.",
+      },
+      {
+        type: "heading",
+        text: "The takeaway",
+      },
+      {
+        type: "paragraph",
+        text: "Duplicate records are one of the quieter reasons outbound programmes look unprofessional to the people they are trying to win. The fix is not a heroic clean-up but a short set of decisions: what counts as a match, which record survives, and where the check happens before a record is created or a sequence is started. Write those down, assign an owner, and the double-contact problem mostly stops being a problem.",
+      },
+    ],
+  },
+  {
     slug: "b2b-weekly-pipeline-review-deal-inspection-meeting",
     category: "Sales Development",
     title: "The Weekly Pipeline Review: How to Inspect Deals Without Turning It Into an Interrogation",
