@@ -27,6 +27,155 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-webinar-attendee-follow-up-sdr-outreach",
+    category: "Sales Development",
+    title: "Webinar Attendee Follow-Up: How SDRs Should Work a Registration List Without Burning It",
+    excerpt:
+      "A webinar produces a list of names and a pile of mixed intent. Most teams send everyone the same recording email and wonder why nothing converts. Here is how to segment the list and follow up in a way that earns replies.",
+    readTime: "8 min read",
+    date: "21 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "A webinar ends and marketing hands the SDR team a spreadsheet: registrants, attendees, a few poll answers and some questions from the chat. The usual next step is a single email to everyone with a link to the recording and a line about booking a call. A handful of people reply. The rest of the list goes cold, and the team concludes that webinars do not generate pipeline.",
+      },
+      {
+        type: "paragraph",
+        text: "The problem is rarely the webinar. It is that a registration list is not one audience. It contains people with very different reasons for showing up, and treating them identically wastes the one thing a webinar gives you that cold outreach does not: a documented reason to contact each person.",
+      },
+      {
+        type: "heading",
+        text: "Why a webinar list is not a lead list",
+      },
+      {
+        type: "paragraph",
+        text: "Registering for a webinar costs a prospect almost nothing. It is a click and an email address. Some registrants are researching a live problem. Others are competitors, students, consultants looking for content ideas, existing customers, or people who registered because a colleague forwarded the link and never intended to attend. Even among genuine prospects, the motivation ranges from \"we are evaluating vendors this quarter\" to \"the topic seemed vaguely relevant\".",
+      },
+      {
+        type: "paragraph",
+        text: "That means the list needs sorting before anyone writes a message. The sorting does not need to be sophisticated. It needs to separate people you should contact personally from people who should receive a lighter nurture touch, and from people you should not contact at all.",
+      },
+      {
+        type: "heading",
+        text: "Step one: filter on fit before engagement",
+      },
+      {
+        type: "paragraph",
+        text: "Marketing teams tend to rank webinar lists by engagement: who attended live, who stayed to the end, who asked a question. Engagement matters, but fit should come first. An enthusiastic attendee at a company outside your ICP is a poor use of SDR time, however many questions they asked.",
+      },
+      {
+        type: "list",
+        heading: "Run the list through these filters in order:",
+        items: [
+          "Remove competitors, agencies that serve your market, and anyone at a company you already work with. Existing customers go to the account team, not the SDR queue.",
+          "Remove personal email addresses and obvious students or job seekers unless your product genuinely sells to individuals.",
+          "Check company size, sector and geography against your ICP. Anything clearly outside it goes to a low-touch nurture list.",
+          "Check seniority and function. A practitioner at an ICP account is a valid contact, but you will need a different message from the one you would send to a budget holder.",
+          "Check your suppression list and any prior opt-outs before anything else is sent.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "What remains is the list worth personal effort. For most webinars it is noticeably shorter than the registration number marketing reports, and that is fine. A short list worked well beats a long list worked badly.",
+      },
+      {
+        type: "heading",
+        text: "Step two: segment by what each person actually did",
+      },
+      {
+        type: "paragraph",
+        text: "Within the fit-qualified list, behaviour tells you what to say. Four segments cover most webinars.",
+      },
+      {
+        type: "list",
+        heading: "The four segments:",
+        items: [
+          "Asked a question or answered a poll: the strongest signal. These people told you something specific about their situation. Contact them within one working day, quoting their question or answer.",
+          "Attended live, no interaction: interested enough to give up the time, but you know little about why. Follow up within two working days with a message tied to the webinar's main argument.",
+          "Registered, did not attend, watched the recording: they self-selected into the content on their own schedule. Treat them like live attendees, with a slightly longer delay.",
+          "Registered, did not attend, did not watch: the weakest segment. Send one recording email and then place them in nurture. Do not give them a personal sequence.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "The question or poll answer is the most valuable data point on the whole list. It is a prospect describing their own problem in their own words. Reference it directly and your message stops looking like a mass follow-up.",
+      },
+      {
+        type: "heading",
+        text: "Step three: write follow-ups that carry the webinar forward",
+      },
+      {
+        type: "paragraph",
+        text: "A weak follow-up thanks the person for attending, summarises the webinar they just watched, and asks for a call. A stronger one picks up a thread from the session and adds something to it. The aim is to continue a conversation the prospect has already started, not to re-pitch the event.",
+      },
+      {
+        type: "paragraph",
+        text: "For someone who asked a question, answer it more fully than there was time for on the day, then ask one specific follow-up question about their situation. For a live attendee with no interaction, pick the single point from the session most relevant to their role and offer one practical addition, such as a short checklist, a worked example or a relevant template. Ask a question about how they handle that issue today. Keep the call request secondary to the exchange.",
+      },
+      {
+        type: "list",
+        heading: "What to avoid in the first follow-up:",
+        items: [
+          "Opening with \"I saw you attended our webinar\" and nothing else. It confirms you are working from a list.",
+          "Attaching a long deck or sending a full product overview before the prospect has said anything about their needs.",
+          "Asking for thirty minutes in the first message. A reply to a question is an easier first step.",
+          "Sending the same copy to the whole segment with only the first name changed.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Timing and cadence",
+      },
+      {
+        type: "paragraph",
+        text: "Speed matters because the webinar is fresh in the prospect's mind for a short window. For the highest-intent segment, aim to make contact the next working day. For other segments, a delay of a few days is acceptable, but a follow-up that arrives two weeks later reads as an unrelated cold email, and you lose the shared context that made the webinar worth running.",
+      },
+      {
+        type: "paragraph",
+        text: "After the first message, a short sequence is usually enough: a second touch a few days later on a different channel, such as a LinkedIn connection request referencing the session, and a final email that offers something useful without a meeting ask. If there has been no response by then, move the contact to nurture rather than continuing to chase. The relationship is better served by staying visible and useful than by escalating.",
+      },
+      {
+        type: "heading",
+        text: "Handing off between marketing and sales",
+      },
+      {
+        type: "paragraph",
+        text: "Webinar follow-up often fails at the boundary between marketing and sales, not in the messaging. Marketing sends the recording email, sales receives the list days later, and the prospect hears from two teams with no connection between the messages. A few agreements prevent most of this.",
+      },
+      {
+        type: "list",
+        heading: "Agree these before the webinar runs:",
+        items: [
+          "Who owns the first email, and whether the SDR follow-up replaces it for high-intent segments rather than landing alongside it.",
+          "How the list is delivered, including attendance status, watch time, chat questions and poll answers in a single usable file or CRM campaign.",
+          "The service level for each segment, so the SDR team knows the next-day expectation for question-askers.",
+          "How outcomes are recorded, so you can see which segments produced conversations and which produced nothing.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Measuring whether it worked",
+      },
+      {
+        type: "paragraph",
+        text: "Judge a webinar by what happened to the fit-qualified list, not by registrations. Useful measures are the number of ICP-fit accounts that engaged, the proportion of each segment that replied, meetings booked from each segment, and opportunities created over the following sales cycle. Segment-level results show you where follow-up effort pays back and where it does not, which informs both the next event and how much SDR time the next list deserves.",
+      },
+      {
+        type: "paragraph",
+        text: "Keep the measurement honest about attribution. Many webinar-influenced deals arrive months later and through another door, so pair the CRM data with a self-reported question on the first call. A webinar that never books a meeting directly can still be doing real work in your pipeline, and a webinar that books many meetings with poor-fit accounts is quietly costing you SDR time.",
+      },
+      {
+        type: "heading",
+        text: "A repeatable process",
+      },
+      {
+        type: "paragraph",
+        text: "The teams that get value from events treat follow-up as a defined process rather than a post-event scramble: filter on fit, segment on behaviour, write to the segment, move fast on the strongest signals, and review the results. None of it needs new tooling. It needs a clear owner, an agreed order of operations and the discipline to give the weakest segment less attention than the strongest.",
+      },
+    ],
+  },
+  {
     slug: "b2b-self-reported-attribution-how-did-you-hear-about-us",
     category: "B2B Growth",
     title: "\"How Did You Hear About Us?\" Self-Reported Attribution for B2B Pipeline",
