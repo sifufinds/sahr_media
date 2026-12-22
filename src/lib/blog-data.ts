@@ -27,6 +27,148 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-sdr-disqualification-qualify-out-fast-pipeline-quality",
+    category: "Lead Qualification",
+    title: "Qualifying Out: How SDRs Should Disqualify Leads Early Without Hurting Their Numbers",
+    excerpt:
+      "Most SDR teams are measured on meetings booked, which quietly punishes the one skill that protects pipeline quality: saying no. Here is how to build disqualification into the process so bad-fit leads leave early and honestly.",
+    readTime: "7 min read",
+    date: "22 Dec 2026",
+    color: "#DC2626",
+    content: [
+      {
+        type: "paragraph",
+        text: "Ask most SDR managers what makes a good SDR and the answer is some version of persistence. Ask what makes a good qualifier and the answer is usually vaguer. Yet the cheapest deal an AE will ever lose is the one that never reaches their calendar, and the most expensive is the one that sits at stage two for four months before dying of a fit problem that was visible on the first call.",
+      },
+      {
+        type: "paragraph",
+        text: "Disqualification is the part of qualification that most outbound teams avoid, because their own incentives point the other way. If the headline metric is meetings booked, every honest no costs the SDR something and every borderline yes costs the AE. This post is about changing that arithmetic so qualifying out becomes a normal, rewarded part of the job.",
+      },
+      {
+        type: "heading",
+        text: "Why SDRs under-disqualify",
+      },
+      {
+        type: "paragraph",
+        text: "It is rarely dishonesty. It is a set of small, rational pressures that add up to a pipeline full of leads nobody believes in:",
+      },
+      {
+        type: "list",
+        items: [
+          "Quota arithmetic: when the target is a number of meetings, a weak meeting is worth more to the SDR than a clean disqualification, so the doubtful lead gets the benefit of the doubt.",
+          "Optimism about the AE: reps tell themselves a good AE can turn a lukewarm prospect around, so the lead gets passed on rather than closed out.",
+          "Politeness: a prospect who is vague but friendly is hard to disqualify. It feels easier to agree to a call than to say the fit is not there.",
+          "Unclear criteria: if nobody has written down what a disqualifying answer looks like, every rep improvises and the bar drifts towards whatever gets a meeting booked.",
+          "Fear of the follow-up question: disqualifying means being able to explain why, and a junior rep may not feel confident enough in the ICP to defend the call.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Separate the three kinds of no",
+      },
+      {
+        type: "paragraph",
+        text: "Treating every non-qualifying lead the same is where teams lose both pipeline and data. There are at least three distinct outcomes, and each needs a different handling rule.",
+      },
+      {
+        type: "list",
+        items: [
+          "Never a fit: the company is the wrong size, wrong sector, wrong geography, or lacks the technical or organisational prerequisite your product needs. These leads should be closed out with a reason code and suppressed from further sequences.",
+          "Not now: the fit is real but the timing is not. There is no active problem, no budget cycle in view, or a contract running for another year. These belong in a nurture track with a defined review date, not in an open opportunity.",
+          "Wrong person: the company fits but this contact has no influence over the purchase. This is a routing problem, not a disqualification, and the right outcome is a referral to the real buyer or a new thread elsewhere in the account.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Conflating these produces the worst outcomes. Never-a-fit leads stay in nurture forever and waste follow-up effort. Not-now leads get marked dead and are never revisited when the contract ends. Wrong-person leads get booked as meetings and then stall because the attendee cannot sign anything.",
+      },
+      {
+        type: "heading",
+        text: "Write down what disqualifies",
+      },
+      {
+        type: "paragraph",
+        text: "A qualification framework tends to describe what a good lead looks like. A disqualification list is its mirror: specific, observable conditions under which the SDR should stop. Keep it short, concrete and checkable on a first call or from research alone.",
+      },
+      {
+        type: "list",
+        heading: "Examples of checkable disqualifiers",
+        items: [
+          "Company size, headcount band or turnover outside the range where the product is priced or supportable.",
+          "A hard technical prerequisite is missing, such as the CRM, platform or system your product integrates with.",
+          "A regulatory or procurement constraint rules out the sale, for example a framework the buyer is locked into that excludes your offer.",
+          "A recently signed multi-year contract with a direct competitor and no break clause the prospect can name.",
+          "No owner for the problem: nobody in the account is responsible for the outcome your product improves.",
+          "The prospect cannot or will not describe the problem in their own words after two direct attempts.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Your own list will differ, and it should be built from closed-lost reasons rather than assumptions. If your lost deals keep citing the same missing prerequisite, that prerequisite belongs on the SDR's disqualification checklist, early, where it is cheap to act on.",
+      },
+      {
+        type: "callout",
+        text: "A useful test for any disqualifier: could a new SDR check it in under two minutes, and would two SDRs reach the same answer? If not, it is a judgement call, not a rule, and it needs a clearer definition before it goes on the checklist.",
+      },
+      {
+        type: "heading",
+        text: "How to disqualify on the call without losing the relationship",
+      },
+      {
+        type: "paragraph",
+        text: "Many prospects who do not fit today become customers, referrers or hiring managers elsewhere later. How you close the conversation matters as much as the decision.",
+      },
+      {
+        type: "list",
+        items: [
+          "Say the reason plainly and without blame: this is not a fit because of a specific, factual constraint, not because the prospect did something wrong.",
+          "Give them something: a pointer to a more suitable approach, a resource, or an honest note on what would have to change for the fit to exist.",
+          "Ask permission for the future if the fit is a timing one: would it be reasonable to check back after the contract renewal date they just mentioned?",
+          "Ask who else it might suit if the fit is a wrong-person one. A short, honest disqualification is often what earns an introduction.",
+          "Keep the note honest in the CRM: record the actual reason, not a catch-all such as not interested, because the reason is the data you will use later.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Prospects tend to respect a seller who tells them the product is not right for them. It is unusual, and it makes the next message from that seller more credible rather than less.",
+      },
+      {
+        type: "heading",
+        text: "Change what you measure and reward",
+      },
+      {
+        type: "paragraph",
+        text: "None of this survives a scorecard that counts only meetings booked. If the team is paid or praised on volume alone, the checklist becomes decoration. A few adjustments make disqualification a visible, valued output:",
+      },
+      {
+        type: "list",
+        items: [
+          "Track meeting acceptance rate by SDR: the share of booked meetings the AE accepts as genuinely qualified. A rep with high volume and low acceptance is exporting their qualification work to the AE.",
+          "Report disqualifications with reason codes alongside meetings booked, so management sees the full picture of the work done on a list.",
+          "Count a well-documented disqualification as productive activity in the one-to-one, with the same attention given to a booked meeting.",
+          "Weight compensation towards accepted and progressed opportunities, not raw bookings, so the incentive points at quality.",
+          "Review disqualified leads quarterly. If a reason code is dominant, either the targeting is wrong or the list source is, and both are fixable upstream.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Close the loop with the AE",
+      },
+      {
+        type: "paragraph",
+        text: "Disqualification is also a calibration conversation. If AEs routinely reject SDR meetings for a fit reason the SDR did not catch, add that reason to the checklist. If AEs accept meetings the SDR was about to disqualify and those deals progress, the checklist is too strict. A monthly review of a small sample from both sides, accepted meetings and disqualified leads, keeps the bar honest in both directions.",
+      },
+      {
+        type: "paragraph",
+        text: "Construction businesses running business development face the same problem in a different form: the bid and no-bid decision. Early, disciplined disqualification of tenders that do not fit protects the team's time for the ones that do, and the logic transfers directly to outbound lead handling.",
+      },
+      {
+        type: "callout",
+        text: "Qualifying out is not the opposite of generating pipeline. It is what makes the pipeline you do report believable, and a believable pipeline is the only kind a sales leader can forecast from.",
+      },
+    ],
+  },
+  {
     slug: "b2b-crm-duplicate-records-outbound-double-contact",
     category: "Lead Qualification",
     title: "Duplicate Records in Your CRM: How Double-Contacting Prospects Happens and How to Stop It",
