@@ -27,6 +27,134 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-calendar-booking-links-cold-outreach-scheduling-friction",
+    category: "Appointment Setting",
+    title: "Calendar Links in Cold Outreach: When to Send a Booking Link and When to Propose Times",
+    excerpt:
+      "A booking link removes a round of emails, but sent at the wrong moment it reads as a demand. Here is how to decide between a link, proposed times and a plain question, and how to set up the calendar behind it.",
+    readTime: "7 min read",
+    date: "22 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most SDR teams settle on a scheduling habit early and never question it. Some paste a booking link into every first email. Others refuse to ever send one, on the grounds that it feels pushy. Both positions are rules of thumb standing in for a decision that depends on where the prospect is in the conversation.",
+      },
+      {
+        type: "paragraph",
+        text: "Scheduling is a small part of the process, but it is where warm interest most often leaks away. A prospect says yes, then a three-email exchange about availability follows, and the momentum is gone by the time a slot is found. The aim is to remove friction without removing the prospect's sense of choice.",
+      },
+      {
+        type: "heading",
+        text: "Why a link in the first email often backfires",
+      },
+      {
+        type: "paragraph",
+        text: "A cold first email asks the prospect to spend a few seconds deciding whether your message is relevant. A booking link asks for something much bigger: a commitment of thirty minutes of a stranger's calendar, before they have decided you are worth a reply. The link changes the ask from \"is this relevant?\" to \"will you book a meeting?\", and the second question is far easier to decline.",
+      },
+      {
+        type: "paragraph",
+        text: "There is also a signal problem. A link in a first touch looks like a template, because it is exactly what automated sequences do. For senior buyers who receive a lot of outreach, it can mark the message as bulk before they have read a word. This is the same dynamic we covered in our piece on the CTA problem in cold outreach: the lighter the ask, the more often it gets answered.",
+      },
+      {
+        type: "callout",
+        text: "A useful test: if the prospect has not yet said they are interested, you are not scheduling a meeting. You are still earning a reply. Ask for the reply first.",
+      },
+      {
+        type: "heading",
+        text: "Where a link does help",
+      },
+      {
+        type: "paragraph",
+        text: "Once a prospect has expressed interest, the situation reverses. Any delay between a yes and a confirmed time is a chance for the prospect's attention to move elsewhere, and a link is the fastest route to a locked slot.",
+      },
+      {
+        type: "list",
+        heading: "A link works well when:",
+        items: [
+          "The prospect has replied positively and asked how to proceed, or asked for a call.",
+          "They have come inbound, for example a demo request or a content download with a clear buying signal, and the expectation of a booking step already exists.",
+          "They have asked you to send over some times, and a link is the easiest way to do it. Offering both a link and two or three specific slots covers both preferences.",
+          "A colleague or champion is forwarding your details to a third person, who needs a self-serve way to find a time without a go-between.",
+          "You are rebooking a no-show, where the prospect has already agreed once and just needs a quick way back in.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Where proposing times is better",
+      },
+      {
+        type: "paragraph",
+        text: "Two or three specific times read as a personal suggestion from a person who has looked at their own diary. A link reads as a request that the prospect do the work. For senior buyers, and for relationship-driven sectors such as construction, the first usually feels more respectful.",
+      },
+      {
+        type: "list",
+        heading: "Proposed times tend to suit:",
+        items: [
+          "Senior executives and their assistants, where the assistant is the one who ends up scheduling and prefers a concrete option to evaluate.",
+          "Early replies from a prospect who is lukewarm. A specific, low-effort suggestion keeps the exchange conversational.",
+          "Construction and other site-based buyers, who may be away from a desk for much of the day and respond better to a short message they can answer from a phone.",
+          "Anyone who has said they are busy for a few weeks. Proposing a time in the first week of next month shows you listened, which a link cannot do.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "When you propose times, name the day, the date and the time zone if there is any chance of ambiguity, and give the prospect an easy way out: \"if none of those work, tell me what does.\" Offering three options across different days is enough. A long list of slots recreates the very friction you were trying to remove.",
+      },
+      {
+        type: "heading",
+        text: "Setting up the calendar behind the link",
+      },
+      {
+        type: "paragraph",
+        text: "A booking link is only as good as the calendar behind it. Many teams spend time on the email and none on the page the prospect lands on, and that page is where the booking either completes or does not.",
+      },
+      {
+        type: "list",
+        items: [
+          "Show real availability. If the page shows nothing for the next ten days, the prospect assumes you are not serious. Keep a healthy number of slots open, including some early in the week.",
+          "Set sensible buffers. A booking link that allows back-to-back meetings produces late starts and rushed discovery. Leave a gap after each call for notes and CRM updates.",
+          "Set a minimum notice period, so that nobody can book a slot an hour away and then find you are on another call.",
+          "Handle time zones deliberately. Confirm that the page displays times in the prospect's zone, or state the zone clearly. For UK-based prospects this is easy, but international attendees can easily get it wrong.",
+          "Keep the form short. Name, email and company are enough. Every extra field is a reason to abandon the booking.",
+          "Write a clear event title and description. \"Intro call\" tells the prospect nothing; a short line on what the call covers and how long it takes sets expectations and reduces no-shows.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Round-robin and routing: decide who the prospect books with",
+      },
+      {
+        type: "paragraph",
+        text: "If SDRs book meetings for account executives, the link is also a routing decision. A shared round-robin link spreads meetings evenly but can send a prospect to an AE who knows nothing about their account. A named AE link keeps context but can concentrate load on one person.",
+      },
+      {
+        type: "paragraph",
+        text: "Whichever model you choose, tie it to your routing rules rather than leaving it to individual habit. Our article on lead routing rules covers the ownership logic. The calendar tool should enforce the same rules, so that a strategic account always lands with the AE assigned to it, and a booking never creates a conflict over who owns the deal.",
+      },
+      {
+        type: "heading",
+        text: "Confirm, then protect the meeting",
+      },
+      {
+        type: "paragraph",
+        text: "A booked slot is not a held meeting. Send a confirmation immediately that includes the date, time, time zone, who will attend from your side and a one-line agenda. Add a short reminder shortly before the call, with the link to join or the address if it is in person, and make rescheduling easy. A prospect who can move the meeting with one click is far more likely to reschedule than to simply not appear. We go deeper on this in our piece on reducing no-shows.",
+      },
+      {
+        type: "paragraph",
+        text: "Finally, track what happens. Note whether each booking came from a link or from proposed times, and compare show rates and progression to a second meeting between the two. You may find your assumptions hold for senior buyers and fail for mid-level ones, or the reverse. The pattern in your own data is a better guide than any rule of thumb, including the ones above.",
+      },
+      {
+        type: "heading",
+        text: "The takeaway",
+      },
+      {
+        type: "paragraph",
+        text: "Treat the booking link as a tool for the moment after interest, not as part of the pitch. In a cold first touch, ask a light question and leave the diary out of it. Once the prospect leans in, make booking effortless: a link, or two or three specific times, or both. Then make sure the calendar behind it is accurate, well-routed and followed by a clear confirmation. Scheduling friction is small, but removing it at the right moment is one of the cheapest ways to protect pipeline you have already earned.",
+      },
+    ],
+  },
+  {
     slug: "b2b-sdr-disqualification-qualify-out-fast-pipeline-quality",
     category: "Lead Qualification",
     title: "Qualifying Out: How SDRs Should Disqualify Leads Early Without Hurting Their Numbers",
