@@ -27,6 +27,153 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-sdr-role-play-practice-objection-handling-team-training",
+    category: "Sales Development",
+    title: "SDR Role-Play That Works: How to Run Practice Sessions That Change What Reps Say on Live Calls",
+    excerpt:
+      "Most SDR role-plays are awkward, skipped when targets are tight, and forgotten by Friday. Here is how to structure short, specific practice that actually shows up in live cold calls and replies.",
+    readTime: "7 min read",
+    date: "22 Dec 2026",
+    color: "#8B5CF6",
+    content: [
+      {
+        type: "paragraph",
+        text: "Ask an SDR manager whether their team does role-play and most will say yes. Ask how often it changes what reps say on a live call and the answer gets quieter. Role-play has a bad reputation for good reasons: it is usually scheduled once a month, run as a group performance, and built around a generic scenario nobody recognises from their own day.",
+      },
+      {
+        type: "paragraph",
+        text: "Done differently, it is one of the cheapest ways to improve outbound quality, because it is the only place a rep can fail at a hard moment without losing a real prospect. This post covers how to build practice that is short, specific and tied to what is actually happening in your pipeline.",
+      },
+      {
+        type: "heading",
+        text: "Why Most Role-Play Fails",
+      },
+      {
+        type: "paragraph",
+        text: "The common failure modes are predictable. The scenario is invented by the manager and does not match the objections reps really hear. The rep playing the prospect is too friendly, or deliberately impossible. Everyone watches, so the rep being tested optimises for not looking foolish rather than for trying something new. And there is no follow-through: the session ends with 'good job' and no change to what happens on Monday's calls.",
+      },
+      {
+        type: "list",
+        heading: "Signs your role-play is performative rather than useful",
+        items: [
+          "Scenarios are written from scratch instead of pulled from real calls and replies",
+          "The 'prospect' gives in once the rep delivers a polished line",
+          "Feedback is general ('sounded confident') rather than specific ('you answered the objection before asking what was behind it')",
+          "No rep is asked to repeat the exercise after feedback",
+          "Nothing is measured afterwards, so no one knows whether it helped",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Build Scenarios From Real Conversations",
+      },
+      {
+        type: "paragraph",
+        text: "The best raw material is your own call recordings, reply threads and CRM notes. Each week, pull three to five moments where a conversation stalled or went sideways: a prospect who said 'send me some information' and went quiet, a gatekeeper who blocked a call, a reply that said 'we already use someone' and got a weak response.",
+      },
+      {
+        type: "paragraph",
+        text: "Write each one up in two or three lines: who the prospect is, what they said word for word, and what the rep said back. Remove names. This is the practice scenario. Reps recognise it immediately because it happened to them or a colleague, and that recognition is what makes the exercise feel worth doing.",
+      },
+      {
+        type: "callout",
+        text: "A useful rule: if a scenario cannot be traced back to a real call, email or LinkedIn reply from the last month or so, do not use it in practice.",
+      },
+      {
+        type: "heading",
+        text: "Keep Sessions Short and Narrow",
+      },
+      {
+        type: "paragraph",
+        text: "Thirty-minute sessions covering a whole call from opener to booking tend to produce vague feedback. A better format is fifteen minutes on one moment. For example, only the first fifteen seconds of a cold call. Or only the response to 'not interested'. Or only the reply to a prospect who asks for pricing before a meeting.",
+      },
+      {
+        type: "list",
+        heading: "A simple fifteen-minute structure",
+        items: [
+          "Minutes 0-2: the manager reads out the real scenario and the real prospect line",
+          "Minutes 2-5: two reps run it in pairs, one as the prospect, using only what the real prospect said as their script",
+          "Minutes 5-8: the observer, not the manager, gives one specific observation and one question",
+          "Minutes 8-12: the rep tries again, changing one thing",
+          "Minutes 12-15: the group agrees a single phrase or approach to test on live calls this week",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The repeat attempt matters more than the first. A rep who runs the same moment twice with a deliberate change experiences the difference, and that is what sticks. A rep who gets feedback once and moves on mostly does not.",
+      },
+      {
+        type: "heading",
+        text: "Make the Prospect Role Realistic",
+      },
+      {
+        type: "paragraph",
+        text: "Whoever plays the prospect needs a brief. Real buyers are rarely hostile. They are busy, mildly sceptical, and looking for the quickest polite way to end the call. They respond to relevance and are not moved by enthusiasm. Give the person playing the prospect a short brief: their role, their current priorities, what they would actually say, and one condition under which they would agree to a next step.",
+      },
+      {
+        type: "paragraph",
+        text: "That last point is important. If a rep cannot win the exercise by doing something good, they learn nothing. If they can win it by saying one thing sloppily, they learn the wrong thing. The prospect should concede only when the rep does something the real buyer would respond to: asks a good question, shows they understand the prospect's situation, or makes a small, specific request.",
+      },
+      {
+        type: "heading",
+        text: "Practise Replies and Messages, Not Just Calls",
+      },
+      {
+        type: "paragraph",
+        text: "Role-play is usually pictured as a phone exercise, but a good share of outbound now happens in email and LinkedIn replies. The same approach works in writing. Take an actual reply, such as 'not the right time, try again next quarter', and have each rep write their response in five minutes without discussing it. Then compare the drafts side by side.",
+      },
+      {
+        type: "paragraph",
+        text: "Written practice has an advantage: it is easy to review quietly, it removes the performance pressure, and the best version can go straight into your shared reply library. It also surfaces a common issue fast, which is reps who reply to an objection by restating the pitch rather than acknowledging what the prospect actually said.",
+      },
+      {
+        type: "heading",
+        text: "Tie Practice to What You Measure",
+      },
+      {
+        type: "paragraph",
+        text: "Role-play only earns its time if it changes something observable. Before each session, decide what you expect to shift. It might be the proportion of cold calls that get past the first thirty seconds, the share of 'send me information' responses that turn into a conversation, or the reply rate to a particular message. Pick one measure from your existing reporting rather than inventing a new one.",
+      },
+      {
+        type: "paragraph",
+        text: "After two to three weeks, check whether that measure moved for the reps who practised it. Be honest about small samples: a handful of calls will not prove anything either way. What you are looking for is direction and whether reps are actually using the agreed phrase on live calls, which you can check through call recordings or a quick listen to a sample.",
+      },
+      {
+        type: "heading",
+        text: "Who Should Run It",
+      },
+      {
+        type: "paragraph",
+        text: "The manager does not need to run every session. Rotating the facilitation role among reps builds ownership, and it forces the person running it to think carefully about what good looks like. Senior reps and account executives are worth inviting occasionally, since they hear later-stage objections that SDRs rarely get to practise answering, such as pricing, procurement and competitor comparisons.",
+      },
+      {
+        type: "paragraph",
+        text: "New starters benefit from daily short practice during their first weeks, with a narrow focus on the opener and the two or three most common objections. It is also a low-risk way to let them hear how experienced reps sound before they pick up the phone to real prospects.",
+      },
+      {
+        type: "heading",
+        text: "A Weekly Rhythm You Can Actually Keep",
+      },
+      {
+        type: "list",
+        items: [
+          "Monday: manager or rotating rep selects three real moments from the previous week",
+          "Mid-week: one fifteen-minute session on a single moment, with a repeat attempt",
+          "Friday: reps report whether they used the agreed approach on live calls and what happened",
+          "Following Monday: keep, adjust or drop the approach, then pick new moments",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The aim is a habit that is small enough to survive a busy week. A fifteen-minute session that happens every week will do more than a ninety-minute workshop that happens every quarter and gets cancelled when targets are tight.",
+      },
+      {
+        type: "callout",
+        text: "Practice is not a substitute for good targeting or a sound offer. If a team is calling the wrong accounts, better objection handling will only make them more polite about being turned down. Fix list quality and messaging first, then use role-play to sharpen delivery.",
+      },
+    ],
+  },
+  {
     slug: "b2b-calendar-booking-links-cold-outreach-scheduling-friction",
     category: "Appointment Setting",
     title: "Calendar Links in Cold Outreach: When to Send a Booking Link and When to Propose Times",
