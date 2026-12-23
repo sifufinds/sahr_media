@@ -27,6 +27,152 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-next-step-discipline-dated-buyer-confirmed-pipeline",
+    category: "B2B Growth",
+    title: "Next-Step Discipline: Why Every Open Deal Needs a Dated, Buyer-Confirmed Next Action",
+    excerpt:
+      "'Following up next week' is not a next step. Here is how to define a real one, record it in your CRM, and use it to separate live deals from pipeline that is quietly dying.",
+    readTime: "7 min read",
+    date: "23 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "Open a typical B2B pipeline report and look at the 'next step' field. You will usually find some mix of 'Follow up', 'Chase for feedback', 'Waiting on legal' and, for a good share of deals, nothing at all. Each of those entries describes something the seller intends to do. None of them describes something the buyer has agreed to do.",
+      },
+      {
+        type: "paragraph",
+        text: "That distinction is the whole subject of this post. A deal with a dated, buyer-confirmed next action is moving. A deal without one is drifting, whatever stage the CRM says it is in. Treating next steps as a discipline rather than a free-text afterthought is one of the cheapest ways to make a pipeline more honest.",
+      },
+      {
+        type: "heading",
+        text: "What a Real Next Step Looks Like",
+      },
+      {
+        type: "paragraph",
+        text: "A real next step has four properties. It is a specific action, it has a date, it has a named owner, and the buyer has explicitly agreed to it. 'Send over the proposal' fails the test: it is your action, with no buyer commitment attached. 'Priya will share the proposal with her finance director before our call on Thursday 14th at 10:00, where we will walk through pricing together' passes.",
+      },
+      {
+        type: "list",
+        heading: "The four tests for a next step",
+        items: [
+          "Specific: it names an action, not an intention ('review the security questionnaire', not 'progress things')",
+          "Dated: a calendar date or a booked meeting, not 'next week' or 'soon'",
+          "Owned: a named person is responsible, and at least one of them sits on the buyer side",
+          "Agreed: the buyer said yes to it out loud or in writing, rather than you assuming it",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The strongest next step is a meeting that is already in both calendars. It is hard to ghost a calendar invite without at least declining it, and a decline is information. A vague promise to reconnect gives the buyer a polite way to disappear without ever saying no.",
+      },
+      {
+        type: "heading",
+        text: "Why Weak Next Steps Hide Dead Deals",
+      },
+      {
+        type: "paragraph",
+        text: "Most stalled deals do not announce themselves. The buyer stops replying, the seller sends a gentle nudge, and the opportunity sits at the same stage with a close date that keeps getting pushed. Because the seller's next step is always 'follow up', the CRM never records that nothing has actually happened on the buyer's side for weeks.",
+      },
+      {
+        type: "paragraph",
+        text: "Requiring a buyer-confirmed action changes what the data shows. If the last agreed next step was a call on the 3rd and it is now the 20th with nothing booked, that is visible at a glance. The deal has a gap, and the gap has a start date. That is far more useful in a pipeline review than a stage name and a probability percentage that nobody believes.",
+      },
+      {
+        type: "callout",
+        text: "A useful rule of thumb: if you cannot name the next thing the buyer will do, and when, you do not have a late-stage deal. You have a conversation that used to be going well.",
+      },
+      {
+        type: "heading",
+        text: "How to Secure One at the End of Every Interaction",
+      },
+      {
+        type: "paragraph",
+        text: "The moment to get a next step is before the call or meeting ends, while the buyer is still engaged. After the call, you are negotiating by email against everything else in their inbox. Build the ask into the close of every conversation.",
+      },
+      {
+        type: "list",
+        heading: "Phrases that work in practice",
+        items: [
+          "'Before we finish, what would you like to happen between now and our next conversation?'",
+          "'Shall we put 30 minutes in the diary now so we are not trading emails to find a slot?'",
+          "'Who else needs to see this, and could we get them on the next call?'",
+          "'What would need to be true for you to feel comfortable moving to a pilot?'",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The last two questions matter because they turn a vague next step into a progression. Bringing in another stakeholder, or agreeing the criteria for the following stage, are actions that move a deal forward. Another 'catch-up' call usually does not.",
+      },
+      {
+        type: "paragraph",
+        text: "If the buyer will not commit to anything, that is also a result. Say so plainly: 'It sounds like the timing is not right at the moment. Would it be more useful if I came back to you in the new quarter?' Either they re-engage with a real step, or you have honestly moved the deal into a nurture track instead of leaving it in the forecast.",
+      },
+      {
+        type: "heading",
+        text: "Recording Next Steps in the CRM So They Can Be Used",
+      },
+      {
+        type: "paragraph",
+        text: "A free-text field gets filled with free-text habits. If your CRM allows it, split the information into two fields: a next-step description and a next-step date. Make the date mandatory for any opportunity past the first qualifying stage, and have reps update both after every meaningful interaction, not just when the deal changes stage.",
+      },
+      {
+        type: "list",
+        heading: "Reports worth building once the date field exists",
+        items: [
+          "Open opportunities with no next-step date at all",
+          "Opportunities where the next-step date is in the past",
+          "Opportunities where the next step has not changed in more than two weeks",
+          "Late-stage deals where no buyer-side contact has been involved in the last agreed action",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "None of these reports requires new tooling. Most mainstream CRMs can produce them from standard fields. The hard part is the habit, which is why the weekly pipeline review is where this discipline lives or dies. If managers ask 'what is the next step and who agreed to it?' for every deal, reps start capturing real answers because they know the question is coming.",
+      },
+      {
+        type: "heading",
+        text: "Using Next Steps to Clean Up Your Forecast",
+      },
+      {
+        type: "paragraph",
+        text: "Once next steps are dated and buyer-confirmed, forecast conversations get shorter and more accurate. A deal in the commit category should have a next step inside the coming days, with a named buyer involved in it. A deal whose next step is weeks away, or is only a seller action, is a candidate for downgrading, regardless of how confident the rep feels.",
+      },
+      {
+        type: "paragraph",
+        text: "This also protects reps. Pushing a deal from commit to best case because there is no confirmed step is a factual call based on evidence, not a judgement on anyone's optimism. Over a few quarters, teams usually find that the deals they would have flagged as weak on next-step quality were the ones that slipped or died.",
+      },
+      {
+        type: "heading",
+        text: "Common Objections From Reps",
+      },
+      {
+        type: "paragraph",
+        text: "Expect some pushback. Reps may say that asking for commitments feels pushy, that senior buyers do not want to be pinned down, or that updating two fields after every call is admin overhead. All three have answers.",
+      },
+      {
+        type: "list",
+        items: [
+          "Pushy: asking 'what should happen next?' is a normal part of a professional conversation, and most buyers appreciate clarity about the process",
+          "Senior buyers: they often have assistants who can book time instantly, and a short, specific request is easier to accept than an open-ended one",
+          "Admin overhead: the update takes under a minute and replaces the longer, vaguer explanation the rep would otherwise give in the pipeline review",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Putting It Into Practice This Month",
+      },
+      {
+        type: "paragraph",
+        text: "You do not need to redesign your sales process. Start with three changes. First, audit every open opportunity this week and mark each next step as pass or fail against the four tests. Second, add a required next-step date field for opportunities past qualification. Third, change the opening question of your pipeline review from 'where is this deal?' to 'what has the buyer agreed to do next?'",
+      },
+      {
+        type: "paragraph",
+        text: "After a month, compare the pipeline you would have forecast before the audit with the pipeline you now believe. The gap between the two is the amount of optimism that was sitting in your CRM, and closing it is worth more than any number of extra top-of-funnel activities.",
+      },
+    ],
+  },
+  {
     slug: "b2b-sdr-role-play-practice-objection-handling-team-training",
     category: "Sales Development",
     title: "SDR Role-Play That Works: How to Run Practice Sessions That Change What Reps Say on Live Calls",
