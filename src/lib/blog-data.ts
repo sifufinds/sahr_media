@@ -27,6 +27,134 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-closed-won-handover-sales-to-onboarding-customer-success",
+    category: "Sales Development",
+    title: "The Closed-Won Handover: Passing a New B2B Customer to Onboarding Without Losing What the Buyer Told You",
+    excerpt:
+      "The deal is signed, the rep moves on, and the customer is asked the same discovery questions again. Here is how to structure a handover that carries the buyer's context, promises and politics across to the team delivering the work.",
+    readTime: "7 min read",
+    date: "23 Dec 2026",
+    color: "#10B981",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most sales processes are designed with great care up to the signature and then fall off a cliff. The rep marks the opportunity closed-won, posts a celebratory message, and starts on the next deal. Meanwhile the onboarding or delivery team receives a contract, an order form and, if the buyer is lucky, a few lines of notes.",
+      },
+      {
+        type: "paragraph",
+        text: "The buyer, however, does not experience a handover. They experience a company that spent months learning about their problem and then appeared to forget all of it. The first onboarding call opens with questions they already answered during discovery. That is a poor start to a relationship, and it is entirely avoidable.",
+      },
+      {
+        type: "heading",
+        text: "What Gets Lost Between Sales and Delivery",
+      },
+      {
+        type: "paragraph",
+        text: "The contract captures what was bought. It rarely captures why. Over the course of a sales cycle the rep accumulates a great deal of information that never makes it into a formal document: what the buyer is personally measured on, which stakeholder was sceptical, what the internal deadline is and where it came from, and which competitor they nearly chose.",
+      },
+      {
+        type: "list",
+        heading: "The context that most often disappears at handover",
+        items: [
+          "The buyer's real success criteria, in their words, rather than the generic outcomes on your website",
+          "Verbal commitments made in the late stages ('we can have the integration ready for your January launch')",
+          "Who the champion is, who signs, and who will actually use the product day to day",
+          "Known risks: a stakeholder who opposed the purchase, a legacy system that complicates migration, a team that is already stretched",
+          "What was explicitly left out of scope, and what the buyer expects to come later",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Verbal commitments deserve special attention. A promise made on a call to get a deal over the line becomes an expectation the moment the contract is signed. If the delivery team does not know about it, the first they hear is when the customer raises it as a complaint.",
+      },
+      {
+        type: "heading",
+        text: "Build the Handover Into the Sales Process, Not After It",
+      },
+      {
+        type: "paragraph",
+        text: "A handover document written after the deal closes is written from memory, in a hurry, by someone whose attention has already moved on. The better pattern is to treat it as a running record. The rep captures success criteria, stakeholders and commitments in the CRM as they learn them, so that at closed-won the handover is mostly a matter of reviewing and completing what already exists.",
+      },
+      {
+        type: "paragraph",
+        text: "This also improves the sales process itself. If a rep cannot fill in the success criteria field for a late-stage deal, that is a qualification gap worth knowing about before the forecast call, not after the contract is signed. A handover template doubles as a check that discovery was thorough.",
+      },
+      {
+        type: "callout",
+        text: "If the handover note could have been written about any customer, it was not specific enough. Good handover context names people, dates and the buyer's own phrasing.",
+      },
+      {
+        type: "heading",
+        text: "What a Useful Handover Contains",
+      },
+      {
+        type: "paragraph",
+        text: "Keep the template short enough that reps will actually complete it, and structured enough that the receiving team can scan it in a few minutes. One page is a reasonable target. The aim is not completeness but making sure the highest-consequence information travels.",
+      },
+      {
+        type: "list",
+        heading: "A practical handover template",
+        items: [
+          "Why they bought: the problem, the trigger event and the cost of doing nothing, in the buyer's language",
+          "Success criteria: what the buyer will use to judge whether this worked, and by when",
+          "People: champion, economic buyer, day-to-day users, and anyone with a veto or an axe to grind",
+          "Commitments made: anything promised outside the contract, with who made it and when",
+          "Risks and sensitivities: technical constraints, internal politics, past bad experiences with vendors",
+          "Competitors considered: and what tipped the decision, which tells delivery what to reinforce",
+          "Agreed next steps: the first dated action on the customer side",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Run a Live Handover Conversation, Not Just a Document",
+      },
+      {
+        type: "paragraph",
+        text: "A written note is necessary but not sufficient. A short call between the rep and the person who will own onboarding lets the receiving party ask the questions the document did not anticipate. Fifteen to thirty minutes is usually enough. For larger or more complex accounts, bring the delivery lead into the final stage of the sale so that the buyer has already met them before signing.",
+      },
+      {
+        type: "paragraph",
+        text: "That early introduction also makes the commitments you are making more realistic. A delivery lead who hears 'we will have you live in six weeks' before it is said to the customer can say whether it is achievable. This is far cheaper than discovering the gap in week three.",
+      },
+      {
+        type: "heading",
+        text: "The Customer-Facing Side: A Warm Introduction",
+      },
+      {
+        type: "paragraph",
+        text: "The buyer should see the handover as a deliberate step, not a disappearance. Send a short joint message from the rep that introduces the onboarding contact, restates what the customer is trying to achieve in one or two sentences, and confirms the first meeting date. Showing that you have carried their context across is the single most reassuring thing you can do at this point.",
+      },
+      {
+        type: "paragraph",
+        text: "The rep should also stay visible for a defined period rather than vanishing. Agreeing that they remain available for a few weeks, for questions about what was discussed during the sale, gives the delivery team a fallback and gives the customer someone familiar to escalate to.",
+      },
+      {
+        type: "heading",
+        text: "Close the Loop: Feeding Delivery Insight Back to Sales",
+      },
+      {
+        type: "paragraph",
+        text: "The handover should work in both directions. The onboarding team learns things in the first weeks that sales never saw: where the stated problem differed from the real one, which promised outcomes proved difficult, and what customers value once they are using the product. Reviewing a handful of recent handovers every quarter, with both teams in the room, shows where discovery is thin and where expectations are being set too high.",
+      },
+      {
+        type: "paragraph",
+        text: "These patterns are also useful beyond the accounts concerned. Early-life problems that recur across customers point to a messaging or qualification issue upstream. That is the kind of insight that sharpens targeting and outbound messaging, and it is only visible if someone is looking at what happens after the deal closes.",
+      },
+      {
+        type: "heading",
+        text: "Where to Start",
+      },
+      {
+        type: "paragraph",
+        text: "You do not need new software. Add three or four required fields to your closed-won stage (success criteria, stakeholders, commitments, risks), agree who owns the receiving end, and hold a short live handover for every new customer. Then review a few after 60 days and ask the delivery team what they wished they had known. Adjust the template from there.",
+      },
+      {
+        type: "paragraph",
+        text: "A signed contract is the end of the sales cycle but the start of the evidence the customer will use to decide whether they chose well. A clean handover is how the promises made in the sale are still known by the people who have to keep them.",
+      },
+    ],
+  },
+  {
     slug: "b2b-next-step-discipline-dated-buyer-confirmed-pipeline",
     category: "B2B Growth",
     title: "Next-Step Discipline: Why Every Open Deal Needs a Dated, Buyer-Confirmed Next Action",
