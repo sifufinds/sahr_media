@@ -27,6 +27,132 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-cost-of-inaction-discovery-quantify-status-quo",
+    category: "Lead Qualification",
+    title: "Quantifying the Cost of Inaction: How to Make the Status Quo a Real Competitor in Discovery",
+    excerpt:
+      "Buyers rarely choose between you and a rival. They choose between you and carrying on as they are. Here is how to put a credible, buyer-owned number on the status quo before the proposal stage.",
+    readTime: "7 min read",
+    date: "23 Dec 2026",
+    color: "#8B5CF6",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most B2B deals are not lost to a named competitor. They are lost to the option that needs no approval, no budget line and no change of habit: doing nothing. The buyer agrees the problem exists, likes the demo, and then the deal drifts because carrying on as they are feels free.",
+      },
+      {
+        type: "paragraph",
+        text: "It is not free, but nobody has written the cost down. If the only numbers in the conversation are your price and your promised benefit, the buyer compares a certain spend with an uncertain gain. Quantifying the cost of inaction during discovery changes that comparison. It puts a figure on the other side of the scale, and, crucially, the buyer supplies it.",
+      },
+      {
+        type: "heading",
+        text: "Why Pain Alone Does Not Create Urgency",
+      },
+      {
+        type: "paragraph",
+        text: "Reps are trained to find pain, and most discovery calls surface plenty of it. 'Our reporting is manual.' 'Leads fall through the cracks.' 'Onboarding takes too long.' These are real, but they are also familiar. The buyer has lived with them for months or years, which is exactly why they feel tolerable.",
+      },
+      {
+        type: "paragraph",
+        text: "Pain becomes a priority when it is attached to something the buyer is accountable for and a point in time. A frustration is a complaint. A frustration that puts a quarterly target at risk, or that will get worse after a planned expansion, is a business problem with a deadline.",
+      },
+      {
+        type: "heading",
+        text: "The Four Types of Cost Worth Uncovering",
+      },
+      {
+        type: "list",
+        heading: "Where the cost of the status quo usually sits",
+        items: [
+          "Time: hours per week spent on manual work, rework or chasing information, multiplied by the people doing it",
+          "Revenue: deals, renewals or tenders that are lost, delayed or never pursued because of the current process",
+          "Risk: compliance exposure, key-person dependency, or a system nearing end of support",
+          "Opportunity: initiatives the team cannot start because they are consumed by the current workload",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Not every deal has all four. Time costs are the easiest to find and the easiest to dismiss, because salaries are already budgeted. Revenue and risk costs carry more weight with senior buyers, but they are harder to get precise answers on. A good discovery call usually needs at least one cost in the revenue or risk category before the case is strong enough to take to a budget holder.",
+      },
+      {
+        type: "heading",
+        text: "Questions That Get the Buyer to Do the Maths",
+      },
+      {
+        type: "paragraph",
+        text: "The rule is simple: the buyer states the numbers, you do the arithmetic out loud, and they correct it. If you present a figure of your own, it becomes your claim and they will challenge it. If they say it, it is theirs.",
+      },
+      {
+        type: "list",
+        heading: "Question patterns that work",
+        items: [
+          "'How often does that happen, and who has to deal with it when it does?'",
+          "'Roughly how long does it take each time? And how many of those a month?'",
+          "'When that deal slipped, what was it worth to you?'",
+          "'If nothing changes, where do you expect this to be in six months?'",
+          "'What happens to the plan if this is still unresolved by the end of the quarter?'",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Then play it back: 'So if I have this right, it is around four people, a few hours each week, and two deals this year that stalled at that step. Have I got that roughly right?' Rough is fine. A buyer who corrects your arithmetic is engaging with the number, which is the point. Ranges are better than false precision, and an honest 'we have never measured it' is useful information too, because it tells you the next step might be helping them measure it.",
+      },
+      {
+        type: "heading",
+        text: "Make the Number Stand Up Without Overreaching",
+      },
+      {
+        type: "paragraph",
+        text: "There is a failure mode on the other side. A rep who inflates the cost of inaction, stacks assumptions or presents a huge annual figure built on guesses loses credibility with exactly the people who need to be convinced. Finance leaders in particular will discount anything that looks engineered.",
+      },
+      {
+        type: "list",
+        heading: "Rules for keeping the figure credible",
+        items: [
+          "Use the buyer's own inputs and say which ones they are",
+          "Choose conservative assumptions and show them, so the buyer can adjust them",
+          "Separate the hard costs (time, spend) from the softer ones (risk, opportunity) rather than adding them into one headline number",
+          "Never attribute your own invented figures or an unsourced industry average to the buyer's situation",
+          "If you cite an external number, name the source so the buyer can check it",
+        ],
+      },
+      {
+        type: "callout",
+        text: "A cost-of-inaction figure that the buyer would defend in their own budget meeting is worth far more than a bigger one that only works on your slide.",
+      },
+      {
+        type: "heading",
+        text: "Carry the Number Through the Deal",
+      },
+      {
+        type: "paragraph",
+        text: "The figure is only useful if it survives past the discovery call. Record it in the CRM in the buyer's words, with the date and the source of each input. Reference it in the follow-up email, in the proposal and in any business case you help the champion write. When a deal stalls, it is the first thing to revisit: has the cost changed, has the deadline moved, or has someone else decided it is not a priority?",
+      },
+      {
+        type: "paragraph",
+        text: "It also makes qualification more honest. If a prospect cannot or will not describe what the problem costs, and nobody senior owns it, that is a strong sign the deal is a no-decision in waiting. Better to find that out in week two than week twelve. Pair this with a dated, buyer-confirmed next step and the pipeline stops carrying deals that have an interested contact but no reason to move.",
+      },
+      {
+        type: "heading",
+        text: "A Simple Checklist for Discovery",
+      },
+      {
+        type: "list",
+        items: [
+          "Have we named a specific problem tied to a goal the buyer is accountable for?",
+          "Do we have at least one buyer-stated number, with its inputs?",
+          "Do we know what happens, and by when, if nothing changes?",
+          "Does the person who owns the budget recognise the problem, or only the person we spoke to?",
+          "Is the figure recorded in the CRM in the buyer's own words?",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If most of those are a no after two calls, the deal is not ready for a proposal. The most useful thing a rep can do at that point is not to send a better deck, but to go back and finish the discovery.",
+      },
+    ],
+  },
+  {
     slug: "b2b-closed-won-handover-sales-to-onboarding-customer-success",
     category: "Sales Development",
     title: "The Closed-Won Handover: Passing a New B2B Customer to Onboarding Without Losing What the Buyer Told You",
