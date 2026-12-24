@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "b2b-forecast-categories-commit-best-case-pipeline-evidence-rules",
   "cold-outreach-construction-estimators-pre-construction-teams",
   "b2b-cost-of-inaction-discovery-quantify-status-quo",
   "b2b-closed-won-handover-sales-to-onboarding-customer-success",

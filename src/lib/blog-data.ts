@@ -27,6 +27,131 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-forecast-categories-commit-best-case-pipeline-evidence-rules",
+    category: "B2B Growth",
+    title: "Forecast Categories in B2B Sales: Setting Evidence Rules for Commit, Best Case and Pipeline",
+    excerpt:
+      "A forecast is only as honest as the rules for what goes in each category. Here is how to define commit, best case and pipeline by evidence rather than by rep confidence, and how to run the call that tests them.",
+    readTime: "7 min read",
+    date: "24 Dec 2026",
+    color: "#8B5CF6",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most B2B teams sort deals into forecast categories, usually some version of commit, best case and pipeline. The labels are rarely the problem. The problem is that nobody has written down what a deal must have to earn each label, so the categories end up measuring how optimistic each rep feels that week. One rep's commit is another rep's best case, and the leadership forecast becomes a sum of personalities.",
+      },
+      {
+        type: "paragraph",
+        text: "This post is about replacing that with evidence rules: a short, written list of things that must be true, and visible in the CRM, before a deal can sit in each category. It applies equally to a SaaS team forecasting software contracts and a construction supplier forecasting project-based orders, and it works at any team size.",
+      },
+      {
+        type: "heading",
+        text: "Why Confidence-Based Forecasting Fails",
+      },
+      {
+        type: "paragraph",
+        text: "When a category is defined by how likely the rep thinks the deal is to close, three predictable distortions appear. Reps who fear scrutiny sandbag, holding back deals they are fairly sure of so they can beat the number. Reps who fear a difficult conversation do the opposite and keep a stalled deal in commit because moving it down invites questions. And the most recent conversation dominates: a good call on Tuesday lifts a deal that has not changed in any verifiable way.",
+      },
+      {
+        type: "paragraph",
+        text: "None of this is dishonesty. It is what happens when a judgement call has no checklist behind it. The fix is not a better forecasting tool or a more forceful manager. It is moving the question from 'how do you feel about this deal?' to 'what has the buyer done that supports this category?'",
+      },
+      {
+        type: "heading",
+        text: "Define Each Category by Buyer Actions",
+      },
+      {
+        type: "paragraph",
+        text: "The useful property of buyer actions is that they can be checked. A buyer either has or has not confirmed a decision date, introduced you to the person who signs, or sent the contract to their legal team. Rep sentiment cannot be audited; these can. The exact criteria will depend on your sales process, but a workable starting set looks like this.",
+      },
+      {
+        type: "list",
+        heading: "Example evidence rules by category",
+        items: [
+          "Commit: the economic buyer has been met directly, a decision or signature date has been stated by the buyer, the commercial terms have been shared and not rejected, and any procurement, security or legal steps are known, scheduled and owned by named people",
+          "Best case: a real need and a funded budget are confirmed, the buying process is understood, and there is a dated, buyer-confirmed next step, but at least one commit condition is still open, such as no direct access to the signer or terms not yet reviewed",
+          "Pipeline: the opportunity is qualified and active, but one or more of need, budget, authority or timeline is unconfirmed, or the next step is on your side only",
+          "Omitted or at risk: no buyer-confirmed next action, or the stated decision date has passed without a new one, regardless of how the last conversation felt",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Keep the list short. Four or five conditions per category that a rep can answer yes or no to will be used. A two-page rubric will be ignored by the second week.",
+      },
+      {
+        type: "heading",
+        text: "Make the Evidence Visible in the CRM",
+      },
+      {
+        type: "paragraph",
+        text: "Rules that live in a slide deck do not change behaviour. The evidence needs to sit in fields that the forecast view can read. In practice that means a small number of required fields on the opportunity: the economic buyer's name and whether you have met them, the buyer-stated decision date, the procurement or legal steps outstanding, and the dated next step. If those fields are empty, the deal cannot be moved to commit.",
+      },
+      {
+        type: "paragraph",
+        text: "Most CRMs can enforce this with validation on stage or category changes. If yours cannot, a weekly report that flags any commit deal with a blank field does most of the job. The point is that the system makes the missing evidence obvious before the forecast call, so the call is not spent discovering it.",
+      },
+      {
+        type: "heading",
+        text: "How to Run the Forecast Call",
+      },
+      {
+        type: "paragraph",
+        text: "A forecast call that works through every deal in the pipeline will take too long and teach nobody anything. Spend the time on commit and the top of best case, and run each deal against the evidence rules rather than asking for a narrative.",
+      },
+      {
+        type: "list",
+        heading: "Questions that test a commit deal",
+        items: [
+          "What has the buyer said or done in the last seven days that moved this forward?",
+          "Who signs, and when did you last speak to them directly?",
+          "What is the buyer's stated reason for the decision date, and what happens on their side if it slips?",
+          "Which step could still stop this deal, and who owns it?",
+          "If this deal had to move to best case today, what is the single missing item?",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The last question is the most useful. It gives the rep a respectable way to downgrade a deal by naming what is missing, which turns a category change from an admission of failure into a precise statement about the deal. Teams that treat downgrades as normal and informative tend to forecast more accurately than teams that treat them as embarrassing.",
+      },
+      {
+        type: "heading",
+        text: "Track Category Accuracy, Not Just the Total",
+      },
+      {
+        type: "paragraph",
+        text: "Teams usually compare the forecast total with the actual result and stop there. That hides where the errors come from. Each period, record which deals were in each category at the start, and which closed, slipped or were lost. After a few cycles you will have a real picture of how your own categories behave: how many commit deals actually close in the period, what typically moves a best-case deal into commit, and which reps' commit calls are reliable.",
+      },
+      {
+        type: "paragraph",
+        text: "Use your own history for this rather than borrowing conversion percentages from an industry blog. Your sales cycle, deal size and buyer type determine how categories convert, and a number from somebody else's data will mislead more than it helps. If you do not have enough history yet, say so and treat the first few cycles as calibration.",
+      },
+      {
+        type: "heading",
+        text: "Handling Slipped Deals Honestly",
+      },
+      {
+        type: "paragraph",
+        text: "Slippage is the part of forecasting most teams handle worst. A deal that misses its close date is usually left in place with a new date typed over the old one. Instead, treat a slipped date as an event that needs an explanation. Ask what changed, whether the buyer set the new date or the rep guessed it, and whether the deal still meets the evidence rules for its category. A deal that slips twice with no new buyer commitment should drop a category automatically.",
+      },
+      {
+        type: "callout",
+        text: "A forecast category is a claim about evidence, not about confidence. If you cannot point to what the buyer did, the deal belongs one category lower.",
+      },
+      {
+        type: "heading",
+        text: "Getting the Team to Accept It",
+      },
+      {
+        type: "paragraph",
+        text: "Reps will resist rules that look like a trap. Introduce them as protection: a deal that meets the written criteria is safe from managerial second-guessing, and a rep who downgrades early because the evidence is missing is doing the job well. Start by applying the rules to the next quarter only, leave existing deals as they are for the first review, and ask the team to challenge any criterion that does not match how your buyers really decide. A rubric the team helped shape is far more likely to be used honestly.",
+      },
+      {
+        type: "paragraph",
+        text: "Finally, keep the forecast separate from performance management in how you talk about it. If a low commit number is punished, reps will inflate it. If an accurate number is rewarded, even when it is lower than hoped, you will start to see the real pipeline, and that is the only version you can improve.",
+      },
+    ],
+  },
+  {
     slug: "cold-outreach-construction-estimators-pre-construction-teams",
     category: "Construction Marketing",
     title: "Cold Outreach to Construction Estimators and Pre-Construction Teams: Reaching the People Who Decide Who Gets Priced",
