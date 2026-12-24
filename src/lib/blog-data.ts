@@ -27,6 +27,173 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-cold-outreach-facilities-management-fm-contractors-saas",
+    category: "Construction Marketing",
+    title: "Cold Outreach to Facilities Management Firms and FM Teams: What Differs From Selling to Contractors",
+    excerpt:
+      "Facilities management buyers run on contracts, SLAs and compliance evidence, not projects. Here is how to split the audience, pick operational hooks, use contract events as triggers and qualify FM prospects properly.",
+    readTime: "6 min read",
+    date: "24 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "Facilities management is one of the most overlooked buyer groups in UK B2B outbound. FM firms and in-house facilities teams run a huge volume of recurring work across many sites: planned maintenance, reactive repairs, statutory compliance checks, subcontractor management and reporting to clients. That makes them heavy users of software, and it makes them a different kind of prospect from the construction contractors most outbound teams are used to targeting.",
+      },
+      {
+        type: "paragraph",
+        text: "If you sell SaaS, data, or services into this space and your outreach reads like a generic contractor sequence, it will miss. This post covers how FM buying actually works, who to contact, and what to say.",
+      },
+      {
+        type: "heading",
+        text: "Why FM is not the same as construction",
+      },
+      {
+        type: "paragraph",
+        text: "A contractor wins a project, delivers it and moves on. An FM provider wins a contract, often for several years, and is then judged continuously against service level agreements and KPIs. The commercial pressure sits in a different place.",
+      },
+      {
+        type: "list",
+        heading: "The differences that matter for outreach:",
+        items: [
+          "Revenue is contract-based and recurring, so retention and renewal dates matter more than a single tender.",
+          "Margin is thin and driven by labour, travel time and subcontractor cost, so efficiency arguments land harder than growth arguments.",
+          "Performance is measured against SLAs, so missed response times and failed audits carry direct financial and reputational cost.",
+          "Work is spread across many sites and many engineers, which makes visibility and data capture a permanent problem.",
+          "A contract change often involves TUPE transfers and a mobilisation period, which creates short windows when systems are replaced.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "These facts shape what a relevant first line looks like. A message about winning more projects is irrelevant to an FM operations director. A message about proving SLA compliance, or reducing wasted engineer visits, is not.",
+      },
+      {
+        type: "heading",
+        text: "Two buyer groups, not one",
+      },
+      {
+        type: "paragraph",
+        text: "The first mistake is treating 'facilities management' as a single audience. There are at least two.",
+      },
+      {
+        type: "list",
+        heading: "The groups to separate in your list:",
+        items: [
+          "FM service providers (the outsourced firms): commercial pressure, SLA performance, margin, contract wins and mobilisations. Titles include Operations Director, Managing Director, Head of Business Improvement, Head of Technology and Contract Director.",
+          "In-house and client-side facilities teams (hospitals, universities, retail estates, corporate offices, housing portfolios): budget discipline, compliance risk, supplier performance and reporting upwards. Titles include Head of Facilities, Estates Director, Facilities Manager and Head of Property Operations.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Do not send the same sequence to both. The provider cares about delivering to a contract. The client-side team cares about whether the provider delivers. Your offer may suit one and not the other, so decide that before you build the list.",
+      },
+      {
+        type: "heading",
+        text: "Pick problems that show up in their daily work",
+      },
+      {
+        type: "paragraph",
+        text: "FM teams are practical and sceptical of anything that sounds like technology for its own sake. The strongest hooks are operational problems they already complain about.",
+      },
+      {
+        type: "list",
+        heading: "Problem areas that tend to open conversations:",
+        items: [
+          "Compliance evidence: proving that statutory inspections and testing were done on time, across every site, with records an auditor or client can see.",
+          "Reactive versus planned work: too much firefighting and not enough planned preventative maintenance, with no clear view of why.",
+          "Subcontractor control: knowing who attended, when, and whether the job was actually completed to standard.",
+          "Reporting: clients want performance packs, and teams spend days assembling them by hand from several systems.",
+          "First-time fix and repeat visits: engineers attending without the right parts or information and having to return.",
+          "Contract mobilisation: setting up systems, assets and data quickly when a new contract is won.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Pick one of these per message and describe it in the words an FM manager would use. 'Helpdesk', 'PPM', 'asset register', 'CAFM' and 'SLA' are normal vocabulary for them. Explaining what a CAFM system is will make you look like an outsider.",
+      },
+      {
+        type: "heading",
+        text: "Use contract events as triggers",
+      },
+      {
+        type: "paragraph",
+        text: "FM work is organised around contracts, which gives you better timing signals than most sectors. Public contract awards and notices, news of an FM provider winning or losing a major site, and announcements of a client consolidating suppliers all point to a period of change.",
+      },
+      {
+        type: "list",
+        heading: "Signals worth monitoring:",
+        items: [
+          "A provider announcing a significant new contract win, which means mobilisation and a need to onboard systems and subcontractors fast.",
+          "A public sector or large corporate FM tender being published, which tells you which providers are bidding and under pressure to evidence their capability.",
+          "A contract loss or reduction, which often triggers cost review and restructuring.",
+          "Leadership changes in operations or technology roles, which tend to reopen tooling decisions.",
+          "Acquisitions between FM providers, which create the problem of merging different systems and processes.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Opening with the event shows you have done the research. 'Saw you were announced as the provider for the new estate' is a stronger start than any claim about your product.",
+      },
+      {
+        type: "heading",
+        text: "Message structure that works for FM",
+      },
+      {
+        type: "paragraph",
+        text: "Keep the first message short and operational. Name the problem, show you understand how their contracts work, and ask for a conversation about whether it applies. Avoid long feature lists; FM managers are busy, often away from a desk, and likely to read on a phone.",
+      },
+      {
+        type: "list",
+        heading: "A workable structure:",
+        items: [
+          "Line one: the trigger or the specific operational problem, in their language.",
+          "Line two: one sentence on how teams in similar positions handle it, without naming clients you cannot name.",
+          "Line three: a low-pressure question, such as whether compliance reporting is a pain point at the moment.",
+          "Nothing else. Save the demo link and the detail for the reply.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Phone and LinkedIn deserve more weight here than in some sectors. Many FM decision makers are field-based or site-based and respond better to a short call or a LinkedIn message than to a cold email sitting in an inbox they check twice a day. A mixed cadence, with email first, a LinkedIn touch and a well-timed call, usually outperforms email alone.",
+      },
+      {
+        type: "heading",
+        text: "Qualifying FM prospects properly",
+      },
+      {
+        type: "paragraph",
+        text: "FM leads can look good on paper and still go nowhere, because purchasing decisions are tied to contract cycles and client approval. Qualify for these points early.",
+      },
+      {
+        type: "list",
+        heading: "Questions to answer before you call it a real opportunity:",
+        items: [
+          "Is the problem tied to a live contract, and when does that contract renew or get re-tendered?",
+          "Does the client need to approve or fund the change, or can the provider decide alone?",
+          "Who owns the systems today, and is there a contract or notice period with the incumbent tool?",
+          "What would a rollout look like across many sites, and who would manage it?",
+          "Who else needs to sign off: finance, IT, health and safety or compliance?",
+        ],
+      },
+      {
+        type: "callout",
+        text: "Treat contract dates as your qualification spine. If you do not know when the relevant contract renews, you do not yet know whether the deal can close this year.",
+      },
+      {
+        type: "paragraph",
+        text: "An FM buyer who likes your product but cannot move until a contract renews in eighteen months is not a bad lead. They are a nurture lead with a date attached, and they should be tracked that way rather than chased every fortnight.",
+      },
+      {
+        type: "heading",
+        text: "Where to start",
+      },
+      {
+        type: "paragraph",
+        text: "Build a list of fifty FM providers and client-side estates teams in one segment, such as healthcare, education or commercial property. Write one operational hook per group. Run the sequence for a few weeks, then review which problems got replies and which job titles responded. FM is a market where relevance and timing beat volume, and a small, well-researched list will usually outperform a large generic one.",
+      },
+    ],
+  },
+  {
     slug: "b2b-forecast-categories-commit-best-case-pipeline-evidence-rules",
     category: "B2B Growth",
     title: "Forecast Categories in B2B Sales: Setting Evidence Rules for Commit, Best Case and Pipeline",
