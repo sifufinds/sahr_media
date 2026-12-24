@@ -27,6 +27,134 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "cold-outreach-construction-estimators-pre-construction-teams",
+    category: "Construction Marketing",
+    title: "Cold Outreach to Construction Estimators and Pre-Construction Teams: Reaching the People Who Decide Who Gets Priced",
+    excerpt:
+      "Estimators and pre-construction managers decide which subcontractors and suppliers get invited to price, long before anyone senior hears your name. Here is how to reach them without landing in the middle of a tender deadline.",
+    readTime: "7 min read",
+    date: "24 Dec 2026",
+    color: "#F59E0B",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most outbound programmes aimed at main contractors go straight for the managing director or commercial director. That is understandable, but in many contracting businesses the people who actually shape a tender list sit lower down: the estimators and pre-construction managers who build the price, and the buyers who chase subcontractor quotes. If you are not on the list they work from, you do not get priced, and you do not get the work.",
+      },
+      {
+        type: "paragraph",
+        text: "These roles are also among the hardest to reach with a standard cold email. They work to hard submission deadlines, they receive a steady stream of supplier and subcontractor approaches, and a message that arrives in the wrong week is deleted unread. This post covers who these buyers are, what they care about, and how to structure outreach that fits the way they work.",
+      },
+      {
+        type: "heading",
+        text: "Who You Are Actually Writing To",
+      },
+      {
+        type: "paragraph",
+        text: "Job titles vary between firms, but the pre-construction function usually breaks into a few roles with different concerns. Treating them as one audience is the first mistake.",
+      },
+      {
+        type: "list",
+        heading: "Roles inside a typical pre-construction team",
+        items: [
+          "Estimators and senior estimators: build the tender price from drawings, specifications and subcontractor quotes. They care about accuracy, speed and not being surprised late",
+          "Pre-construction or bid managers: coordinate the tender response, set the programme for the submission and decide where effort goes. They care about risk and certainty",
+          "Package buyers and procurement managers: obtain and compare subcontractor and supplier quotes, and later let the orders. They care about price competitiveness, reliability and having enough bidders per package",
+          "Commercial or estimating directors: own the bid pipeline and the standards the team works to. They care about win rate and margin protection",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If you sell a service into the supply chain, such as a specialist trade, plant, materials or design support, the buyer and estimator are your route onto the tender list. If you sell software, the same people are your users, and the director is your budget holder. Decide which of those you are before you write a word.",
+      },
+      {
+        type: "heading",
+        text: "Why Timing Matters More Than Message Quality",
+      },
+      {
+        type: "paragraph",
+        text: "An estimating team's week is driven by tender return dates. In the days before a submission, an unsolicited email is an interruption, however well written. Straight after a submission, the same team has more capacity and is more open to a conversation. You cannot see their tender calendar directly, but you can infer a lot from public information.",
+      },
+      {
+        type: "list",
+        heading: "Ways to read the rhythm without insider access",
+        items: [
+          "Check public tender notices on Find a Tender and Contracts Finder for the contractor's recent and live bids, and note stated return dates",
+          "Watch for contract award announcements, which usually mean the pre-construction team has just moved from pricing to mobilisation and has capacity for supplier conversations on the next bid",
+          "Avoid the final week before a known large submission, and avoid the days around bank holidays and the Christmas shutdown when many teams are absent",
+          "Ask on the first call, 'Is there a quieter time of the month to follow up?' Estimators will usually tell you plainly",
+        ],
+      },
+      {
+        type: "heading",
+        text: "What to Lead With",
+      },
+      {
+        type: "paragraph",
+        text: "Estimators are practical and sceptical of anything that sounds like marketing. They want to know quickly whether you can price accurately, respond on time and perform if the contractor wins the job. Lead with something that reduces their work or their risk, and make it specific to the type of project they bid.",
+      },
+      {
+        type: "paragraph",
+        text: "For a subcontractor or supplier, that means describing the scope you cover, the sectors and project sizes you price, and how quickly you turn a quote around. For example: 'We price mechanical and electrical packages on healthcare and education schemes and return a full quotation within the tender window. If you are short of a competitive bidder on an upcoming package, I would like to be considered.' That tells the reader what you do, who it is for and what you want, in a few lines.",
+      },
+      {
+        type: "paragraph",
+        text: "For a software or service vendor, lead with the specific task in their workflow: measuring from drawings, managing quote comparisons across many subcontractors, tracking enquiry responses, or keeping tender documents under version control. Generic claims about efficiency do not land. A concrete statement about one step they already do by hand does.",
+      },
+      {
+        type: "heading",
+        text: "Getting on the Tender List",
+      },
+      {
+        type: "paragraph",
+        text: "For supply-chain sellers, the real conversion is being added to a contractor's approved or preferred supplier list, and then being invited to price specific enquiries. Make that easy for the buyer. Many contractors run a formal supplier registration or pre-qualification process, and a request to follow it shows you understand how they work. Ask what accreditations and documents they need up front, and have your health and safety information, insurance details and recent project references ready to send.",
+      },
+      {
+        type: "list",
+        heading: "What to have ready before you send the first message",
+        items: [
+          "A one-page capability summary listing scope, sectors, typical project values and regions covered",
+          "Current accreditations and insurance documents, so you can answer a pre-qualification request the same day",
+          "Two or three relevant project references you have permission to name, matched to the contractor's sector",
+          "A named person who will answer enquiries during a tender window, with a mobile number",
+        ],
+      },
+      {
+        type: "callout",
+        text: "A subcontractor who returns a clear, complete quote on time makes an estimator's job easier. Your outreach is the first sample of how you will behave in that process, so keep it short, specific and respectful of their deadline.",
+      },
+      {
+        type: "heading",
+        text: "Channel and Cadence",
+      },
+      {
+        type: "paragraph",
+        text: "Email works for first contact, but estimators spend much of the day in drawing and costing software and may check email in bursts. A short email, followed a few days later by a call or a LinkedIn connection note, usually works better than a long sequence of emails. Keep the call short and ask permission: 'Is this a bad moment? I can call back after your submission goes in.' That one sentence changes how the call is received.",
+      },
+      {
+        type: "paragraph",
+        text: "Space your touches generously, and tie follow-ups to something new, such as a completed project in the contractor's sector or a published tender you can price. Three or four well-timed contacts over several weeks is more respectful than daily nudges, and it matches the way these teams actually engage with suppliers: slowly, then all at once when a package needs covering.",
+      },
+      {
+        type: "heading",
+        text: "Common Mistakes to Avoid",
+      },
+      {
+        type: "list",
+        items: [
+          "Writing to the estimator as if they are the final budget holder, then asking for a decision on the first call",
+          "Sending the same message to estimators, buyers and directors, when each has a different concern",
+          "Chasing during a live submission week, which signals that you do not understand their work",
+          "Making claims about price or speed you cannot support when a real enquiry arrives",
+          "Skipping the contractor's own registration process and expecting to be added informally",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Estimators and pre-construction teams are gatekeepers of the tender list, and a reputation for being easy to work with travels quickly between them and the buyers around them. Start with a clear understanding of their role, time your approach around their deadlines, and make it simple for them to say yes to a first quote. That is a far more reliable route into a main contractor than trying to persuade a director who is not close to the packages.",
+      },
+    ],
+  },
+  {
     slug: "b2b-cost-of-inaction-discovery-quantify-status-quo",
     category: "Lead Qualification",
     title: "Quantifying the Cost of Inaction: How to Make the Status Quo a Real Competitor in Discovery",
