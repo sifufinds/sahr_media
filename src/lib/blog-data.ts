@@ -27,6 +27,179 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-sdr-call-blocks-protected-calling-time-outbound",
+    category: "Sales Development",
+    title: "SDR Call Blocks: How to Protect Calling Time and Stop Phone Work Getting Squeezed Out",
+    excerpt:
+      "Most SDR teams say they do cold calling, then let email, admin and meetings eat the hours. Here is how to design call blocks, prepare lists in advance and measure whether the phone is actually getting worked.",
+    readTime: "7 min read",
+    date: "25 Dec 2026",
+    color: "#6366F1",
+    content: [
+      {
+        type: "paragraph",
+        text: "Ask most SDR managers whether their team makes cold calls and the answer is yes. Ask how many hours per week each rep spends actually dialling and the answer gets vague. The phone is the channel most likely to be squeezed out, because it is the least comfortable one and every other task offers an easier alternative: one more email sequence to tweak, one more CRM clean-up, one more list to research.",
+      },
+      {
+        type: "paragraph",
+        text: "The fix is structural rather than motivational. Calling needs protected, scheduled time with the preparation done beforehand, so that when the block starts the rep only has to dial. This post covers how to design call blocks, what to prepare, how to run them and how to tell whether they are working.",
+      },
+      {
+        type: "heading",
+        text: "Why calling gets squeezed out",
+      },
+      {
+        type: "paragraph",
+        text: "Calling has a high fixed cost per session. A rep has to find a number, get into the right mindset, tolerate a run of unanswered calls and then handle the occasional live conversation well. Switching between calling and other tasks every few minutes makes that cost recur each time. Reps who call in fragments between emails rarely get into a rhythm, so the experience feels worse than it needs to and they do less of it.",
+      },
+      {
+        type: "list",
+        heading: "The usual ways phone time disappears:",
+        items: [
+          "Calling is 'fitted in' around email and LinkedIn, so it only happens if everything else is finished, which it never is.",
+          "Reps research accounts during the calling window, so the time is spent reading rather than dialling.",
+          "Internal meetings, pipeline reviews and coaching sessions get scheduled into the hours when buyers are most reachable.",
+          "Numbers are missing or unverified, so the rep stops to hunt for data mid-session.",
+          "A few bad calls early on put the rep off, and the block quietly turns into admin.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Designing the block itself",
+      },
+      {
+        type: "paragraph",
+        text: "A call block is a fixed, calendar-booked period in which the only permitted activity is calling and the notes that follow each call. The length matters less than the consistency and the absence of interruption. Many teams find that sessions of around 60 to 90 minutes work well: long enough to build momentum, short enough that attention does not collapse. Use whatever your team can sustain, and keep it the same each week so it becomes habit.",
+      },
+      {
+        type: "list",
+        heading: "Rules that make a block work:",
+        items: [
+          "Book it in the calendar as a recurring event, visible to the rest of the team, and treat it like a customer meeting.",
+          "No email, no LinkedIn, no research, no CRM tidying during the block. Log outcomes quickly and move on.",
+          "Run it at the same time for the whole team where you can. Shared blocks create social momentum, and a rep sitting beside someone dialling is more likely to dial.",
+          "Block managers' own diaries too. Do not schedule meetings, reviews or one-to-ones over the top of call time.",
+          "Close notifications and chat for the duration.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Choose the hours using your own data, not folklore",
+      },
+      {
+        type: "paragraph",
+        text: "There is plenty of generic advice about the 'best' time to call. Treat it with caution, because it depends on who you are calling. Facilities managers and site-based construction contacts are often away from a desk during working hours and easier to catch early in the morning or late afternoon. SaaS buyers in office-based roles are usually in meetings through the middle of the day. A finance director may be reachable before the day fills up.",
+      },
+      {
+        type: "paragraph",
+        text: "Start with a reasonable guess for each segment, then look at your own connect and conversation rates by hour and day over several weeks. Move blocks toward the windows where live conversations happen. Make sure you have enough calls in each window before concluding anything, since a handful of dials proves nothing either way.",
+      },
+      {
+        type: "callout",
+        text: "A calling hour is only productive if the numbers are ready. Prepare the list the day before so the block starts with dialling, not searching.",
+      },
+      {
+        type: "heading",
+        text: "Prepare the list before the block starts",
+      },
+      {
+        type: "paragraph",
+        text: "Preparation is what separates a productive block from a frustrating one. The rep should open the session with a queue of contacts already ranked, each with a direct or mobile number where possible, a one-line reason for the call and a note of the last touch.",
+      },
+      {
+        type: "list",
+        heading: "What to have ready for each contact:",
+        items: [
+          "A verified number, with the switchboard number as a fallback and a note of the gatekeeper's name if known.",
+          "The trigger or reason to call now: a hire, a tender, a product release, a recent email open or reply.",
+          "The opening line you intend to use, written down rather than improvised.",
+          "The previous touches in the sequence, so the call references the email or LinkedIn message rather than ignoring it.",
+          "The outcome options already set up in the CRM, so logging takes seconds.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Sort the queue by priority. Contacts with a live trigger or a recent engagement signal go first, while the rep's energy is highest. Unprompted cold names from the long tail go last. If you are running a multichannel cadence, the call step should sit in the sequence at a point where the contact has already seen the name once or twice, which tends to make the opening easier.",
+      },
+      {
+        type: "heading",
+        text: "Running the block: practical habits",
+      },
+      {
+        type: "paragraph",
+        text: "Inside the block, speed between calls matters. Reps lose momentum when they pause after a no-answer to write a long note. Agree a short set of outcome codes, such as no answer, voicemail left, gatekeeper blocked, conversation, meeting booked and wrong number, and log each call with one click and a single line of context where useful.",
+      },
+      {
+        type: "list",
+        heading: "Habits worth building into the session:",
+        items: [
+          "Dial in batches with a short pause after each batch, rather than stopping after every call.",
+          "Leave voicemails according to a script agreed in advance, and keep them short and specific.",
+          "Send the follow-up email or LinkedIn message after the block ends, not during it. Queue them in a list and clear it in a single sitting.",
+          "Stand up, or change position, to keep energy up through a long run of no-answers.",
+          "Take a brief note on any objection that repeats, so it can be brought to the team session afterwards.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Managers can support the block without hovering. Be available to listen to a call if asked, share good recordings afterwards and avoid pulling reps into side conversations while the session runs. Coaching is better done after the block, using specific calls, than by interrupting it.",
+      },
+      {
+        type: "heading",
+        text: "Measure the inputs first, then the outcomes",
+      },
+      {
+        type: "paragraph",
+        text: "If call blocks are new, begin by measuring whether they happen. Track dials per rep per week, time spent in blocks and how many scheduled blocks were actually held. Without that baseline, a poor meeting result tells you nothing, because you cannot say whether the phone was worked or avoided.",
+      },
+      {
+        type: "list",
+        heading: "A sensible order of metrics:",
+        items: [
+          "Blocks held versus blocks scheduled, per rep, to confirm the time is being protected.",
+          "Dials per hour inside blocks, to spot reps stuck on preparation or admin.",
+          "Connect rate, meaning the share of dials that reach a person, segmented by hour and contact type.",
+          "Conversation-to-meeting rate, which shows call quality rather than call volume.",
+          "Meeting show rate and qualification outcome, so calls that book poor-fit meetings are visible.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Read these together. Many dials with few connects usually points to bad data or poor timing. Plenty of connects with few meetings points to the opening, the targeting or the ask. Reasonable meetings that do not qualify points back to the list and the lead definition, not the rep.",
+      },
+      {
+        type: "heading",
+        text: "What to do when the block is not working",
+      },
+      {
+        type: "paragraph",
+        text: "If blocks keep failing, check the common causes before blaming the people. Is the list ready? Are numbers accurate? Are meetings being booked into the block? Does the rep have a script they trust? Have they heard what good calls sound like? A rep who dreads the phone often just needs a clearer opening, a better list and some shared practice, which role-play sessions and recorded examples can supply.",
+      },
+      {
+        type: "paragraph",
+        text: "It is also worth being honest about fit. Some segments are not reachable by phone, and some contacts will only ever respond on email or LinkedIn. Blocks should be directed at the segments where phone work earns its cost: senior buyers, trigger-based accounts and contacts who have already engaged. For the rest, a lighter touch is fine.",
+      },
+      {
+        type: "heading",
+        text: "A simple starting point",
+      },
+      {
+        type: "list",
+        items: [
+          "Book two or three recurring call blocks per rep per week, at the same time for the whole team.",
+          "Move internal meetings and admin out of those hours and tell the wider business why.",
+          "Prepare a ranked list with numbers and a reason to call the day before each block.",
+          "Agree outcome codes and log calls in one click.",
+          "Review the input metrics after a month, then adjust the timing and the target segments using your own connect data.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The phone will always be the hardest channel to do consistently. Protecting the time, removing the preparation burden and measuring the inputs turns it from something reps intend to do into something they actually do.",
+      },
+    ],
+  },
+  {
     slug: "b2b-cold-outreach-facilities-management-fm-contractors-saas",
     category: "Construction Marketing",
     title: "Cold Outreach to Facilities Management Firms and FM Teams: What Differs From Selling to Contractors",
