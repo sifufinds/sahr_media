@@ -27,6 +27,166 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-how-much-does-it-cost-early-pricing-question-cold-outreach-reply",
+    category: "Appointment Setting",
+    title: "'How Much Does It Cost?': Handling the Early Pricing Question in a Cold Outreach Reply",
+    excerpt:
+      "A prospect who replies to a cold email with 'what does it cost?' is interested, but a blunt answer either kills the conversation or wastes it. Here is how to respond, when to give a range and when to hold back.",
+    readTime: "7 min read",
+    date: "25 Dec 2026",
+    color: "#F59E0B",
+    content: [
+      {
+        type: "paragraph",
+        text: "Sooner or later a prospect replies to a cold email with one line: 'What does this cost?' It feels like a buying signal, and often it is. It is also one of the most mishandled replies in outbound. Some SDRs dodge the question and send a calendar link, which reads as evasive. Others paste a price list, which lets the prospect do arithmetic against a budget with no context about what they would get.",
+      },
+      {
+        type: "paragraph",
+        text: "Neither response is right by default. This post is about the stage before a proposal, when the price question arrives in a reply thread and the rep has to decide what to say. It sits alongside our wider guide to pricing conversations later in the sales process, but the constraints here are different: you know very little about the buyer, they know very little about you, and you are one reply away from either a meeting or silence.",
+      },
+      {
+        type: "heading",
+        text: "Why prospects ask for price this early",
+      },
+      {
+        type: "paragraph",
+        text: "The question can mean several different things, and the right answer depends on which one you are dealing with. Read the reply for context before you write anything back.",
+      },
+      {
+        type: "list",
+        heading: "Common reasons for an early price question:",
+        items: [
+          "Genuine screening: the prospect has a rough budget in mind and wants to know whether it is worth a call. A reasonable range saves both sides time.",
+          "Self-qualification out: the prospect suspects you are too expensive and is looking for a polite way to find out before committing time.",
+          "Internal research: they have been asked to gather options and prices for a colleague or a budget holder, and you are one of several vendors on a list.",
+          "A brush-off: asking for price is a way to end the conversation without saying no, because most people expect a sales rep to hedge.",
+          "Habit: some buyers, particularly in procurement-led or construction environments, ask for a rate or a number as the default first question about any supplier.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A reply that includes a specific need, such as 'we are looking at this for our 40-person team, what would that cost?', is a different thing from a bare 'price?'. The first gives you something to anchor on. The second tells you almost nothing, and that is the one where a clarifying question earns its place.",
+      },
+      {
+        type: "heading",
+        text: "The two bad answers",
+      },
+      {
+        type: "paragraph",
+        text: "The first bad answer is the dodge: 'Pricing depends on your requirements, so let's jump on a call.' It may be true, but it is the sentence buyers hear from every vendor who wants to avoid being compared. If the prospect asked a direct question and received no information at all, their next step is often to ask someone else who will answer it.",
+      },
+      {
+        type: "paragraph",
+        text: "The second bad answer is the unqualified number. If your product ranges widely in price depending on scope, quoting the entry-level figure sets an expectation you cannot meet, and quoting the top figure scares off someone who would have been a good fit at a lower tier. In both cases the prospect has decided something about your offer from a single figure with no explanation of what drives it.",
+      },
+      {
+        type: "callout",
+        text: "The goal of the first reply is not to close on price. It is to give the prospect enough of an answer to trust you, and to learn enough about them to make the next answer useful.",
+      },
+      {
+        type: "heading",
+        text: "A better structure: orient, then ask",
+      },
+      {
+        type: "paragraph",
+        text: "A workable reply does three things in a few sentences. It gives an honest orientation on how pricing works, it names what drives the number, and it asks one or two questions that let you narrow it down. Keep the whole message short. The prospect wrote one line, so a long essay in response is out of proportion.",
+      },
+      {
+        type: "list",
+        heading: "The three parts of the reply:",
+        items: [
+          "Orientation: say how the price is structured, for example per user, per site, per project or as a monthly retainer. This is not the number, but it shows you are not hiding anything and lets the prospect picture what the cost looks like.",
+          "Drivers: name the one or two things that move the price most, such as team size, volume, contract length or scope. Keep it concrete and brief.",
+          "Question: ask for the single piece of information you need to give a useful range, and offer a call as the faster route if they would rather talk it through.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "An example of the tone: 'Fair question. It is priced per seat on an annual contract, and the main things that move it are the number of users and whether you need the reporting module. If you tell me roughly how many people would use it, I can give you a realistic range, or we can sort it out in 15 minutes if that is easier.' It answers the question honestly, shows what matters and moves the conversation on without pressure.",
+      },
+      {
+        type: "heading",
+        text: "When to give a range, and when to hold back",
+      },
+      {
+        type: "paragraph",
+        text: "There is a real argument for sharing a range early. If your product is clearly out of reach for the prospect, finding that out in a reply costs you nothing, whereas finding it out after a 30-minute demo costs both sides time. A range also filters out the brush-offs and the casual researchers, which keeps your meeting numbers closer to real pipeline.",
+      },
+      {
+        type: "paragraph",
+        text: "There is an equally real argument for holding back. If your price depends heavily on scope, such as a bespoke construction software rollout or a multi-site contract, any single number risks being wrong. A range that spans a factor of five is not much use to a buyer, and it can anchor them to the lower end for the rest of the deal.",
+      },
+      {
+        type: "list",
+        heading: "A practical rule for deciding:",
+        items: [
+          "Give a range when your pricing is reasonably standardised and the range is narrow enough to be meaningful, and when a wrong-fit prospect is a likely outcome you would rather discover early.",
+          "Give a range with conditions when the number is scope-dependent. Say what the range assumes, for example 'for a team of up to 20 on a single site', so the prospect cannot mistake it for a quote.",
+          "Hold back the number, but still give the structure and drivers, when you genuinely cannot say anything useful without more information. Be clear about what you need and why, rather than being vague.",
+          "Agree the policy with your sales leader before the reply arrives. SDRs should not be improvising price positions in a thread, and AEs should not discover afterwards that a number has been shared.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Know what you are allowed to say",
+      },
+      {
+        type: "paragraph",
+        text: "Many SDRs are not given a clear answer on pricing, so they either guess or freeze. That is a management gap, not a rep failing. Before outbound starts, the team needs a short written answer to the pricing question: how it is structured, what drives it, whether a range may be shared and what the approved range is. It should also cover who to ask when a prospect wants something outside the standard model.",
+      },
+      {
+        type: "paragraph",
+        text: "Tie this to the objection library your team already uses. If the pricing reply is documented alongside other common responses, reps are less likely to improvise, and managers can review the actual wording in reply threads during coaching.",
+      },
+      {
+        type: "heading",
+        text: "Handling follow-up after the range",
+      },
+      {
+        type: "paragraph",
+        text: "Once you have given a number, the reply to it tells you a lot. A prospect who says 'that is within what we expected, let's talk' is qualified on budget. One who goes quiet may have been put off, or may have taken it to a colleague. One who pushes back with 'that is more than we thought' has given you an opening to find out what they were expecting and why.",
+      },
+      {
+        type: "paragraph",
+        text: "Do not chase a quiet prospect with a discount. A single follow-up that restates the value and offers to explain what the range includes is enough. If they respond with a lower figure, ask what they would need the product to do at that price. Sometimes the answer is a smaller scope you can serve well, and sometimes it is a sign they are not a fit.",
+      },
+      {
+        type: "callout",
+        text: "Never improvise a discount in an early reply. Cutting the price before the prospect has seen any value teaches them that the first number is negotiable and weakens every later conversation.",
+      },
+      {
+        type: "heading",
+        text: "What to log in the CRM",
+      },
+      {
+        type: "paragraph",
+        text: "An early price question is useful data, and it is often thrown away. Record that the prospect asked about price, what you said, whether a range was shared and how they reacted. This gives the AE a clear picture of what the prospect has already heard, so they do not contradict it or restart from zero.",
+      },
+      {
+        type: "list",
+        heading: "Fields and notes worth capturing:",
+        items: [
+          "The exact wording of the pricing question and the context in the reply.",
+          "Whether you shared a range, and the figures and assumptions you gave.",
+          "The prospect's response, including any stated budget or expectation.",
+          "Whether the question looked like screening, research or a brush-off, in your judgement.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Over a few months, this data shows how many early pricing questions turn into meetings, and whether sharing a range improves or reduces that rate for your product. Use your own numbers rather than assuming a rule of thumb from elsewhere. Pricing sensitivity varies widely between SaaS and construction buyers, and between mid-market and enterprise accounts.",
+      },
+      {
+        type: "heading",
+        text: "Putting it into practice",
+      },
+      {
+        type: "paragraph",
+        text: "The simple standard is this: answer the question honestly, explain what drives the number, ask for the one detail you need and make the call the easy next step rather than a barrier. Agree in advance what reps may share, document the wording, and log the outcome. An early price question is a reason to engage more carefully, not a reason to panic or to hide.",
+      },
+    ],
+  },
+  {
     slug: "b2b-wrong-person-replies-internal-referrals-outbound",
     category: "Sales Development",
     title: "'You Want Someone Else': How to Work Wrong-Person Replies and Internal Referrals in B2B Outbound",
