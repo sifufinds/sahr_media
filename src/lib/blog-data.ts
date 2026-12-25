@@ -27,6 +27,155 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-wrong-person-replies-internal-referrals-outbound",
+    category: "Sales Development",
+    title: "'You Want Someone Else': How to Work Wrong-Person Replies and Internal Referrals in B2B Outbound",
+    excerpt:
+      "A reply that says 'this isn't mine, speak to Priya' is one of the warmest outcomes in cold outreach, and most SDRs handle it badly. Here is how to thank, verify, follow up and log a referral so it turns into a real conversation.",
+    readTime: "7 min read",
+    date: "25 Dec 2026",
+    color: "#10B981",
+    content: [
+      {
+        type: "paragraph",
+        text: "Every outbound programme produces replies that say some version of 'I'm not the right person, try Priya in operations.' Many SDRs file these as a soft no, send a quick thank-you and move on. That wastes the best thing the reply contains: a named colleague, an implicit acknowledgement that the problem exists somewhere in the business, and a contact at the company who has now seen your name.",
+      },
+      {
+        type: "paragraph",
+        text: "A referral is not a rejection. It is a re-route, and how well you handle the second leg of it largely determines whether it becomes a meeting. This post covers the types of wrong-person reply, how to respond to the original contact, how to write to the new one, and how to record all of it so the data stays usable.",
+      },
+      {
+        type: "heading",
+        text: "Not every 'wrong person' reply means the same thing",
+      },
+      {
+        type: "paragraph",
+        text: "Before replying, work out what the person is actually telling you. The wording is often similar but the intent differs, and the right follow-up depends on it.",
+      },
+      {
+        type: "list",
+        heading: "The four common patterns:",
+        items: [
+          "A genuine redirect: the contact names a specific colleague who owns the area and may offer to forward your message or make an introduction.",
+          "A polite brush-off: 'Not for me, try someone else' with no name, no forward and no detail. This is closer to a decline than a referral.",
+          "A generic inbox: 'Please send this to procurement@' or a vendor-onboarding form. This is a process answer rather than a personal one and usually leads to a formal supplier route.",
+          "A scope correction: the contact tells you the problem sits in a different team, region or business unit. This is useful targeting information even if no name is given.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Only the first pattern is a true warm referral. Treat the others honestly: a brush-off should be logged as a decline with a note, not counted as a lead, and a generic inbox is worth one attempt through the stated route alongside your own research for the right individual.",
+      },
+      {
+        type: "heading",
+        text: "Replying to the person who referred you",
+      },
+      {
+        type: "paragraph",
+        text: "Your reply to the original contact should be short and do three jobs: thank them, confirm you have understood who the right person is, and ask for the smallest useful favour. People who take the time to redirect you are usually busy and will not write a paragraph back.",
+      },
+      {
+        type: "list",
+        heading: "What to include:",
+        items: [
+          "A one-line thank-you that names the colleague, so they know you have read it properly.",
+          "A single sentence on why you think the colleague is relevant, in terms of the problem rather than your product.",
+          "A clear, low-effort option: 'Happy to write to Priya directly and mention that you pointed me her way, unless you would prefer to forward this yourself.'",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Asking permission to use their name matters. Some people are comfortable being cited and some are not, and an unprompted 'Dave suggested I contact you' to a senior colleague can land badly if Dave only meant to get rid of the email. If they have explicitly told you to mention them, do so. If not, ask once and wait a day or two before proceeding.",
+      },
+      {
+        type: "callout",
+        text: "Do not pitch the original contact again in the same reply. They have told you they are not the buyer. A second round of product detail turns a helpful redirect into a reason to stop responding.",
+      },
+      {
+        type: "heading",
+        text: "Writing to the new contact",
+      },
+      {
+        type: "paragraph",
+        text: "The first line of the message to the referred person carries almost all of the weight, because it explains why a stranger is writing to them. Open with the referral, then the problem, then a small ask. Keep it shorter than a standard cold email, since you are borrowing credibility from a colleague and do not need to build it from scratch.",
+      },
+      {
+        type: "paragraph",
+        text: "Be accurate about what the referrer said. If they only gave you a name, write 'I was in touch with Dave, who suggested you might be closer to this.' Do not imply an endorsement of your product or an introduction that did not happen. A referrer who is asked about it later and cannot recall recommending you has been put in an awkward position, and the new contact will notice the stretch.",
+      },
+      {
+        type: "list",
+        heading: "A workable structure for the referred message:",
+        items: [
+          "Referral line: who pointed you to them and in what context.",
+          "Problem line: the specific issue you raised with the original contact, restated in one sentence.",
+          "Relevance line: why this person's role, rather than the original contact's, is where it lands.",
+          "Ask: a short call or a simple question, with an easy way to say 'not me either' and name someone else.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "That last point matters. Referral chains can run two or three hops, and a courteous exit option often produces another name rather than silence.",
+      },
+      {
+        type: "heading",
+        text: "Timing and follow-up",
+      },
+      {
+        type: "paragraph",
+        text: "Send the message to the new contact promptly while the original exchange is fresh, usually the same day if the referrer has agreed you can use their name, otherwise after the short pause mentioned above. If the referrer offered to forward the email themselves, give them a few working days before writing independently, and tell them if you do. Writing to the colleague while the referrer is still mid-forward creates duplicate messages and looks uncoordinated.",
+      },
+      {
+        type: "paragraph",
+        text: "Follow-up on a referred contact should run on its own, shorter cadence. A prospect who has been named by a colleague warrants a couple of well-spaced, polite touches, including at least one on a second channel such as LinkedIn or a phone call. It does not warrant the full cold sequence, and it should not stop dead after one email either. If the new contact stays silent, a brief note back to the original referrer is reasonable, provided they were open to being kept updated: it can prompt a nudge from inside the company.",
+      },
+      {
+        type: "heading",
+        text: "Logging referrals so the data stays honest",
+      },
+      {
+        type: "paragraph",
+        text: "Referrals create reporting problems if they are not recorded deliberately. The original contact has responded, but is not a lead. The new contact has not responded, but is not cold. If both sit in the CRM with no link, the sequence tool may keep emailing the first person, and the new contact will be counted as ordinary outbound with no sign of its warmer origin.",
+      },
+      {
+        type: "list",
+        heading: "What to record:",
+        items: [
+          "Mark the original contact as 'referred elsewhere' and stop their sequence. Do not delete them: they are still a known contact at the account.",
+          "Create the new contact on the same account with a source field such as 'internal referral' and a note naming the referrer.",
+          "Record the date, the referrer's exact wording about the colleague, and whether permission to use their name was given.",
+          "Track referred contacts as their own segment, so you can compare their reply and meeting rates against standard cold outreach using your own numbers rather than industry rules of thumb.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Common mistakes to avoid",
+      },
+      {
+        type: "list",
+        items: [
+          "Treating every wrong-person reply as a lead. A vague brush-off with no name is a decline and should be reported as one.",
+          "Name-dropping without permission, or overstating what the referrer said.",
+          "Continuing to sequence the original contact after they have redirected you.",
+          "Dropping the referred contact into the standard cold cadence, so their first experience is a stack of generic follow-ups.",
+          "Failing to learn from the reply. If several contacts at the same kind of company tell you the problem sits in a different function, your targeting is aimed one level off, and that is worth fixing in the list rather than repeatedly working around it.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Treat the referral as targeting feedback too",
+      },
+      {
+        type: "paragraph",
+        text: "Individual referrals get you into one account. Patterns across many of them tell you who actually owns the problem. If most of your wrong-person replies from IT directors point to heads of operations, or most from construction commercial managers point to estimators, the redirect data is a free persona correction. Review them monthly with the team, and feed the pattern back into your persona definitions and list-building filters.",
+      },
+      {
+        type: "paragraph",
+        text: "The practical standard is simple: reply fast and briefly, be accurate about who said what, write to the new contact with the referral up front, and log it so it can be tracked. Done consistently, a wrong-person reply stops being a dead end and becomes one of the more dependable routes into an account.",
+      },
+    ],
+  },
+  {
     slug: "b2b-sdr-call-blocks-protected-calling-time-outbound",
     category: "Sales Development",
     title: "SDR Call Blocks: How to Protect Calling Time and Stop Phone Work Getting Squeezed Out",
