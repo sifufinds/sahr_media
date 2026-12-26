@@ -27,6 +27,140 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "cold-outreach-construction-health-safety-sheq-managers",
+    category: "Construction Marketing",
+    title: "Cold Outreach to Construction Health and Safety and SHEQ Leaders: Selling to the Function That Can Veto the Deal",
+    excerpt:
+      "Health and safety leaders in UK construction rarely hold the budget, but they hold a credible veto. Here is how to approach SHEQ managers and directors without sounding like every other vendor in their inbox.",
+    readTime: "7 min read",
+    date: "26 Dec 2026",
+    color: "#DC2626",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most construction outbound goes to commercial directors, estimators and project managers. The head of health, safety and environment, often titled SHEQ Director, Head of Health and Safety or Group HSE Manager, tends to be left off the list because they do not own a purchasing budget. That is a mistake for any vendor selling software, equipment, training, site services or compliance tooling into contractors. The SHEQ function is frequently the team that can stop a purchase, and sometimes the team that starts one.",
+      },
+      {
+        type: "paragraph",
+        text: "This post covers where SHEQ leaders sit in a contractor's buying process, what they actually care about, and how to write outreach that earns a reply from someone whose inbox is full of supplier compliance requests and vendor claims they cannot verify.",
+      },
+      {
+        type: "heading",
+        text: "Where SHEQ sits in the buying process",
+      },
+      {
+        type: "paragraph",
+        text: "In most mid-sized and large UK contractors, health and safety reports into operations or directly to the managing director, deliberately kept apart from the commercial line. That independence is the point. It means a SHEQ leader can raise an objection that a commercial director will not easily overrule, and it means they are rarely the person signing a purchase order.",
+      },
+      {
+        type: "paragraph",
+        text: "Their involvement shows up in three ways. First, as a gate: anything used on site, any product that changes how work is done, and any system that holds incident or competence data usually needs their sign-off. Second, as a user: inspection, permit, audit and training workflows often belong to the SHEQ team day to day. Third, as an influencer: operations directors and managing directors routinely ask the SHEQ lead whether a proposed change creates risk or reduces it.",
+      },
+      {
+        type: "paragraph",
+        text: "So the realistic goal of outreach to this role is rarely a purchase conversation. It is to get a credible technical owner on your side early, so that the deal does not stall when it reaches their desk.",
+      },
+      {
+        type: "heading",
+        text: "What SHEQ leaders actually care about",
+      },
+      {
+        type: "paragraph",
+        text: "A SHEQ leader's performance is judged on things that are hard to see from a sales perspective: whether incidents are reported accurately and early, whether the business can evidence compliance when a client or the Health and Safety Executive asks, and whether the workforce actually follows the procedures that exist on paper. Their frustrations are specific.",
+      },
+      {
+        type: "list",
+        heading: "Common pressures on the role",
+        items: [
+          "Chasing site teams for paperwork, inspections and near-miss reports that arrive late or incomplete.",
+          "Keeping subcontractor competence and accreditation records current across many live projects, including checks on schemes such as CHAS, SMAS and Constructionline.",
+          "Evidencing duties under the Construction (Design and Management) Regulations 2015 for clients, principal designers and principal contractors.",
+          "Answering client-side questionnaires and audits, which can differ from one client to the next.",
+          "Getting site managers to treat safety as part of delivery rather than as an interruption to it.",
+          "Maintaining certifications such as ISO 45001 where clients require them, without the audit cycle consuming the whole team.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Notice what is absent: pipeline, growth, efficiency in the commercial sense. A message framed around saving money or winning work will read as written for someone else. A message that shows you understand how their function is measured will not.",
+      },
+      {
+        type: "heading",
+        text: "Why standard outreach fails with this audience",
+      },
+      {
+        type: "paragraph",
+        text: "SHEQ leaders are professionally trained to be sceptical of unverified claims. Qualifications such as NEBOSH and membership of IOSH or similar bodies build a habit of asking for evidence and checking the standard behind any assertion. Outreach that says your product 'makes sites safer' or 'eliminates incidents' invites exactly the scrutiny it cannot survive.",
+      },
+      {
+        type: "paragraph",
+        text: "There is also a tone problem. Safety is a subject where flippant or opportunistic messaging lands badly. Referencing a fatal accident, a prosecution or a recent enforcement notice as a hook for your pitch is a fast way to be remembered for the wrong reasons. Treat serious incidents as off limits as an angle, whatever a trigger-based playbook suggests.",
+      },
+      {
+        type: "callout",
+        text: "Rule of thumb: never claim your product improves safety outcomes unless you can name the evidence, the context it applies to and its limits. If you cannot, describe the workflow you change and let them judge the risk effect themselves.",
+      },
+      {
+        type: "heading",
+        text: "How to write the message",
+      },
+      {
+        type: "paragraph",
+        text: "Lead with the specific process you touch, not a benefit claim. 'We help contractors keep subcontractor accreditation records current across live projects' is something a SHEQ manager can assess in one read. 'We improve safety culture' is not. Name the document, the check or the workflow, and say who it currently burdens.",
+      },
+      {
+        type: "list",
+        heading: "What a good first message includes",
+        items: [
+          "One concrete observation about their situation, such as the number of live sites, the mix of self-delivered and subcontracted work, or the sectors they build in. Take it from their website, project case studies or public filings, and only state what you can see.",
+          "The process you change, described plainly, with no safety outcome promised.",
+          "A clear statement of what you are not: if your product replaces nothing in their audit trail, say so.",
+          "A low-pressure ask, such as a short call to check whether the problem exists in their business, or an offer to send a one-page description of how it works.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Keep it short, plain text, and sign off with your real details. This audience reads company names and email domains carefully, and a generic sending setup looks like the mass vendor mail they already filter out.",
+      },
+      {
+        type: "heading",
+        text: "Sequencing around the commercial buyer",
+      },
+      {
+        type: "paragraph",
+        text: "The strongest approach is rarely SHEQ-only. If you sell to operations or commercial leaders, run a parallel track to the SHEQ lead so that when the conversation reaches them they have already seen your name and understand the product. The order matters less than the consistency of the story: the commercial message and the SHEQ message should describe the same product doing the same thing, framed for each reader's priorities.",
+      },
+      {
+        type: "paragraph",
+        text: "If your product touches site safety directly, consider reversing the order and starting with SHEQ. A SHEQ leader who is genuinely interested can become the internal champion, because they can make the case to operations in language the board takes seriously. See our post on identifying and building an internal champion in a complex B2B deal for how to support that person once they say yes.",
+      },
+      {
+        type: "heading",
+        text: "Handling the meeting once you get it",
+      },
+      {
+        type: "paragraph",
+        text: "Expect questions about evidence, data handling and how your product behaves when something goes wrong. Have clear answers on where data is stored, who can see incident or competence information, how records are retained and what happens during an outage. If you have relevant accreditations or have been through client security reviews, have those documents ready before the call rather than promising to follow up.",
+      },
+      {
+        type: "paragraph",
+        text: "Ask about their process before describing yours. How does a near miss move from site to report today? Who chases a lapsed certificate? What does an audit request cost the team in time? The answers tell you whether you are solving a problem they feel, and they give the SHEQ lead the chance to explain the pain themselves, which is far more persuasive internally than anything in a slide deck.",
+      },
+      {
+        type: "heading",
+        text: "Measuring whether it is working",
+      },
+      {
+        type: "paragraph",
+        text: "Judge this track on different measures than commercial outreach. Reply rate may be lower, but the quality of replies is often high, and many are questions rather than meeting acceptances. Code replies by type, track how many SHEQ conversations lead to a second stakeholder joining a call, and watch whether deals where SHEQ was engaged early stall less often at the approval stage than deals where they first appeared at the end. That comparison, built from your own pipeline data, is the real test of whether this audience deserves a permanent place in your targeting.",
+      },
+      {
+        type: "callout",
+        text: "In construction, safety sign-off is rarely the first conversation and often the last obstacle. Reaching the SHEQ lead early, with specific and verifiable claims, turns a possible veto into a considered yes.",
+      },
+    ],
+  },
+  {
       slug: "tier-1-contractor-supply-chain-onboarding-specialist-subcontractors",
       category: "Construction Marketing",
       title: "Getting Onto a Tier 1 Contractor's Supply Chain: Why Approval Is Not the Same as Being Invited to Tender",

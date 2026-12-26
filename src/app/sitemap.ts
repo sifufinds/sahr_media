@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "cold-outreach-construction-health-safety-sheq-managers",
   "tier-1-contractor-supply-chain-onboarding-specialist-subcontractors",
   "b2b-reply-coding-outbound-classify-responses-sdr-data",
   "b2b-how-much-does-it-cost-early-pricing-question-cold-outreach-reply",
