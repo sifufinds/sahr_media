@@ -27,6 +27,145 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+      slug: "tier-1-contractor-supply-chain-onboarding-specialist-subcontractors",
+      category: "Construction Marketing",
+      title: "Getting Onto a Tier 1 Contractor's Supply Chain: Why Approval Is Not the Same as Being Invited to Tender",
+      excerpt: "Passing a main contractor's vetting only gets you onto the system. Here is how specialist subcontractors turn registration into actual tender invitations by reaching the people who build the lists.",
+      readTime: "6 min read",
+      date: "26 Dec 2026",
+      color: "#F59E0B",
+      content: [
+        {
+          type: "paragraph",
+          text: "Most specialist subcontractors treat the main contractor's supply chain as a form-filling exercise. You complete the registration portal, upload your insurance certificates and accreditations, and wait to be invited to tender. For a lot of firms the waiting never ends. They are technically 'on the system', but nobody in the contractor's buying team knows who they are, what they are good at, or why they should be called before the incumbent."
+        },
+        {
+          type: "paragraph",
+          text: "Getting onto a Tier 1 contractor's supply chain is two separate problems. The first is compliance: proving you are safe, solvent and insured. The second is visibility: making sure the people who build tender lists know you exist and trust you with a package. Most firms solve the first and ignore the second. This post covers how to handle both as a deliberate business development process rather than an admin task."
+        },
+        {
+          type: "heading",
+          text: "Approval and selection are not the same thing"
+        },
+        {
+          type: "paragraph",
+          text: "Registration on a contractor's supply chain portal, or on a third-party scheme such as Constructionline or CHAS, tells the contractor that you have passed a set of baseline checks. It does not put you on a tender list. Tender lists are built by people: estimators, commercial managers and procurement leads who pick from the firms they know, have worked with, or have had recommended to them."
+        },
+        {
+          type: "paragraph",
+          text: "That distinction explains why a firm can be fully approved and still receive no enquiries. The portal is a filter that removes firms who cannot meet minimum standards. The selection decision is made afterwards, from the remaining pool, by someone working to a deadline who will usually pick familiar names first. Your job is to become a familiar name to the right person before the tender list is drawn up."
+        },
+        {
+          type: "heading",
+          text: "Step 1: Find out how the contractor actually buys"
+        },
+        {
+          type: "paragraph",
+          text: "Large contractors differ in how they structure procurement, and the differences determine who you need to reach. Before you approach anyone, establish the following for each target contractor:"
+        },
+        {
+          type: "list",
+          heading: "What to establish first",
+          items: [
+            "Whether supply chain registration is centralised (a group procurement team runs vetting) or delegated to regional business units that keep their own preferred lists",
+            "Which accreditation schemes they accept, and whether they require their own questionnaire on top of a third-party one",
+            "Who builds tender lists for your trade: a central procurement lead, a regional commercial manager, or the estimator on each bid",
+            "Whether they run formal frameworks or panels for your package type, and when those panels are next reopened",
+            "Which of their live and recently won projects have your trade packages still to be let"
+          ]
+        },
+        {
+          type: "paragraph",
+          text: "Much of this is findable without speaking to anyone. Contractor websites usually describe their supply chain process, project announcements show what is in the pipeline, and planning portals show which schemes are heading toward construction. Where you cannot find it, the answer is a short, direct question to the right person, which is better than guessing."
+        },
+        {
+          type: "heading",
+          text: "Step 2: Get the compliance side clean before you reach out"
+        },
+        {
+          type: "paragraph",
+          text: "Nothing damages a first approach faster than a buyer checking your credentials and finding gaps. Before any outbound activity, audit your own position against what the target contractor requires. Typical areas include health and safety accreditation, insurance levels, financial standing, quality and environmental management, modern slavery and equality policies, and increasingly social value and carbon reporting."
+        },
+        {
+          type: "paragraph",
+          text: "Where you have gaps, decide whether to close them or to be upfront about them. A small firm that cannot yet meet a particular insurance threshold is better off saying so and explaining how it plans to resolve it than hoping nobody notices. Contractors vet on risk, and a gap you have named and managed reads very differently from one they discover."
+        },
+        {
+          type: "callout",
+          text: "Treat your accreditation pack as a sales asset. A buyer who can confirm in two minutes that you meet their requirements is far more likely to put you forward than one who has to chase you for a missing certificate."
+        },
+        {
+          type: "heading",
+          text: "Step 3: Identify the individuals who build tender lists"
+        },
+        {
+          type: "paragraph",
+          text: "For each target contractor, build a short list of the people who influence who gets invited to price. In most contractors this includes:"
+        },
+        {
+          type: "list",
+          heading: "Who matters inside the contractor",
+          items: [
+            "Procurement or supply chain managers, who own the approved list and the onboarding process",
+            "Regional or divisional commercial managers, who often decide who is invited on projects in their patch",
+            "Estimators and pre-construction managers, who build the tender list for a specific bid and have strong preferences based on past experience",
+            "Package or trade buyers on live projects, who have immediate, concrete needs for your trade"
+          ]
+        },
+        {
+          type: "paragraph",
+          text: "Of these, the project-level people are usually the most productive starting point. A package buyer on a live job with your trade still to be let has a real problem to solve this month. A central procurement manager is more likely to point you back to the registration portal. Start where a need exists, and use that relationship to be recommended inward."
+        },
+        {
+          type: "heading",
+          text: "Step 4: Make a first approach that is specific to their work"
+        },
+        {
+          type: "paragraph",
+          text: "A generic 'we would like to join your supply chain' message gives the recipient nothing to act on. A better approach names a project or package, states plainly what you do and where you operate, and makes a small ask. For example, you might reference a scheme the contractor has been awarded, note that the mechanical or groundworks package appears to be still open, and say that you have capacity in that area and recent comparable work."
+        },
+        {
+          type: "paragraph",
+          text: "Keep three things in the message: relevance (the specific project or region), credibility (one or two comparable jobs, named only where you have permission, and your accreditation status), and a low-friction next step, such as asking who handles that package or whether you can be included on the enquiry list. Do not attach a full capability statement to a cold first message. Offer it."
+        },
+        {
+          type: "heading",
+          text: "Step 5: Stay visible between tenders"
+        },
+        {
+          type: "paragraph",
+          text: "A single approach rarely lands at the moment a list is being built. Supply chain relationships are built through repeated, useful contact over months. Practical ways to stay on the radar without becoming a nuisance:"
+        },
+        {
+          type: "list",
+          heading: "Staying visible without chasing",
+          items: [
+            "Send a short update when you complete a relevant project, with a line on what it involved and who it was for",
+            "Flag changes that matter to a buyer, such as new accreditations, added capacity or a new regional office",
+            "Respond to tender enquiries promptly, even when you decline, and say why. A quick, clear 'no' builds more trust than silence",
+            "Submit tenders that are complete and on time. Estimators remember who made their evaluation easy",
+            "Ask for feedback after unsuccessful bids and use it visibly in the next one"
+          ]
+        },
+        {
+          type: "paragraph",
+          text: "The cumulative effect is that when the next relevant package comes up, your name is already in the estimator's head. That is the real objective of the whole process."
+        },
+        {
+          type: "heading",
+          text: "Track it like a pipeline"
+        },
+        {
+          type: "paragraph",
+          text: "Contractor supply chain development is easy to leave informal, which is why it often stalls. Put each target contractor in your CRM with the same discipline you would apply to any other account: named contacts, the date and content of each interaction, the status of registration, and the next dated action. Review it monthly. Note which contractors have produced tender invitations, which have registered you but gone quiet, and which have never responded, and spend your effort accordingly."
+        },
+        {
+          type: "paragraph",
+          text: "After a year, this record will tell you which contractors are worth the effort and which are not, based on what actually happened rather than what felt promising. That is the difference between supply chain onboarding as admin and supply chain onboarding as a source of repeatable new business."
+        }
+      ]
+    },
+  {
     slug: "b2b-reply-coding-outbound-classify-responses-sdr-data",
     category: "Sales Development",
     title: "Reply Coding in Outbound: How to Classify Responses So Your Data Shows What Is Working",
