@@ -27,6 +27,148 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-reply-coding-outbound-classify-responses-sdr-data",
+    category: "Sales Development",
+    title: "Reply Coding in Outbound: How to Classify Responses So Your Data Shows What Is Working",
+    excerpt:
+      "Most outbound dashboards count replies as one number, which hides almost everything useful. Here is a practical reply taxonomy, how to apply it consistently and what to do with the data it produces.",
+    readTime: "7 min read",
+    date: "26 Dec 2026",
+    color: "#6366F1",
+    content: [
+      {
+        type: "paragraph",
+        text: "Ask most SDR teams how their last campaign performed and you will get a reply rate. Ask what was in the replies and the answer gets vague. A reply that says 'send me details', one that says 'remove me from your list' and one that says 'you want Sarah in finance, not me' all land in the same column. The headline number looks healthy or unhealthy, and neither reading tells you what to change.",
+      },
+      {
+        type: "paragraph",
+        text: "Reply coding fixes that. It means giving every response a consistent label at the moment it is handled, so that campaigns, segments and messages can be compared on what prospects actually said rather than on how many of them said something.",
+      },
+      {
+        type: "heading",
+        text: "Why a single reply rate misleads",
+      },
+      {
+        type: "paragraph",
+        text: "Two campaigns can have the same reply rate and opposite outcomes. One produces a spread of interested responses and referrals. The other produces mostly unsubscribe requests and angry one-liners. If you only track the total, you will scale the second campaign because the number looks fine.",
+      },
+      {
+        type: "paragraph",
+        text: "The reverse also happens. A campaign with a low raw reply rate may be reaching a narrow, well-qualified audience whose replies are nearly all positive or useful. Judged on volume it looks weak. Judged on content it may be your best segment.",
+      },
+      {
+        type: "heading",
+        text: "A reply taxonomy that stays small enough to use",
+      },
+      {
+        type: "paragraph",
+        text: "The common failure is building a taxonomy with twenty-five labels that nobody applies consistently. Aim for roughly eight to ten codes that are mutually exclusive, so every reply fits exactly one, and write a one-line definition for each. If two reps would disagree about which code applies, the definitions need tightening.",
+      },
+      {
+        type: "list",
+        heading: "A workable starting set:",
+        items: [
+          "Interested: the prospect wants a conversation, a demo or a call. This is the only code that should feed meeting-booked counts directly.",
+          "Information request: they ask for details, a deck or pricing before committing. Track it separately because it converts differently from a clear yes.",
+          "Referral or wrong person: they name a colleague or say someone else owns the area. These are leads, not failures.",
+          "Not now: genuine interest or relevance but wrong timing, ideally with a stated reason or date. These feed your nurture list.",
+          "Already covered: they use a competitor or have an in-house solution. Record which one if they say.",
+          "Not relevant: the targeting was wrong, such as the wrong industry, size or role. This code is feedback on your list, not on your copy.",
+          "Not interested: a clear decline with no further reason.",
+          "Unsubscribe or complaint: a request to stop contact, or hostility. These trigger suppression, not another follow-up.",
+          "Automated: out-of-office, auto-acknowledgements and bounces, kept out of the human reply count entirely.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "Keep automated responses out of your reply rate. An out-of-office message is useful operational information, but it is not a prospect responding to your message.",
+      },
+      {
+        type: "heading",
+        text: "What each code should trigger",
+      },
+      {
+        type: "paragraph",
+        text: "A code is only worth recording if it changes what happens next. Define the follow-up action alongside the label, so that coding a reply is also the moment you decide its next step. Without this, the label is just bookkeeping.",
+      },
+      {
+        type: "list",
+        heading: "Actions attached to the codes:",
+        items: [
+          "Interested and information request: respond the same working day, propose specific times and hand over to the AE according to your handoff rules.",
+          "Referral or wrong person: thank the sender, then contact the named person with context. Log the referral source so the original contact is not sequenced again.",
+          "Not now: set a dated follow-up task and move the contact into a nurture track rather than leaving them in the active cadence.",
+          "Already covered: add to a competitive displacement list and note renewal timing if the prospect mentioned it.",
+          "Not relevant: flag the account for list review. If this code clusters in one segment, the targeting is the problem.",
+          "Not interested: stop the sequence, and decide in advance how long before the contact becomes eligible again.",
+          "Unsubscribe or complaint: add to suppression immediately and confirm the removal. Do not send a further message arguing the point.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Making the coding consistent",
+      },
+      {
+        type: "paragraph",
+        text: "Coding works only if everyone does it the same way, and the easiest way to destroy it is to make it optional. Put the codes in a required CRM field or a picklist on the activity record, so a reply cannot be logged without one. If your sales engagement tool supports reply tagging, use it, but check that its categories match yours rather than adopting whatever defaults it ships with.",
+      },
+      {
+        type: "paragraph",
+        text: "Calibrate as a team early on. Take twenty or so real replies, have each rep code them independently, then compare. The disagreements show you where the definitions are weak. 'Not now' versus 'not interested' is the usual one: a vague 'maybe later' is often a polite no, and your definition should say how to treat it. A common rule is that 'not now' requires a stated reason or timeframe, and anything vaguer is coded as not interested.",
+      },
+      {
+        type: "paragraph",
+        text: "Then spot-check regularly. A manager reading a sample of coded replies each week will catch drift quickly, and the same sample is a good source of coaching material, because you see the actual language prospects use.",
+      },
+      {
+        type: "heading",
+        text: "What the data lets you see",
+      },
+      {
+        type: "paragraph",
+        text: "Once replies carry codes, you can ask questions that a raw reply rate cannot answer. The point is not to build more dashboards but to find the few comparisons that change decisions.",
+      },
+      {
+        type: "list",
+        heading: "Comparisons worth running:",
+        items: [
+          "Positive share by segment: of the human replies, what proportion are interested or information requests? This is a cleaner measure of fit than total replies.",
+          "Not relevant by source: if one list source or one filter produces a high share of 'not relevant', fix the list before touching the copy.",
+          "Referral rate by persona: some roles routinely point you to the real owner. That tells you who to target directly next time.",
+          "Already covered by named competitor: a pattern here shapes battle cards and positioning, and shows where displacement is realistic.",
+          "Unsubscribe and complaint share by message: a spike on one template is a signal to review wording, targeting or send volume before it harms deliverability.",
+          "Not now by month: if timing objections cluster, it may point to budget cycles you should plan outreach around.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Be careful about sample size. A handful of replies per segment will swing wildly, so treat early patterns as hypotheses to test rather than conclusions. Compare like with like, meaning the same period and a similar volume of contacts, and avoid reading a trend into a week of data.",
+      },
+      {
+        type: "heading",
+        text: "Common mistakes to avoid",
+      },
+      {
+        type: "list",
+        items: [
+          "Coding by the rep's hopes rather than the prospect's words. A friendly reply that does not agree to anything is not 'interested'.",
+          "Letting 'other' become the largest category. If it grows, you are missing a code, so review it monthly and add one only when a pattern is clear.",
+          "Counting referrals as negative outcomes. A named colleague is often a warmer route in than the original contact.",
+          "Changing the taxonomy mid-campaign. If you must change it, record the date so you can compare periods fairly.",
+          "Forgetting to feed the codes back. Share the patterns with whoever writes messaging and builds lists, otherwise the data stays inside the SDR team.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Starting small",
+      },
+      {
+        type: "paragraph",
+        text: "You do not need a new tool to begin. Pick one active campaign, agree the codes, add the picklist and code every reply for four weeks. At the end, read the distribution alongside the raw reply rate. In most cases something will stand out, such as a segment that replies often but rarely positively, or a persona that mostly refers you elsewhere. That finding is usually worth more than another round of subject-line testing, and it comes from data your team is already receiving every day.",
+      },
+    ],
+  },
+  {
     slug: "b2b-how-much-does-it-cost-early-pricing-question-cold-outreach-reply",
     category: "Appointment Setting",
     title: "'How Much Does It Cost?': Handling the Early Pricing Question in a Cold Outreach Reply",

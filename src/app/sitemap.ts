@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "b2b-reply-coding-outbound-classify-responses-sdr-data",
   "b2b-how-much-does-it-cost-early-pricing-question-cold-outreach-reply",
   "b2b-wrong-person-replies-internal-referrals-outbound",
   "b2b-sdr-call-blocks-protected-calling-time-outbound",
