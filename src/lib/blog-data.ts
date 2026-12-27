@@ -27,6 +27,144 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-sales-engineer-technical-resource-sdr-booked-meetings",
+    category: "Sales Development",
+    title: "Bringing a Sales Engineer Into SDR-Booked Meetings: When Technical Resource Helps and When It Wastes Everyone's Time",
+    excerpt:
+      "A solutions engineer on the first call can win a technical buyer or stall an exploratory conversation before it starts. Here is a practical rule set for deciding when to bring one in, and how to brief them.",
+    readTime: "7 min read",
+    date: "27 Dec 2026",
+    color: "#6366F1",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most SaaS teams with a sales engineer, solutions consultant or pre-sales specialist have the same unresolved argument. The account executives want technical support on every call because it makes them look credible. The sales engineers want to be kept for late-stage evaluation because their calendar is finite. The SDRs, who book the meetings, are often caught in the middle with no clear rule for who gets invited to what.",
+      },
+      {
+        type: "paragraph",
+        text: "This post sets out a way to decide when technical resource belongs in a first meeting, what the SDR needs to capture so the engineer is useful when they do attend, and how to stop the arrangement turning into a bottleneck.",
+      },
+      {
+        type: "heading",
+        text: "What a sales engineer does that an AE cannot",
+      },
+      {
+        type: "paragraph",
+        text: "The value of technical resource is not that it makes a call feel more serious. It is that certain questions cannot be answered credibly by someone who has not built, configured or integrated the product. Does it work with our identity provider? How does it handle data residency? What happens to historical records when we migrate? An AE who answers these from memory risks a confident wrong answer, and a wrong answer found out later does more damage than an honest 'I will confirm that'.",
+      },
+      {
+        type: "paragraph",
+        text: "A sales engineer also changes the register of the conversation. Technical buyers, such as heads of engineering, IT directors and security leads, often discount a commercial seller until a peer-level person has spoken. That is the real case for early involvement: not to demonstrate more features, but to remove a credibility gap that would otherwise cost a meeting.",
+      },
+      {
+        type: "heading",
+        text: "The cost of bringing one in too early",
+      },
+      {
+        type: "paragraph",
+        text: "In a first meeting with a business buyer who is still working out whether the problem is worth solving, a sales engineer can pull the conversation in the wrong direction. Technical depth invites technical questions, the call turns into a feature walkthrough, and the prospect, who came to talk about a business problem, leaves with a vague sense that this is a complicated purchase.",
+      },
+      {
+        type: "paragraph",
+        text: "There is also a plain capacity cost. If a sales engineer attends every first call, the team is spending its scarcest technical hours on meetings where a meaningful share will never become opportunities. Those hours are then unavailable for the late-stage evaluations, proofs of concept and security reviews where the engineer's presence directly affects whether the deal closes.",
+      },
+      {
+        type: "callout",
+        text: "A useful test: if the engineer disappeared from this call, would the buyer's next question go unanswered, or would the AE simply move on to the next topic? Invite technical resource only when the first.",
+      },
+      {
+        type: "heading",
+        text: "A rule set for when to invite technical resource",
+      },
+      {
+        type: "paragraph",
+        text: "Rather than leaving it to individual judgement call by call, write the rules down. Teams differ, but these conditions tend to justify early involvement:",
+      },
+      {
+        type: "list",
+        items: [
+          "The attendee has a technical title (engineering, IT, security, data, architecture) and is the person the meeting was booked with, not a bystander.",
+          "The prospect raised a specific integration, security or infrastructure question in the reply or on the booking call, and it is central to whether they would buy at all.",
+          "The product sits in a category where technical fit is the first filter, such as developer tooling, data infrastructure or security software.",
+          "The account is a strategic target where a visible technical peer is part of the account plan, agreed in advance with the AE.",
+          "The prospect currently uses a named competitor or a custom-built system and the first question will be how migration works.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "And these conditions usually mean the AE should run the call alone, with the engineer offered as a follow-up:",
+      },
+      {
+        type: "list",
+        items: [
+          "The attendee is a commercial or operational leader describing a business problem, with no technical question raised.",
+          "The meeting is clearly exploratory, where the prospect has said they are early in thinking about the problem.",
+          "The qualification gaps are about budget, authority or timeline rather than fit. An engineer cannot close those gaps.",
+          "The SDR has not captured enough context for the engineer to prepare, in which case the meeting is not ready for them anyway.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "What the SDR needs to capture for the engineer",
+      },
+      {
+        type: "paragraph",
+        text: "A sales engineer who walks in cold will spend the first ten minutes asking questions the SDR could have answered in the booking notes. A short technical context field in the handover removes that. It does not need to be elaborate, and the SDR is not expected to understand the architecture. They are recording what the prospect said, in the prospect's words.",
+      },
+      {
+        type: "list",
+        heading: "Handover fields worth adding for technical meetings",
+        items: [
+          "Who is attending and their role, with the person who raised any technical question named.",
+          "The exact technical question or concern, quoted from the reply or call, not paraphrased.",
+          "Tools the prospect named in their current stack, including anything they said they were replacing.",
+          "Any constraint they volunteered: regulated data, a procurement security review, an internal platform team that controls integrations.",
+          "What the prospect said they wanted from the meeting, in a line.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The discipline here is to record only what was said. An SDR guessing at the prospect's architecture and writing it down as fact is worse than a blank field, because the engineer will prepare for the wrong environment. Where the SDR does not know, 'not discussed' is the right entry.",
+      },
+      {
+        type: "heading",
+        text: "Briefing and running the call",
+      },
+      {
+        type: "paragraph",
+        text: "Agree before the call who leads and what the engineer's role is. The cleanest pattern is for the AE to open, confirm the business problem and the agenda, and then hand over for a defined section on the technical question the prospect raised. The engineer answers that question, checks understanding, and then steps back rather than moving into an unrequested demo.",
+      },
+      {
+        type: "paragraph",
+        text: "Tell the prospect in the calendar invite who is joining and why, in a sentence: 'I am bringing our solutions engineer so we can cover the integration question you raised.' This sets the expectation that the call will include technical content and signals that their question was heard. It also gives a non-technical attendee a chance to bring the right colleague.",
+      },
+      {
+        type: "heading",
+        text: "Stopping it becoming a bottleneck",
+      },
+      {
+        type: "paragraph",
+        text: "Two mechanisms keep technical resource from becoming the limit on how many meetings the team can run. The first is a short written answer bank for the recurring technical questions that come up in early calls: supported integrations, hosting and data location, authentication options, and the standard security documentation the company can share. AEs can use these with a clear 'confirmed by our engineering team' attribution, and the engineer is only pulled in for questions outside it. Keep the bank owned by the engineers, dated, and reviewed whenever the product changes, because a stale answer is the same risk as an improvised one.",
+      },
+      {
+        type: "paragraph",
+        text: "The second is a lightweight asynchronous option. A prospect with a single technical question can often be satisfied by a written reply or a short recorded answer from the engineer, without a live call. Offering that after a first meeting keeps the deal moving without committing a diary slot for each question.",
+      },
+      {
+        type: "heading",
+        text: "Reviewing whether the rules are working",
+      },
+      {
+        type: "paragraph",
+        text: "Treat the rule set as a hypothesis and look at it every quarter. Compare how meetings with early technical involvement progressed against those without, using your own CRM stage data, and read the call notes for cases where an engineer was present but the conversation never needed them. Ask the engineers which meetings they felt were wasted and which were pivotal. The pattern in those answers will tell you more than any general benchmark, and it will usually point to one or two criteria worth tightening.",
+      },
+      {
+        type: "paragraph",
+        text: "For SDR teams the practical point is simple. Your job is to book meetings that are ready for the right people in the room. Capture the prospect's technical context accurately, flag the cases where a technical question is the real blocker, and leave the judgement about resourcing to a rule your whole team can see.",
+      },
+    ],
+  },
+  {
     slug: "cold-outreach-construction-health-safety-sheq-managers",
     category: "Construction Marketing",
     title: "Cold Outreach to Construction Health and Safety and SHEQ Leaders: Selling to the Function That Can Veto the Deal",
