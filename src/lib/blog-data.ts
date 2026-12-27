@@ -27,6 +27,146 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-stale-opportunities-pipeline-cleanup-close-lost-rules",
+    category: "B2B Growth",
+    title: "Stale Opportunities: How to Clean Up Your Pipeline Without Wrecking Your Forecast or Your Data",
+    excerpt:
+      "Every CRM carries deals that stopped moving months ago, and they quietly distort coverage, forecasts and conversion data. Here is a practical way to define 'stale', clear the backlog once, and keep it from building up again.",
+    readTime: "7 min read",
+    date: "27 Dec 2026",
+    color: "#10B981",
+    content: [
+      {
+        type: "paragraph",
+        text: "Open the pipeline view in almost any CRM and sort by last activity. Somewhere past the first page you will find opportunities that nobody has touched for months: a demo that happened in the spring, a proposal that never got an answer, a deal that the rep still describes as 'one to watch'. They sit in the pipeline total, they count towards coverage, and they make every ratio built on top of them slightly wrong.",
+      },
+      {
+        type: "paragraph",
+        text: "Cleaning them out sounds like housekeeping, but it is a decision with consequences for the forecast, for rep behaviour and for the historical data you will use to plan next year. Done carelessly it also creates arguments, because nobody enjoys watching their pipeline number fall. This post covers how to define a stale deal, how to run a one-off clean-up, and how to stop the backlog returning.",
+      },
+      {
+        type: "heading",
+        text: "What stale deals actually cost you",
+      },
+      {
+        type: "paragraph",
+        text: "The obvious cost is an inflated pipeline figure. The less obvious costs are the ones that do the damage over time:",
+      },
+      {
+        type: "list",
+        items: [
+          "Coverage looks healthier than it is, so a shortfall is spotted a quarter late instead of in time to fix it with new outbound.",
+          "Stage conversion rates and average cycle length get skewed, because deals that will never close are sitting in mid-funnel stages and dragging the ratios down or the cycle length up.",
+          "Forecast calls waste time on deals that no one believes in but no one wants to be the first to remove.",
+          "Reps spend their attention re-reading old records instead of working live ones, and managers lose a clear view of who is genuinely busy.",
+          "Marketing and SDR teams cannot tell which accounts are genuinely in a sales process, so suppression and re-engagement decisions become guesswork.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Define 'stale' with evidence, not a hunch",
+      },
+      {
+        type: "paragraph",
+        text: "A single rule such as 'no activity for 60 days' is a reasonable starting point but a blunt one. A long sales cycle with a legitimate procurement pause can look stale and be perfectly healthy, while a deal with plenty of internal activity (reps updating notes, logging chasers) can be dead. Activity on your side is not evidence of life on theirs.",
+      },
+      {
+        type: "list",
+        heading: "Signals worth checking before you call a deal stale",
+        items: [
+          "Date of the last two-way contact: a reply, a call that connected, a meeting that took place. Outbound attempts alone do not count.",
+          "Whether a next step exists, is dated, and was confirmed by the buyer rather than just written down by the rep.",
+          "Whether the close date has been pushed more than once without a reason the buyer gave.",
+          "How long the deal has sat in its current stage compared with the typical time for that stage in your own closed-won deals.",
+          "Whether your original champion is still in the role and still replying, and whether anyone else in the account has engaged.",
+          "Whether there is a buyer-stated reason for waiting, such as a budget cycle, a contract end date or an internal project that has to finish first.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Set the threshold from your own data, not from a blog post. Look at deals you actually won and see how long they went without two-way contact at any point. That gives you a defensible number for each stage, and a way to answer a rep who says their deal is different.",
+      },
+      {
+        type: "heading",
+        text: "Running the one-off clean-up",
+      },
+      {
+        type: "paragraph",
+        text: "The first pass is the hardest because the backlog is large and the rules are new. A few principles keep it from turning into a fight.",
+      },
+      {
+        type: "list",
+        heading: "A clean-up routine that works",
+        items: [
+          "Pull every open opportunity that meets the stale definition and export it, so you have a record of the pipeline before anything changes.",
+          "Give each owner a short window, a week is usually enough, to either show evidence of life or close the deal as lost or no decision.",
+          "Accept evidence, not optimism. A buyer-confirmed next step, a recent reply or a booked meeting keeps a deal open. 'They said they would come back to us' does not.",
+          "Close what is left with a proper reason, using the same loss reasons you use everywhere else, rather than deleting records. Deletion removes the history that makes your win-loss analysis possible.",
+          "Do not let anyone move a deal back to an early stage to avoid closing it. Re-staging stale deals is a way of hiding them, and it corrupts your stage conversion data.",
+          "Announce the change to the whole team before it starts, and tell them the pipeline figure will fall. The aim is an accurate number, not a flattering one.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "Closing a stale deal is not giving up on the account. Closed-lost with a dated reason is the starting point for a nurture track or a re-engagement sequence later. A deal left open and ignored is neither.",
+      },
+      {
+        type: "heading",
+        text: "Closed-lost, no decision, or nurture?",
+      },
+      {
+        type: "paragraph",
+        text: "The reason you record matters, because it decides what happens next. Three categories cover most stale deals, and they should be kept separate.",
+      },
+      {
+        type: "list",
+        items: [
+          "Closed-lost to a competitor or an alternative: the buyer chose something else. Record who, if you know, so the information reaches whoever maintains your competitive notes.",
+          "Closed-lost, no decision: the buyer did nothing. This is common and is its own category, because the competitor was the status quo and the fix is usually in discovery and the cost of inaction, not in the proposal.",
+          "Not now, with a stated trigger: the buyer gave a real reason and a time frame, such as a renewal date or a budget cycle. Close the opportunity but set a dated task or a nurture entry tied to that trigger, so the follow-up is owned by someone.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Resist the temptation to put everything under 'not now'. A vague 'not now' with no trigger is a polite way of keeping a dead deal alive. If the buyer cannot or did not name a reason and a time, it is a no decision.",
+      },
+      {
+        type: "heading",
+        text: "Handling the forecast impact",
+      },
+      {
+        type: "paragraph",
+        text: "Removing stale deals will lower pipeline and coverage figures, sometimes sharply. Warn leadership before it happens and show the before and after side by side, so the drop reads as a correction and not as a sudden collapse in sales. If your forecast categories are based on evidence rules, most stale deals should never have been in commit or best case anyway, and the forecast itself may barely move. If it does move, that is useful information about how reliable the previous number was.",
+      },
+      {
+        type: "paragraph",
+        text: "It is also worth checking what the clean-up says about pipeline creation. If a large share of your pipeline was stale, the real shortfall is in new qualified opportunities, and the answer sits upstream with outbound capacity and qualification standards, not with the closing stage.",
+      },
+      {
+        type: "heading",
+        text: "Keeping it clean afterwards",
+      },
+      {
+        type: "list",
+        items: [
+          "Make staleness visible. A CRM view or report showing open deals past the stage threshold, sorted by owner, should be part of every weekly pipeline review.",
+          "Use automation sparingly. A flag or a task reminding the owner to act is helpful; automatically closing deals on a timer risks closing live ones during a quiet but legitimate period.",
+          "Require a close-date reason when a date is pushed, so repeated slippage becomes visible and does not pass unnoticed.",
+          "Review the loss reasons each quarter. A rising share of no decision outcomes points at discovery and qualification, not at pipeline hygiene.",
+          "Run a short clean-up monthly, not an annual purge. Small regular removals are easier for reps to accept than a large correction once a year.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Where to start this week",
+      },
+      {
+        type: "paragraph",
+        text: "Export your open opportunities, sort by last two-way contact, and look at the oldest twenty. For each, ask whether you could show a buyer-confirmed next step. Close the ones that cannot with an honest reason, set a trigger-based follow-up on the ones that can, and write down the stale threshold you used so it can be applied the same way next month. The number will look smaller, and it will finally be one you can plan with.",
+      },
+    ],
+  },
+  {
     slug: "b2b-outbound-messaging-customer-language-win-calls-onboarding-interviews",
     category: "Sales Development",
     title: "Writing Outbound Messaging in Your Customers' Words: Mining Win Calls and Onboarding Interviews for Copy That Lands",
