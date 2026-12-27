@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "b2b-outbound-messaging-customer-language-win-calls-onboarding-interviews",
   "b2b-sales-engineer-technical-resource-sdr-booked-meetings",
   "cold-outreach-construction-health-safety-sheq-managers",
   "tier-1-contractor-supply-chain-onboarding-specialist-subcontractors",

@@ -27,6 +27,153 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-outbound-messaging-customer-language-win-calls-onboarding-interviews",
+    category: "Sales Development",
+    title: "Writing Outbound Messaging in Your Customers' Words: Mining Win Calls and Onboarding Interviews for Copy That Lands",
+    excerpt:
+      "Most cold outreach is written in the vendor's vocabulary, and buyers do not search, think or complain in that vocabulary. Here is a practical method for pulling the exact language your best customers use and turning it into outbound that sounds like their problem.",
+    readTime: "7 min read",
+    date: "27 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "Open the sequences in almost any outbound team's sequencing tool and you will find the same vocabulary: streamline, optimise, end-to-end visibility, single source of truth. These are words from the product marketing deck. They describe the product accurately, and they are almost never the words a buyer used when they first decided something had to change.",
+      },
+      {
+        type: "paragraph",
+        text: "The gap matters because a cold email has a few seconds to prove it was written about the reader's situation. A sentence in the buyer's own phrasing, such as the thing they say to their manager when a report is late, does that instantly. A sentence in vendor phrasing reads as a template, however much research went into the list. This post sets out where to find customer language, how to extract it, and how to turn it into messaging without making it sound like a transcript.",
+      },
+      {
+        type: "heading",
+        text: "Why vendor language fails in cold outreach",
+      },
+      {
+        type: "paragraph",
+        text: "Vendor language is abstract because it has to cover every use case. Buyer language is concrete because it comes from one bad Tuesday. A finance director does not say they lack end-to-end visibility into spend. They say they found out about an overspend when the supplier invoice arrived, three weeks after anyone could have done something about it.",
+      },
+      {
+        type: "paragraph",
+        text: "The abstract version is also what every competitor says. If three vendors in a category open with near-identical claims, the prospect cannot tell the emails apart, and the one with the lowest price or the best-known brand wins by default. The concrete version belongs to whoever bothered to listen.",
+      },
+      {
+        type: "heading",
+        text: "Where customer language actually lives",
+      },
+      {
+        type: "paragraph",
+        text: "You do not need a research budget. Most of the raw material already exists inside the business, and the sources differ in what they tell you:",
+      },
+      {
+        type: "list",
+        heading: "Sources, ranked by usefulness for outbound copy",
+        items: [
+          "Recorded or noted discovery calls from deals that closed. These contain the buyer describing the problem before they had any reason to be polite about it.",
+          "Onboarding kickoff calls. Customers explain what they were doing before and what they hope changes, in plain operational terms.",
+          "Win interviews, ideally run by someone who was not on the deal, asking why they bought and what almost stopped them.",
+          "Support and success conversations in the first 90 days, where the original expectations meet reality.",
+          "Replies to your own outbound, particularly the short, honest ones. A prospect who writes back with one line about why now is not the time is handing you their vocabulary.",
+          "Lost-deal notes, which show the words prospects use for problems they decided not to solve.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Closed-won sources come first because they describe a problem that was painful enough to buy a solution to. Language from deals that went nowhere tells you what the problem sounds like when it is not urgent, which is useful for a different reason but a poor basis for an opening line.",
+      },
+      {
+        type: "heading",
+        text: "How to extract it: a lightweight process",
+      },
+      {
+        type: "paragraph",
+        text: "The aim is a small, living bank of verbatim phrases, organised by persona and situation. It does not need to be a research project. One person can build a first usable version in a week.",
+      },
+      {
+        type: "list",
+        heading: "A five-step extraction routine",
+        items: [
+          "Pick ten recent closed-won deals in your best-fit segment. Resist the urge to start with the biggest or most flattering ones; the typical deal is more useful.",
+          "For each, read the discovery notes or transcript and highlight only direct quotes. Skip anything the rep paraphrased, because the paraphrase has already been converted into vendor language.",
+          "Tag each quote with the speaker's role and one of four labels: trigger (what made them act now), pain (what was going wrong), cost (what it was costing them), or alternative (what they had tried or were comparing).",
+          "Group similar quotes. When three different buyers describe the same problem in three different ways, you have found a real pattern and a choice of phrasings to test.",
+          "Keep the speaker's exact words, including the unglamorous ones. Rough, specific phrases outperform polished ones because they are recognisable.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "A useful filter for any phrase you collect: would a competitor's rep be able to say it just as easily? If yes, it is vendor language. If it only makes sense to someone who has lived the problem, keep it.",
+      },
+      {
+        type: "heading",
+        text: "Turning quotes into outbound that does not read as a transcript",
+      },
+      {
+        type: "paragraph",
+        text: "There is a trap here. Pasting a customer quote into an email in quotation marks can come across as manufactured, and putting a named customer's words in front of a stranger without their agreement is a permissions issue regardless of tone. The practical approach is to borrow the language, not the attribution.",
+      },
+      {
+        type: "list",
+        heading: "Four ways to use the language without quoting anyone",
+        items: [
+          "Opening lines. Describe the situation in the phrasing buyers used, as an observation: \"Most project teams we speak to find out a subcontractor is behind when the next trade turns up and cannot start.\" Make sure the sentence is something you have genuinely heard, not an invention.",
+          "Subject lines. Short, plain phrases lifted from how buyers name the problem tend to look like internal email, which is a better place to be than looking like marketing.",
+          "Qualifying questions. Ask the question the way a buyer would answer it, so the reply is one line and not a paragraph of caution.",
+          "Objection responses. Handle the objection in the words the prospect used, so the response feels like understanding and not a rehearsed rebuttal.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If you do want to use a real customer story or a direct quote, get written permission and keep to what was agreed. Do not attribute results to a named client unless you can stand behind the figures and the client has approved their use.",
+      },
+      {
+        type: "heading",
+        text: "Matching the language to the persona",
+      },
+      {
+        type: "paragraph",
+        text: "The same underlying problem sounds different depending on who describes it. A commercial director talks about margin and risk. An operations manager talks about rework and delay. A finance lead talks about surprises. If your phrase bank mixes these together, the email will land with none of them.",
+      },
+      {
+        type: "paragraph",
+        text: "Tag every quote with the speaker's role from the start, and write persona-specific versions of your first lines. This is where the extraction work pays back: you are not guessing how an operations manager talks, you have eight examples of it. It also feeds directly into segmented messaging when you sell to several buyers in one account.",
+      },
+      {
+        type: "heading",
+        text: "Testing and maintaining the bank",
+      },
+      {
+        type: "paragraph",
+        text: "Treat each phrase as a hypothesis. Run two openings that describe the same problem in different customer-derived words against each other on comparable lists, change only that line, and judge the result on positive replies and booked meetings rather than opens, which are an unreliable signal in their own right. A proper test needs enough volume in each arm to mean anything, so be wary of calling a winner on a few dozen sends.",
+      },
+      {
+        type: "paragraph",
+        text: "Language drifts. The terms a market uses for a problem change as new tools, regulations and competitors enter, so refresh the bank every quarter from the latest closed-won deals. Retire phrases that stop sounding current, and add a note on any that tested well so the team understands why they were kept.",
+      },
+      {
+        type: "heading",
+        text: "Common mistakes",
+      },
+      {
+        type: "list",
+        items: [
+          "Relying on rep summaries instead of raw notes, which quietly reintroduces vendor vocabulary.",
+          "Building the bank from the loudest or happiest customers rather than a typical sample.",
+          "Using jargon that belongs to one buyer in an email to a different persona.",
+          "Overstating what the customer said. If the phrase was a passing remark in one call, treat it as a lead to test, not proof of a market-wide pattern.",
+          "Keeping the bank in one person's head or a private document. It should sit where the whole team writing sequences can find it and add to it.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Where to start this week",
+      },
+      {
+        type: "paragraph",
+        text: "Pull the last ten closed-won deals, highlight every direct buyer quote about the trigger and the pain, and sort them by role. Rewrite the first line of your best-performing sequence using the two or three most common phrasings, and run it against the current version. You will learn quickly whether your messaging has been speaking to buyers or only about the product.",
+      },
+    ],
+  },
+  {
     slug: "b2b-sales-engineer-technical-resource-sdr-booked-meetings",
     category: "Sales Development",
     title: "Bringing a Sales Engineer Into SDR-Booked Meetings: When Technical Resource Helps and When It Wastes Everyone's Time",
