@@ -27,6 +27,141 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-cold-email-opening-line-first-sentence-reply-rate",
+    category: "Appointment Setting",
+    title: "The First Line of a Cold Email: What to Write When 'I Hope You're Well' Is Not an Option",
+    excerpt:
+      "Most prospects decide whether to read a cold email from the preview text and the first sentence alone. Here is how to build opening lines that earn the second sentence, and the four patterns that waste it.",
+    readTime: "7 min read",
+    date: "28 Dec 2026",
+    color: "#6366F1",
+    content: [
+      {
+        type: "paragraph",
+        text: "A cold email gets two chances to be read: the subject line and the first sentence. On most mobile inboxes and in Outlook's preview pane, the first sentence is also the preview text, so it appears next to the subject before the email is even opened. If that sentence is filler, the prospect has already formed a judgement about the whole message.",
+      },
+      {
+        type: "paragraph",
+        text: "Teams spend hours tuning subject lines and CTAs, and then open with a sentence that was copied from a template in 2019. This post is about that sentence: what it has to do, the patterns that fail, and a repeatable way to write a good one without spending ten minutes per prospect.",
+      },
+      {
+        type: "heading",
+        text: "What the first line actually has to do",
+      },
+      {
+        type: "paragraph",
+        text: "The first line has one job: to make the recipient believe this email was written for someone in their position, not blasted to a list. It does not need to be clever, flattering or funny. It needs to be specific enough that it could not plausibly have been sent to a random contact.",
+      },
+      {
+        type: "paragraph",
+        text: "That gives you a simple test. Take the opening sentence and imagine pasting it into an email to a completely different company. If it still works, it is not doing its job. 'I came across your profile and was impressed by your work' passes that test for every person on LinkedIn, which is exactly why it fails.",
+      },
+      {
+        type: "heading",
+        text: "Four opening patterns that waste the sentence",
+      },
+      {
+        type: "list",
+        items: [
+          "The pleasantry: 'Hope you're well' or 'Hope your week is going great'. It carries no information, and it reads as a template marker because everyone recognises it as one.",
+          "The self-introduction: 'My name is Sam and I work at...' The sender's name and company are already visible in the inbox. Spending your first sentence on them tells the reader this email is about you.",
+          "The empty compliment: 'Congratulations on all your success' or 'Love what you are doing at Acme'. Unless it names something specific and true, it comes across as flattery from someone who wants something.",
+          "The pitch-first opener: 'We help SaaS companies increase pipeline by...' It arrives before the reader has any reason to care, and it is the sentence they have seen in every other cold email that week.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "A useful rule: the first sentence should be about the prospect's situation, not about you or your product. You earn the right to talk about yourself in sentence three.",
+      },
+      {
+        type: "heading",
+        text: "Three opening structures that work",
+      },
+      {
+        type: "paragraph",
+        text: "Good openers fall into a small number of structures. Which one you use depends on what you actually know about the prospect, so the choice should follow your research, not your preference.",
+      },
+      {
+        type: "list",
+        heading: "The observation opener",
+        items: [
+          "Starts from something you can verify: a job advert, a product launch, a planning approval, a tender win, a leadership change.",
+          "Example shape: 'Saw you are hiring three account executives in the UK this quarter.' It is short, factual, and clearly specific to them.",
+          "Do not follow it with a guess about how they feel. State the observation and move to why it is relevant.",
+        ],
+      },
+      {
+        type: "list",
+        heading: "The role-problem opener",
+        items: [
+          "Starts from a problem that is common to the prospect's role and sector, when you have no company-specific trigger.",
+          "Example shape: 'Most estimating teams we speak to are juggling more tender invitations than they can price properly.' It works because it describes a situation the reader recognises without pretending to know their internal numbers.",
+          "Keep it to a problem you have genuinely heard from people in that role. If you have not heard it, do not claim it.",
+        ],
+      },
+      {
+        type: "list",
+        heading: "The direct-question opener",
+        items: [
+          "Starts with a narrow question the reader can answer in their head: 'Who owns outbound at your company right now?'",
+          "It suits cases where the main uncertainty is whether you have the right person, and it pairs well with a short email that has a low-effort ask.",
+          "Avoid yes/no questions that point at an obvious pain ('Are you struggling with lead generation?'). They sound like a sales script.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Make the link between line one and line two explicit",
+      },
+      {
+        type: "paragraph",
+        text: "A specific opener creates a new problem: the reader now wonders why you are telling them this. If the second sentence does not connect it to something they care about, the email feels like surveillance rather than relevance. 'Saw you launched in Germany last month' followed by a generic pitch about lead generation is worse than no personalisation, because it shows you did the research and still had nothing relevant to say.",
+      },
+      {
+        type: "paragraph",
+        text: "The test is whether sentence two follows from sentence one as a logical consequence. A new market launch usually means building pipeline from scratch in a place with no brand recognition, so a sentence about how teams in that position approach outbound follows naturally. A job advert for three SDRs suggests a team that is scaling outbound, so a point about ramp time or lead quality fits. If you cannot write the bridge, the observation was not a real trigger and you should pick a different one or switch to the role-problem opener.",
+      },
+      {
+        type: "heading",
+        text: "Keep the research cost proportionate",
+      },
+      {
+        type: "paragraph",
+        text: "None of this works if each opener costs ten minutes. The way to keep it sustainable is to tier your effort. For your highest-value accounts, write the observation opener by hand from a real trigger. For the broader list, build openers at the segment level: one role-problem sentence per persona and sector, written carefully once and reviewed against what prospects actually say on calls. A good segment-level opener is better than a poor individual one, and far better than a mail-merge field that inserts a company name into a pleasantry.",
+      },
+      {
+        type: "paragraph",
+        text: "Be careful with automation here. Tools that generate personalised first lines from a LinkedIn profile or website scrape often produce sentences that are technically specific but irrelevant, such as praising a post the prospect shared two years ago. Recipients can tell, and a wrong or stale detail damages credibility more than a plain, honest segment-level opener. If you use AI-assisted drafting, have a person read every opener before it is sent and delete any that state something you could not verify.",
+      },
+      {
+        type: "heading",
+        text: "How to test openers without fooling yourself",
+      },
+      {
+        type: "paragraph",
+        text: "Opening lines are easy to test and easy to misread. Change only the first sentence, hold the subject line, body, CTA, list segment and send time constant, and send enough volume to see a difference that is not noise. Small lists produce swings that look like insights and are not. Judge on positive replies and booked meetings rather than opens, because open tracking is unreliable on its own and a curious open from a poor-fit contact is not a win.",
+      },
+      {
+        type: "list",
+        heading: "A short checklist before you send:",
+        items: [
+          "Could this sentence be sent unchanged to a different company? If yes, rewrite it.",
+          "Is it about the prospect's situation rather than you or your product?",
+          "Can you verify every factual claim in it?",
+          "Does sentence two follow logically from it?",
+          "Read as preview text next to the subject line, does the pair give a reason to open?",
+        ],
+      },
+      {
+        type: "heading",
+        text: "The takeaway",
+      },
+      {
+        type: "paragraph",
+        text: "The opening line is not a place for style. It is a filter that tells the reader whether this email is relevant to them. Drop the pleasantry, skip the introduction, and lead with something true and specific about their situation. If your research cannot support that, say so honestly with a well-written role-problem opener rather than faking familiarity. A plain, accurate first sentence will outperform an impressive one that the reader suspects was generated.",
+      },
+    ],
+  },
+  {
     slug: "b2b-stale-opportunities-pipeline-cleanup-close-lost-rules",
     category: "B2B Growth",
     title: "Stale Opportunities: How to Clean Up Your Pipeline Without Wrecking Your Forecast or Your Data",
