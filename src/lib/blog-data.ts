@@ -27,6 +27,144 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "cold-outreach-construction-contracts-managers-site-managers",
+    category: "Construction Marketing",
+    title: "Cold Outreach to Construction Contracts Managers and Site Managers: Reaching the People Who Run the Job",
+    excerpt:
+      "Contracts managers and site managers rarely sign the master agreement, but they decide what gets used, who gets let onto site and whether a supplier is called again. Here is how to approach them without wasting their one free minute.",
+    readTime: "7 min read",
+    date: "28 Dec 2026",
+    color: "#DC2626",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most construction outbound is aimed at directors, estimators and procurement. Those roles matter, but a lot of real buying influence sits one level down, with the contracts manager running a portfolio of live jobs and the site manager running the programme day to day. They are the people who feel a late delivery, a poorly briefed subcontractor or a clunky reporting process first, and they are the people whose opinion is asked when the commercial team picks between two suppliers.",
+      },
+      {
+        type: "paragraph",
+        text: "They are also hard to reach and easy to annoy. This post covers what each role actually controls, why the standard B2B cadence misfires on them, and how to write outreach that respects how their day works.",
+      },
+      {
+        type: "heading",
+        text: "What contracts managers and site managers actually control",
+      },
+      {
+        type: "paragraph",
+        text: "The titles vary between firms, so start with the function rather than the label. A contracts manager typically owns delivery across several projects: programme, subcontractor performance, cost against budget and the relationship with the client's representative. A site manager (sometimes called a site agent or construction manager) owns what happens on one site: sequencing trades, coordinating deliveries, health and safety on the ground and the daily record of what was done.",
+      },
+      {
+        type: "list",
+        heading: "Where their influence shows up in a buying decision",
+        items: [
+          "Specification of the problem: the commercial team often buys against a problem the site team described, such as missed deliveries, rework or slow sign-off.",
+          "Veto by experience: a supplier or software tool that caused friction on one job is quietly dropped from the next tender list.",
+          "Adoption: anything that needs site teams to log, scan, photograph or approve something fails if the site manager will not enforce it.",
+          "Referral: a contracts manager who rates a subcontractor will mention them to colleagues on other projects, which is how work spreads inside a contractor.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If you sell a product or service that touches site delivery, you are not selling around these people. You are selling to a stakeholder who may never sign, and whose support decides whether the signature happens.",
+      },
+      {
+        type: "heading",
+        text: "Why the standard B2B cadence fails with them",
+      },
+      {
+        type: "paragraph",
+        text: "A site manager's working day starts early, is largely spent outdoors or in a cabin dealing with people, and is dominated by the programme. Email is read in short bursts, often on a phone, usually early morning or after the site closes. A three-step email sequence sent at 10am on a Tuesday is landing in the busiest part of their day.",
+      },
+      {
+        type: "paragraph",
+        text: "Contracts managers are more desk-accessible but travel between sites, so their availability is unpredictable. For both roles, long messages with product detail get skimmed or ignored. A message that is readable on a phone in under twenty seconds has a realistic chance.",
+      },
+      {
+        type: "paragraph",
+        text: "There is also a trust issue. Site-based people are used to being pitched by suppliers who have never stood on a live site. They tend to respond to anyone who shows they understand sequencing, access, permits and the pressure of a handover date, and to ignore anyone who talks in abstract benefits.",
+      },
+      {
+        type: "heading",
+        text: "Finding the right person and the right project",
+      },
+      {
+        type: "paragraph",
+        text: "The advantage of this audience is that the work is public and specific. A contractor's website, press releases and award submissions usually name current projects. Planning portals and tender notices show what is being built and when. LinkedIn profiles of site-based staff often name the scheme they are currently on, which is the strongest personalisation hook available because it is real and current.",
+      },
+      {
+        type: "list",
+        heading: "A short research routine per account",
+        items: [
+          "Identify two or three live projects from the contractor's own announcements or planning records.",
+          "Find the named contracts manager or site lead on LinkedIn, and confirm they are still attached to that project.",
+          "Note the project phase. Groundworks, frame, envelope and fit-out each create different supplier needs.",
+          "Check whether the contractor is on a framework or has an approved supplier list, since that may determine whether site teams can act independently at all.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Project phase is the detail most outbound programmes miss. A message about a supply problem that peaks during fit-out is wasted on a site still in groundworks. If you cannot tell the phase, say so honestly in the message and ask rather than guess.",
+      },
+      {
+        type: "heading",
+        text: "Writing outreach that fits their day",
+      },
+      {
+        type: "paragraph",
+        text: "Keep it short, specific to the project and framed around something they already worry about. Avoid the executive framing used for directors, such as strategic transformation or margin improvement. A site manager thinks in terms of programme, access, rework, deliveries and records.",
+      },
+      {
+        type: "list",
+        heading: "Structure for a first message",
+        items: [
+          "One line naming the project or phase, to show the message is not a blast.",
+          "One line describing a problem that is common at that stage, in site language, without claiming to know it is theirs.",
+          "One line stating what you do, with no product tour.",
+          "A low-friction ask, such as whether it is worth a five-minute call at the end of a shift, or whether someone else on the project is the better contact.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "A useful test: could this message have been sent to a site manager on any other project? If yes, it is not specific enough. Swap in the scheme name, the phase, or a detail from the contractor's own announcement, and the message stops looking like a template.",
+      },
+      {
+        type: "paragraph",
+        text: "On channels, a short call first thing or late afternoon often outperforms email for site roles, with LinkedIn used as a low-pressure second touch. Voicemails should be under fifteen seconds and name the project. Test these patterns on your own data rather than assuming they hold for every contractor, because site culture varies a lot between a regional firm and a national tier-one.",
+      },
+      {
+        type: "heading",
+        text: "Respecting the chain of command",
+      },
+      {
+        type: "paragraph",
+        text: "A site manager who is contacted about something that clearly belongs to procurement or the commercial director will often forward it up the line with a brief word, or ignore it to avoid stepping on toes. That is not a failure if you plan for it. Build the message so it is easy to forward, with a single clear sentence about what you do and why it may matter to the project, and say openly that you are happy to be pointed to the right person.",
+      },
+      {
+        type: "paragraph",
+        text: "Do not try to bypass procurement by implying you have the site team's backing when you do not. Contractors with formal supply chain processes will notice, and it damages the relationship with both groups. A better approach is to use site conversations to understand the real problem, then bring that evidence into the formal route.",
+      },
+      {
+        type: "heading",
+        text: "Following up and handling the first reply",
+      },
+      {
+        type: "paragraph",
+        text: "Site people reply in bursts and often brusquely. A one-line response such as 'send details' or 'not now, call in March' is a genuine reply and deserves a precise follow-up: a short summary and a specific date in your CRM. Where someone points you to a colleague, thank them, mention the referral in your next message and tell the original contact you made the approach, which keeps them on side.",
+      },
+      {
+        type: "paragraph",
+        text: "Track outcomes by role and project phase, not just by account. After a few months you should be able to say which phases generate conversations, which roles refer to others and which messages get a response from site-based staff, and that data is more valuable than any generic benchmark.",
+      },
+      {
+        type: "heading",
+        text: "Where to start",
+      },
+      {
+        type: "paragraph",
+        text: "Pick ten live projects in your target accounts, identify the contracts manager or site lead on each, and write ten genuinely project-specific first messages. Send them at times that suit site working hours, log every response and compare against your usual director-level outreach. If the project-level approach produces more conversations, build it into a standing track alongside your existing outbound rather than replacing it.",
+      },
+    ],
+  },
+  {
     slug: "b2b-cold-email-opening-line-first-sentence-reply-rate",
     category: "Appointment Setting",
     title: "The First Line of a Cold Email: What to Write When 'I Hope You're Well' Is Not an Option",
