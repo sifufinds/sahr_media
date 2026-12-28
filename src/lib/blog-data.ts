@@ -27,6 +27,173 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "cold-outreach-construction-quantity-surveyors-commercial-managers",
+    category: "Construction Marketing",
+    title: "Cold Outreach to Quantity Surveyors and Commercial Managers: Selling to the People Who Hold the Cost Plan",
+    excerpt:
+      "Quantity surveyors and commercial managers rarely choose a supplier alone, but they decide whether a price survives contact with the budget. Here is how to write outreach that speaks to cost certainty, valuation and risk instead of generic savings.",
+    readTime: "7 min read",
+    date: "28 Dec 2026",
+    color: "#059669",
+    content: [
+      {
+        type: "paragraph",
+        text: "Construction outbound tends to target directors, estimators and project managers. Quantity surveyors (QSs) and commercial managers sit in a different spot. They own the cost plan, the valuations, the variations and the final account. Almost nothing gets bought on a live project without their sign-off on the numbers, yet most cold outreach never speaks to them directly.",
+      },
+      {
+        type: "paragraph",
+        text: "This post covers what QSs and commercial managers actually control, what they are sceptical of, and how to structure a short sequence that gives them a reason to reply. It applies whether you sell software, materials, plant, finance products or specialist services into UK contractors, subcontractors and consultancies.",
+      },
+      {
+        type: "heading",
+        text: "What a QS or commercial manager actually decides",
+      },
+      {
+        type: "paragraph",
+        text: "Titles vary. In a main contractor you may see commercial manager, senior QS, commercial director or contracts surveyor. In a subcontractor the same work often falls to a commercial manager or the managing director. In a client-side or consultant firm the equivalent is a cost consultant. Start from the function, not the title.",
+      },
+      {
+        type: "list",
+        heading: "Where their influence shows up",
+        items: [
+          "Budget fit: a supplier can be technically right and still be dropped because the cost does not sit inside the allowance in the cost plan.",
+          "Commercial terms: payment terms, retention, liability caps, price fluctuation clauses and contract form all pass through them.",
+          "Change control: they judge whether a new tool, method or product creates variations or removes them.",
+          "Cash flow: valuations, applications for payment and certification cycles shape what a firm can afford to adopt, and when.",
+          "Veto on risk: an unclear scope or open-ended price from a supplier is the kind of thing they flag to the director.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The practical consequence is that the QS is often not the person who wants your product, but is the person who can make buying it easy or painful. Outreach that treats them as an obstacle to bypass usually fails. Outreach that treats them as the person who protects the margin tends to get read.",
+      },
+      {
+        type: "heading",
+        text: "What they are sceptical of",
+      },
+      {
+        type: "paragraph",
+        text: "Commercial staff spend their working lives checking other people's claims against the contract. That shapes how they read cold email.",
+      },
+      {
+        type: "list",
+        items: [
+          "Vague savings claims. 'Reduce costs' means nothing without a basis for the comparison. They will mentally ask: against what, measured how, and who carries the risk if it does not happen?",
+          "Price-only pitches. A cheaper line item that adds a variation, a delay or a dispute is not cheaper to them.",
+          "Anything that sounds like a new commitment with no exit. Open-ended licences, minimum terms and unclear scope all read as risk.",
+          "Buzzwords with no commercial mechanism. If you cannot say where the money moves, they will assume you do not know.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Write to their problems, not the project's",
+      },
+      {
+        type: "paragraph",
+        text: "The first line of your email should name a commercial problem they recognise, in their vocabulary. The following are examples of the kind of problems commonly raised in this role. Check each against what your own customers actually tell you before using it.",
+      },
+      {
+        type: "list",
+        items: [
+          "Valuations and applications for payment that take too long to assemble and get disputed late.",
+          "Variations that are instructed on site but not captured, priced or agreed until the final account.",
+          "Subcontractor packages that overrun because scope gaps surface after the order is placed.",
+          "Cost reporting that is only accurate at month end, so forecasts surprise the director.",
+          "Final accounts that drag on for months after practical completion.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Pick one and tie it to something your product or service changes in the commercial process. 'Variations captured at the point of instruction rather than reconstructed at final account' is specific and checkable. 'Better visibility on costs' is not.",
+      },
+      {
+        type: "callout",
+        text: "Test for every line you write: could a QS check this against a contract or a valuation? If the claim cannot be verified, rewrite it until it can, or cut it.",
+      },
+      {
+        type: "heading",
+        text: "A short sequence that fits how they work",
+      },
+      {
+        type: "paragraph",
+        text: "Commercial teams have fixed rhythms. Valuation dates, month-end reporting and final account deadlines all create busy windows. Sending into the week of an application for payment is a poor use of a touch. If your data tells you nothing about a firm's cycle, space touches over a couple of weeks and avoid month end.",
+      },
+      {
+        type: "list",
+        heading: "A four-touch outline",
+        items: [
+          "Touch 1, email: one commercial problem, one sentence on how you change it, one low-effort question. No attachment.",
+          "Touch 2, email, a few days later: a concrete example of the mechanism, described without invented figures. For instance, walk through how a variation moves from instruction to agreed value with and without your approach.",
+          "Touch 3, LinkedIn: a short note that references the email. Commercial people are often less active on LinkedIn than site-based roles, so do not rely on this channel alone.",
+          "Touch 4, email: a clean close that offers to send a one-page summary of your commercial terms, so they can see the risk profile before any call.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Offering your terms up front is unusual and works in your favour with this audience. A QS who can see minimum term, payment structure and scope boundaries in advance has less to be suspicious of.",
+      },
+      {
+        type: "heading",
+        text: "Handling the director above and the project team below",
+      },
+      {
+        type: "paragraph",
+        text: "A QS can say no, but a QS saying yes rarely closes the deal on its own. Map the rest of the buying group early. In a typical contractor, the commercial director cares about margin and risk across the portfolio, the project or contracts manager cares about delivery on their job, and procurement may own supplier onboarding. Our earlier posts on contracts and site managers and on procurement cover those roles.",
+      },
+      {
+        type: "paragraph",
+        text: "Ask the QS who else needs to be comfortable. That question flatters their role in the decision and tends to produce an honest answer, including who is likely to object.",
+      },
+      {
+        type: "heading",
+        text: "Qualifying commercial-side leads",
+      },
+      {
+        type: "paragraph",
+        text: "A reply from a QS often reads as lukewarm even when it is a good signal. Commercial people write short, careful replies. Treat 'send me your terms' or 'what does this do to the final account?' as interest, not a brush-off. When you qualify, listen for:",
+      },
+      {
+        type: "list",
+        items: [
+          "Which contracts or projects the problem shows up on, and whether they are live now.",
+          "Whether there is a budget line, or whether it would need to be created and approved.",
+          "Who signs off supplier terms: the QS, the commercial director, or procurement.",
+          "What a trial would have to prove, and whether the firm will run one on a live job.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If the answer to the budget question is 'it would need a new line', your next step is a business case that the QS can take to the director, not another demo. Build that document with them, using their numbers and not yours.",
+      },
+      {
+        type: "heading",
+        text: "Common mistakes to avoid",
+      },
+      {
+        type: "list",
+        items: [
+          "Leading with product features instead of a commercial outcome.",
+          "Quoting savings with no stated basis or source. If you cite an industry figure, name the publisher and date; otherwise leave it out.",
+          "Treating a QS as a gatekeeper to be routed around.",
+          "Hiding your commercial terms until the proposal stage.",
+          "Sending the same message to a main contractor QS and a specialist subcontractor commercial manager. Their contract forms, cash flow pressures and scale of risk differ.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Putting it into practice",
+      },
+      {
+        type: "paragraph",
+        text: "Start with a list of 50 to 100 firms where you already know the commercial problem exists, perhaps from tender data, past customers or sector news. Write two versions of touch one, one for main contractors and one for subcontractors, each built on a single commercial problem. Track replies by role and by problem so you learn which framing lands. Expect smaller reply volumes than you would see sending to site-based roles, and expect the replies you do get to be more qualified.",
+      },
+      {
+        type: "paragraph",
+        text: "Selling to the people who hold the cost plan is slower to start and easier to defend later. If a QS has checked your claim against the contract and still wants to talk, the rest of the buying group tends to follow.",
+      },
+    ],
+  },
+  {
     slug: "cold-outreach-construction-contracts-managers-site-managers",
     category: "Construction Marketing",
     title: "Cold Outreach to Construction Contracts Managers and Site Managers: Reaching the People Who Run the Job",
