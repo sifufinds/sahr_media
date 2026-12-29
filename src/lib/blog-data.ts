@@ -27,6 +27,151 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-cold-email-signature-sender-identity-credibility",
+    category: "Sales Development",
+    title: "The Cold Email Signature: What the Block Under Your Name Should and Should Not Say",
+    excerpt:
+      "Prospects glance at your signature to decide whether you are a real person at a real company. Most SDR signatures either say too little to build trust or too much to stay plain text. Here is how to build one that does its job.",
+    readTime: "6 min read",
+    date: "29 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "Teams spend weeks on subject lines and first sentences, then paste a default corporate signature under every cold email. That signature is often the first thing a sceptical buyer checks after reading the opening line. It answers a quiet question: is this a real person at a real company, and is it worth a reply?",
+      },
+      {
+        type: "paragraph",
+        text: "This post covers what a cold email signature needs to do, what to cut, and how to set one up so it supports deliverability rather than undermining it. It applies to SDRs, founders doing their own outbound and agency teams sending on behalf of a client.",
+      },
+      {
+        type: "heading",
+        text: "What the signature is actually for",
+      },
+      {
+        type: "paragraph",
+        text: "In a cold email the signature has two jobs. The first is verification: it lets the reader confirm who you are without leaving the email. The second is a route to reply or to check you out. It is not a place for marketing. Every extra element competes with the one thing you want, which is a response.",
+      },
+      {
+        type: "paragraph",
+        text: "Think about how a prospect reads. They scan the first line, decide whether it is relevant, and then look for proof the sender is legitimate. A clean signature with a name, role, company and one way to verify you passes that check in a second. A cluttered one with banners, awards and a legal paragraph signals mass mail before they have read your pitch.",
+      },
+      {
+        type: "heading",
+        text: "What to include",
+      },
+      {
+        type: "list",
+        heading: "A short signature that works for most outbound",
+        items: [
+          "Full name: first and last, matching your LinkedIn profile exactly so a quick search confirms you.",
+          "Job title: your real title, not an inflated one. A prospect who finds a mismatch on LinkedIn will notice.",
+          "Company name and website: plain text, so the reader can check the business in one click.",
+          "One link to a verifiable profile: usually your LinkedIn URL. This is the single most useful trust element for a cold sender.",
+          "A direct phone number only if you take calls: an unanswered number looks worse than none. If you cold call too, include it so a prospect can recognise the number when you ring.",
+          "Company registration details where required: UK limited companies have legal requirements for business emails, covered below.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "That is usually four to six short lines. If your signature takes up more vertical space than the body of your email, it is too long.",
+      },
+      {
+        type: "heading",
+        text: "What to cut",
+      },
+      {
+        type: "list",
+        heading: "Common signature elements that hurt cold email",
+        items: [
+          "Images and logos: they add attachments or remote content, change how the message renders and can make a one-to-one email look like a campaign. Many corporate email clients also block them by default, leaving a broken box.",
+          "Promotional banners: a banner for a webinar or a new product turns a personal note into marketing. Leave it for customer communications.",
+          "Multiple links: social icons for five platforms give the reader five ways to leave. Choose one.",
+          "Booking links in the signature: if you want to offer a meeting, make the ask in the body where it can be framed. A permanent calendar link under every email, including follow-ups to people who have not engaged, reads as pushy.",
+          "Quotes and slogans: they add nothing and can land badly with senior buyers.",
+          "Long confidentiality disclaimers: a cold email to a stranger with a paragraph claiming the message is confidential is an odd signal. Keep any legally required wording as short as your legal adviser allows.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Why the signature matters for deliverability",
+      },
+      {
+        type: "paragraph",
+        text: "Images, tracking pixels and several links all give mailbox providers more to evaluate. Plain-text-style emails with minimal links generally look more like ordinary correspondence, which is why we have covered plain text formatting separately. A lean signature is part of that. You do not need to chase a precise formula, but you do want the whole message to resemble something a colleague would send.",
+      },
+      {
+        type: "paragraph",
+        text: "Link count is the easiest lever. If your body contains no links and your signature contains a company website and a LinkedIn profile, you are at two. If your signature also holds a booking link, a case study link and a social row, you have built something that looks very different from a one-to-one email. Keep the signature consistent across a sequence, but do not let it grow.",
+      },
+      {
+        type: "heading",
+        text: "UK legal requirements for business email",
+      },
+      {
+        type: "paragraph",
+        text: "UK businesses have disclosure obligations that affect signatures. Companies must include certain details on business emails, which for a limited company generally means the registered company name, registration number, registered office address and place of registration. Check the current rules on GOV.UK or with your adviser rather than relying on a blog post, and confirm what applies to your structure, such as a sole trader or LLP.",
+      },
+      {
+        type: "paragraph",
+        text: "The practical approach is to put those details in one compact, small-print line at the bottom of the signature in plain text. Separately, outbound to UK business contacts has its own rules on consent, identification and opt-out under PECR and UK GDPR, which we cover in our compliance framework post. A signature that identifies the sender clearly is part of meeting the requirement to be transparent about who you are.",
+      },
+      {
+        type: "callout",
+        text: "Test: forward your own cold email to a colleague who has never seen it and ask them to find your name, role, company and a way to verify you in five seconds. If they hesitate, the signature needs work.",
+      },
+      {
+        type: "heading",
+        text: "Sender identity: matching the name, the profile and the domain",
+      },
+      {
+        type: "paragraph",
+        text: "A signature only builds trust if everything around it agrees. Check the following before you send at volume:",
+      },
+      {
+        type: "list",
+        items: [
+          "The display name, signature name and LinkedIn name should match, with no nicknames in one place and formal names in another.",
+          "The sending domain should clearly relate to the company named in the signature. A prospect who clicks your website and sees a different domain from your email address will wonder why.",
+          "Your LinkedIn profile should be ready for the visit: a clear photo, a headline that matches your role and recent activity. Our post on the SDR's LinkedIn profile covers this in detail.",
+          "The company website should have a page that explains who you help in plain terms, because that is where many prospects land.",
+          "If you send for a client, decide whether the signature carries the client's name or your agency's, and be consistent. Do not mix the two, and do not imply a role you do not hold.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Signatures in follow-ups and replies",
+      },
+      {
+        type: "paragraph",
+        text: "Follow-ups in a sequence can use the same short signature, but once a prospect replies you can drop to a name and role, as in a normal thread. Heavy signatures repeated down a thread make a conversation look automated. Many email clients can set a full signature for new emails and a short one for replies, so use that.",
+      },
+      {
+        type: "paragraph",
+        text: "Where you are moving a prospect onto a call, add your direct number at that point rather than in every earlier message. It becomes useful once there is a reason to use it.",
+      },
+      {
+        type: "heading",
+        text: "A signature setup checklist",
+      },
+      {
+        type: "list",
+        items: [
+          "Write the signature as plain text, with no images, banners or social icon rows.",
+          "Limit it to name, title, company, website and one verifiable profile link, plus a phone number if you answer it.",
+          "Add any legally required company details as a single small line.",
+          "Use a shorter version for replies and ongoing threads.",
+          "Send a test to a personal address on a different provider and on mobile, and check how it displays.",
+          "Review it each quarter, and when anyone changes role, so titles and links never go stale.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A signature will not rescue a weak message, and nobody replies because of one. But a sloppy or bloated one gives a prospect an easy reason to stop reading. Treat it as a small piece of infrastructure: set it up once, keep it plain and make sure every detail in it checks out.",
+      },
+    ],
+  },
+  {
     slug: "cold-outreach-construction-quantity-surveyors-commercial-managers",
     category: "Construction Marketing",
     title: "Cold Outreach to Quantity Surveyors and Commercial Managers: Selling to the People Who Hold the Cost Plan",
