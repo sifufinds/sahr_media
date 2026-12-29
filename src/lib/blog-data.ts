@@ -27,6 +27,158 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "b2b-outbound-pilot-batch-pre-launch-checklist-small-send-before-full-list",
+    category: "Sales Development",
+    title: "Pilot Batch Before Launch: How to Test an Outbound Campaign on a Small Send Before You Use Up the List",
+    excerpt:
+      "Every contact on your list can only receive a first email once. A small, deliberately observed pilot send catches broken data, mis-targeting and deliverability problems while they are still cheap to fix.",
+    readTime: "7 min read",
+    date: "29 Dec 2026",
+    color: "#0EA5E9",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most outbound campaigns are launched the same way: the list is built on Friday, the sequence is loaded on Monday, and by Tuesday afternoon the whole list has received step one. If something is wrong, you find out after it is wrong for everyone. A broken merge field, a segment that was never really your ICP, a claim that lands badly with one persona. All of it is now spent on contacts you can only email once, with a first impression you cannot repeat.",
+      },
+      {
+        type: "paragraph",
+        text: "A pilot batch fixes this. It is a deliberately small first send, run under close observation, with explicit conditions for scaling up or pulling back. It costs a few days. It protects the rest of the list, and your sending domain, from avoidable mistakes.",
+      },
+      {
+        type: "heading",
+        text: "Why the first send deserves its own process",
+      },
+      {
+        type: "paragraph",
+        text: "Cold outreach has an asymmetry that most marketing channels do not. Every contact on your list is a finite resource. Once a prospect has seen a weak first email, the follow-ups are working against that impression. You also cannot fix a problem retroactively: a typo in step one is already in the inbox.",
+      },
+      {
+        type: "paragraph",
+        text: "There is a second cost that is easier to miss. Mailbox providers form a view of your sending behaviour from early patterns. A campaign that launches at full volume with high bounce rates or a burst of complaints damages the reputation of the domain you will keep using for every later campaign. A small batch lets you find list-quality and deliverability problems while the damage is small.",
+      },
+      {
+        type: "heading",
+        text: "What the pilot batch is actually testing",
+      },
+      {
+        type: "paragraph",
+        text: "A pilot is not an A/B test. It is too small to tell you which of two subject lines performs better, and treating it that way produces confident conclusions from noise. Its job is to catch failures, not to pick winners. Four things are worth checking:",
+      },
+      {
+        type: "list",
+        heading: "The four questions a pilot answers:",
+        items: [
+          "Data integrity: do the merge fields render correctly, is the company name formatted the way a human would write it, and are the job titles and contacts current?",
+          "Targeting fit: are the people who reply (and the people who say no) the kind of buyer you built the list for?",
+          "Deliverability: what share of the batch bounces, and are the emails reaching the inbox rather than spam or promotions?",
+          "Message reception: when someone replies negatively, what exactly are they reacting to?",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Before anything is sent: the pre-flight checks",
+      },
+      {
+        type: "paragraph",
+        text: "Most pilot failures are visible before you press send, if someone looks. Build a short, fixed checklist and have a second person run it, because the author of a sequence reads what they meant to write rather than what is on the screen.",
+      },
+      {
+        type: "list",
+        items: [
+          "Send the sequence to yourself and a colleague on at least two different mail clients, and read every step as the recipient would see it, including the signature and unsubscribe line.",
+          "Open the contact records for ten random rows and check them by hand against LinkedIn or the company website. Confirm the person still holds the role and the company name matches the right entity.",
+          "Scan every merge field for blanks, odd capitalisation (all-caps company names are common in scraped data), and legal suffixes such as Ltd or PLC that read badly mid-sentence.",
+          "Click every link and confirm it resolves, is not blocked by common corporate filters, and does not carry tracking parameters that look suspicious.",
+          "Check the list against your suppression and do-not-contact records, existing customers, open opportunities and anyone already in another sequence.",
+          "Verify addresses with an email verification step, and remove role addresses and catch-all domains where your policy says to.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "The author of a sequence is the worst person to proof it. Make the second pair of eyes a required step, not a favour.",
+      },
+      {
+        type: "heading",
+        text: "Choosing the batch",
+      },
+      {
+        type: "paragraph",
+        text: "The batch should be small enough that a mistake is cheap, and large enough that you see a spread of outcomes. There is no universal number. A reasonable approach is to size it as a modest fraction of the full list and to draw it so that it represents the whole list rather than its most convenient corner.",
+      },
+      {
+        type: "paragraph",
+        text: "That second point matters more than the size. If you pick the first fifty rows from a spreadsheet sorted by company name, or by the date you added them, you are testing one slice of the market. Sample across the segments, company sizes and job titles in the list. If the campaign targets two personas, both need to be in the pilot, because they will react to the same message differently.",
+      },
+      {
+        type: "paragraph",
+        text: "Avoid using your best accounts as the pilot. It is tempting to start where the reward is highest, but those are exactly the contacts you least want to expose to an untested message. Put them in the second wave, once the sequence has been checked.",
+      },
+      {
+        type: "heading",
+        text: "Reading the results without over-reading them",
+      },
+      {
+        type: "paragraph",
+        text: "With a small batch, individual replies carry far more information than percentages. Three replies out of a pilot is not a reply rate to benchmark against anything. Read them one at a time instead.",
+      },
+      {
+        type: "list",
+        heading: "What to look at in a small batch:",
+        items: [
+          "Bounces: investigate every one. A bounce usually points at a data source or a verification gap you can fix for the rest of the list.",
+          "Negative replies: sort them by cause. Wrong person, wrong timing and not relevant are different problems with different fixes. Replies that say 'where did you get my details' point at your targeting or your opening line.",
+          "Positive and neutral replies: check whether they are from the profile you intended. If interested replies come from a different persona than the one you built the campaign around, that is a finding about your ICP.",
+          "Silence: on its own, silence tells you little at this size. Compare it with deliverability evidence before concluding that the message failed.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Allow the pilot to run through at least the first couple of steps of the sequence before deciding. Early replies often cluster around the first email, while problems with the follow-ups, such as a bump that reads as nagging, only appear a few days later.",
+      },
+      {
+        type: "heading",
+        text: "Set the go, fix and stop rules in advance",
+      },
+      {
+        type: "paragraph",
+        text: "The failure mode of a pilot is not skipping it. It is running it and then deciding, after seeing the results, that they are fine. Write the decision rules before the send, while you have no stake in the outcome.",
+      },
+      {
+        type: "list",
+        heading: "Decide these rules before the first email goes out:",
+        items: [
+          "Go: no data errors, bounces within the level you consider acceptable for your sending domain, and replies broadly from the intended buyer. Release the next wave.",
+          "Fix: errors that are specific and repairable, such as a broken field, a bad segment or one weak line. Correct them, run a short second pilot if the change is material, and then continue.",
+          "Stop: bounces well above your normal level, a spam complaint, or replies that suggest the premise of the message is wrong. Pause the campaign and work out why before sending anything else.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Define 'acceptable' using your own history. If your previous campaigns on this domain bounced at a consistent low level, a pilot that is clearly above it deserves a pause. If you have no history, use the thresholds your email platform or deliverability provider recommends, and write the number down.",
+      },
+      {
+        type: "heading",
+        text: "Scaling in waves, not in one step",
+      },
+      {
+        type: "paragraph",
+        text: "Passing the pilot does not mean releasing the remaining list at once. Release it in waves, with a short check between each: the same bounce and reply review, applied to a larger group. This is also how you protect a newer or recently warmed mailbox, which should increase volume gradually in any case.",
+      },
+      {
+        type: "paragraph",
+        text: "Waves give you a place to apply what you learn. If the pilot showed that one persona responds far better than another, adjust the order and the messaging for later waves. If a particular data source produced most of the bounces, clean that part of the list before it is sent. By the final wave, the campaign you are sending should be better than the one you started with, and that only happens if the first send was small enough to learn from.",
+      },
+      {
+        type: "heading",
+        text: "The cost-benefit is lopsided",
+      },
+      {
+        type: "paragraph",
+        text: "A pilot adds a few days to the start of a campaign. Against that, it removes the most expensive kind of error in outbound: the one that is discovered after everyone has received it. For a team that sends regularly, the checklist and the decision rules are written once and reused. The habit is cheap, and the first time it catches a broken merge field or a mis-targeted segment, it has paid for itself.",
+      },
+    ],
+  },
+  {
     slug: "cold-outreach-construction-bim-managers-digital-construction-leads",
     category: "Construction Marketing",
     title: "Cold Outreach to Construction BIM Managers and Digital Construction Leads: Selling to the People Who Own the Information",
