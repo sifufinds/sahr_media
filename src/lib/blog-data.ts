@@ -27,6 +27,152 @@ function parsePostDate(date: string): number {
 
 const rawPosts: BlogPost[] = [
   {
+    slug: "cold-outreach-construction-bim-managers-digital-construction-leads",
+    category: "Construction Marketing",
+    title: "Cold Outreach to Construction BIM Managers and Digital Construction Leads: Selling to the People Who Own the Information",
+    excerpt:
+      "BIM managers and digital construction leads sit between the site, the design team and IT, and they are asked to evaluate far more tools than they can adopt. Here is how to reach them with outreach that respects what their role actually controls.",
+    readTime: "7 min read",
+    date: "29 Dec 2026",
+    color: "#6366F1",
+    content: [
+      {
+        type: "paragraph",
+        text: "Most construction outbound is aimed at people who buy for a project: commercial managers, estimators, project managers. BIM managers, digital construction managers and heads of digital delivery are a different kind of buyer. They rarely own a project budget, yet they can stop a tool being adopted, and they are often the person a director asks, \"Is this any good?\" before anything is signed.",
+      },
+      {
+        type: "paragraph",
+        text: "This post is for SaaS vendors, technology resellers and service providers selling into UK contractors, consultants and developers. It covers what these roles actually control, what they are tired of hearing, and how to build outreach that gets a reply from someone whose inbox is full of tools that promise to fix \"digital transformation\".",
+      },
+      {
+        type: "heading",
+        text: "Who you are actually writing to",
+      },
+      {
+        type: "paragraph",
+        text: "Job titles in this area are inconsistent. You will find BIM manager, BIM coordinator, information manager, digital construction manager, head of digital delivery, innovation manager and, at larger firms, a director of digital or technology. At smaller contractors the same person may also run IT support or the document control function. Before you write anything, read the profile and the company's own pages to work out which version of the role you are looking at.",
+      },
+      {
+        type: "paragraph",
+        text: "What they share is responsibility for how information moves: models, drawings, data, standards and the systems that hold them. Many work to the information management processes set out in ISO 19650, and many are responsible for the common data environment that the project team uses. If your product touches any of that, you are not a nice-to-have in their eyes. You are a potential source of risk, a change to a process they have spent years bedding in.",
+      },
+      {
+        type: "heading",
+        text: "What this buyer controls, and what they do not",
+      },
+      {
+        type: "list",
+        heading: "A realistic picture of their influence",
+        items: [
+          "They usually control the technical evaluation: whether a tool fits the existing environment, integrates with the systems already in use and meets the project's information requirements.",
+          "They often control standards: naming conventions, file formats, how data is structured and what a handover package should contain.",
+          "They rarely control the budget alone. Spend is typically signed off by an operations director, a commercial director or the project team, and sometimes by IT.",
+          "They are frequently the person who has to train people and enforce adoption. A tool that is bought but not used becomes their problem.",
+          "They are asked about new tools constantly, by directors, by project teams and by vendors, so they have a well-developed filter.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "That mix matters for how you pitch. You are not asking them to sign a purchase order. You are asking them to put their name behind a recommendation. Outreach that treats them as the final buyer tends to miss, and outreach that ignores them and goes over their head tends to create a quiet blocker.",
+      },
+      {
+        type: "heading",
+        text: "What they are tired of hearing",
+      },
+      {
+        type: "list",
+        items: [
+          "\"Digital transformation\" as a headline. It tells them nothing about what your product does and everything about how generic the message is.",
+          "Claims that a tool will \"replace\" their current environment. Most are working within the client's requirements and the project's chosen platforms, and they cannot swap those out on their own.",
+          "Demos that start with the interface rather than the problem. They want to know where the data comes from and where it goes.",
+          "Promises of easy adoption on site. They know how hard it is to change habits on a live project, and a vendor who dismisses that loses credibility quickly.",
+          "Questions that show you have not looked at what the company builds. A contractor that mainly does highways and one that does residential have very different information problems.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "How to write the first message",
+      },
+      {
+        type: "paragraph",
+        text: "The strongest opening is a specific, technical observation about their situation, followed by a narrow question. You are showing that you understand the problem the way a practitioner does. A first email that names an information handover issue, a model coordination bottleneck or an integration gap between two common platforms will get more attention than one that lists benefits.",
+      },
+      {
+        type: "list",
+        heading: "Elements of a message that gets read",
+        items: [
+          "A concrete trigger: a project win, a platform the company has recently adopted, a job advert for an information manager, or a public client requirement that changes what they need to deliver.",
+          "One clear problem, stated in their vocabulary. Use terms like common data environment, handover information or model coordination only if they are accurate for what you sell.",
+          "A plain statement of what your product does and what it connects to. If it integrates with tools they already use, say which ones by name.",
+          "A low-friction ask such as a short call to compare how they handle a specific step today, or a request to send a technical overview. Avoid asking for a demo in the first message.",
+          "A sign-off that makes it easy to say \"not me, but speak to...\". Because buying authority is split, a referral is a good outcome.",
+        ],
+      },
+      {
+        type: "callout",
+        text: "If your email could be sent unchanged to a commercial manager, it is not written for a BIM manager. Swap the commercial outcome for a specific information workflow and check that the first two sentences would make sense to someone who reads technical requirements all day.",
+      },
+      {
+        type: "heading",
+        text: "Respect the compliance and client context",
+      },
+      {
+        type: "paragraph",
+        text: "Digital requirements on UK projects often come from the client. Public sector and major developer clients set information requirements, and since the Building Safety Act 2022 there has been greater focus on keeping accurate, accessible records for higher-risk buildings, often described as the golden thread. If your product genuinely helps a contractor meet a requirement like this, say so, but check the details against the current guidance first. A vague or outdated regulatory claim is the quickest way to lose a technical reader.",
+      },
+      {
+        type: "paragraph",
+        text: "The same applies to security. Digital leads are usually the first to be asked whether a tool is safe to use with client data. Be ready to answer where data is hosted, how access is controlled and what your security documentation covers. Offering that information early, without being asked, signals that you have sold into this world before.",
+      },
+      {
+        type: "heading",
+        text: "Sequence and channel",
+      },
+      {
+        type: "paragraph",
+        text: "Email works for the first touch, but LinkedIn is often where this audience is most visible, because many digital construction professionals post about standards, tools and project learnings. Reading their recent posts before you write is cheap and gives you something specific to reference. Engage with a post genuinely before connecting, and do not send a pitch in the connection request.",
+      },
+      {
+        type: "list",
+        heading: "A simple four-touch approach",
+        items: [
+          "Touch one, email: a specific observation, a narrow question and a clear description of what you do.",
+          "Touch two, LinkedIn: a short, non-pitch connection note that refers to something they have shared or a topic they work on.",
+          "Touch three, email: a useful resource, such as a short integration note or a worked example of how another contractor type handles the same step. Only include material you can verify and are allowed to share.",
+          "Touch four, email: a plain close that offers to speak to whoever owns the budget, or to be pointed to the right person.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Space the touches over two to three weeks rather than days. This audience is often on site visits, in coordination meetings or on a project that is in a critical phase, and a rapid cadence reads as not understanding their working pattern.",
+      },
+      {
+        type: "heading",
+        text: "Working the rest of the buying group",
+      },
+      {
+        type: "paragraph",
+        text: "Because the BIM or digital lead rarely holds the budget, plan for a second conversation with the person who does. In a contractor that is often an operations director, a regional director or a commercial director. In a consultancy it may be a partner or a practice lead. Ask your digital contact early who else would need to be involved and what they care about. Do not assume that a positive technical evaluation will translate into a purchase. It is a necessary step rather than the last one.",
+      },
+      {
+        type: "paragraph",
+        text: "Equip your champion to make the internal case. A one-page summary of what the tool does, how it fits their environment and what a pilot on a single project would involve gives them something to forward. A small pilot on one live job is often the most realistic first deal, because it limits risk for the person whose reputation is attached to the recommendation.",
+      },
+      {
+        type: "heading",
+        text: "What to measure",
+      },
+      {
+        type: "paragraph",
+        text: "Replies from this audience are often technical questions rather than booked meetings. Count those as positive engagement, and code them so you can see which messages draw them. Track how often a digital lead refers you to a budget holder, since that is a strong sign the message landed. If you see lots of opens and no replies, the targeting is probably right but the message is too generic for a reader who evaluates tools professionally.",
+      },
+      {
+        type: "paragraph",
+        text: "BIM managers and digital construction leads are not hard to reach. They are hard to impress with anything that sounds like a brochure. Write to them as a peer who understands how information flows through a project, be specific about what you connect to, and make it easy for them to bring the right people in. That approach earns replies far more reliably than another pitch about transformation.",
+      },
+    ],
+  },
+  {
     slug: "b2b-cold-email-signature-sender-identity-credibility",
     category: "Sales Development",
     title: "The Cold Email Signature: What the Block Under Your Name Should and Should Not Say",
