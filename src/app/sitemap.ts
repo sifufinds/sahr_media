@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "b2b-contact-data-waterfall-enrichment-multiple-sources-outbound",
   "b2b-outbound-pilot-batch-pre-launch-checklist-small-send-before-full-list",
   "cold-outreach-construction-bim-managers-digital-construction-leads",
   "b2b-cold-email-signature-sender-identity-credibility",
