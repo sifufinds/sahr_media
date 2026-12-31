@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "b2b-compelling-event-qualification-why-now-sdr-meetings",
   "cold-outreach-construction-planners-programme-managers",
   "construction-social-value-tender-outreach-sales-conversation",
   "b2b-contact-data-waterfall-enrichment-multiple-sources-outbound",
