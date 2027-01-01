@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "b2b-first-meeting-to-second-meeting-sdr-booked-meetings-stall",
   "b2b-cold-email-follow-ups-touches-two-to-four-add-something-new",
   "b2b-executive-sponsor-senior-leader-involvement-outbound-deals",
   "b2b-compelling-event-qualification-why-now-sdr-meetings",
