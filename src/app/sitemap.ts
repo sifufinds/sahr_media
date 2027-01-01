@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "b2b-procurement-act-pipeline-planned-procurement-notices-early-engagement",
   "b2b-meddicc-lite-sdr-qualification-checklist-what-to-capture-at-booking",
   "b2b-first-meeting-to-second-meeting-sdr-booked-meetings-stall",
   "b2b-cold-email-follow-ups-touches-two-to-four-add-something-new",
