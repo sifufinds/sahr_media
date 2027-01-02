@@ -50,6 +50,7 @@ const staticRoutes: MetadataRoute.Sitemap = [
 ];
 
 const blogSlugs = [
+  "construction-main-contractor-supply-chain-approved-supplier-list-outreach",
   "b2b-direct-dial-mobile-numbers-cold-calling-sourcing-verifying-uk",
   "b2b-procurement-act-pipeline-planned-procurement-notices-early-engagement",
   "b2b-meddicc-lite-sdr-qualification-checklist-what-to-capture-at-booking",
